@@ -1198,3 +1198,1363 @@
       "verifiedAt": "2026-08-13"
     },
     {
+      "name": "Arsenal SC",
+      "license": "OFL",
+      "date_added": "2024-06-25",
+      "designer": [
+        "Andrij Shevchenko"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Artifika",
+      "license": "OFL",
+      "date_added": "2011-06-01",
+      "designer": [
+        "Cyreal"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Arvo",
+      "license": "OFL",
+      "date_added": "2010-11-17",
+      "designer": [
+        "Anton Koovit"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Arya",
+      "license": "OFL",
+      "date_added": "2015-05-20",
+      "designer": [
+        "Eduardo Tunni"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Asap",
+      "license": "OFL",
+      "date_added": "2012-01-25",
+      "designer": [
+        "Omnibus-Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Asap Condensed",
+      "license": "OFL",
+      "date_added": "2017-07-31",
+      "designer": [
+        "Omnibus-Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Asar",
+      "license": "OFL",
+      "date_added": "2015-06-17",
+      "designer": [
+        "Sorkin Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Asimovian",
+      "license": "OFL",
+      "date_added": "2025-08-25",
+      "designer": [
+        "Carolina Short"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Asset",
+      "license": "OFL",
+      "date_added": "2011-06-29",
+      "designer": [
+        "Riccardo De Franceschi",
+        "Eben Sorkin"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Assistant",
+      "license": "OFL",
+      "date_added": "2016-03-31",
+      "designer": [
+        "Adobe Systems Inc.",
+        "Ben Nathan"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Asta Sans",
+      "license": "OFL",
+      "date_added": "2025-05-28",
+      "designer": [
+        "42dot"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Astloch",
+      "license": "OFL",
+      "date_added": "2011-02-16",
+      "designer": [
+        "Dan Rhatigan"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Asul",
+      "license": "OFL",
+      "date_added": "2011-12-19",
+      "designer": [
+        "Mariela Monsalve"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Athiti",
+      "license": "OFL",
+      "date_added": "2016-06-15",
+      "designer": [
+        "Cadson Demak"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Atkinson Hyperlegible",
+      "license": "OFL",
+      "date_added": "2021-04-30",
+      "designer": [
+        "Braille Institute",
+        "Applied Design Works",
+        "Elliott Scott",
+        "Megan Eiswerth",
+        "Linus Boman",
+        "Theodore Petrosky"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Atkinson Hyperlegible Mono",
+      "license": "OFL",
+      "date_added": "2024-11-19",
+      "designer": [
+        "Braille Institute",
+        "Applied Design Works",
+        "Elliott Scott",
+        "Megan Eiswerth",
+        "Letters From Sweden"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Atkinson Hyperlegible Next",
+      "license": "OFL",
+      "date_added": "2025-01-06",
+      "designer": [
+        "Braille Institute",
+        "Applied Design Works",
+        "Elliott Scott",
+        "Megan Eiswerth",
+        "Letters From Sweden"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Atma",
+      "license": "OFL",
+      "date_added": "2016-06-15",
+      "designer": [
+        "Black Foundry"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Atomic Age",
+      "license": "OFL",
+      "date_added": "2011-10-26",
+      "designer": [
+        "James Grieshaber"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Aubrey",
+      "license": "OFL",
+      "date_added": "2011-07-27",
+      "designer": [
+        "Cyreal"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Audiowide",
+      "license": "OFL",
+      "date_added": "2012-04-04",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Autour One",
+      "license": "OFL",
+      "date_added": "2012-05-15",
+      "designer": [
+        "Sorkin Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Average",
+      "license": "OFL",
+      "date_added": "2012-03-14",
+      "designer": [
+        "Eduardo Tunni"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Average Sans",
+      "license": "OFL",
+      "date_added": "2012-10-26",
+      "designer": [
+        "Eduardo Tunni"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Averia Gruesa Libre",
+      "license": "OFL",
+      "date_added": "2012-03-14",
+      "designer": [
+        "Dan Sayers"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Averia Libre",
+      "license": "OFL",
+      "date_added": "2012-03-14",
+      "designer": [
+        "Dan Sayers"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Averia Sans Libre",
+      "license": "OFL",
+      "date_added": "2012-03-14",
+      "designer": [
+        "Dan Sayers"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Averia Serif Libre",
+      "license": "OFL",
+      "date_added": "2012-03-14",
+      "designer": [
+        "Dan Sayers"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Azeret Mono",
+      "license": "OFL",
+      "date_added": "2021-06-08",
+      "designer": [
+        "Displaay",
+        "Martin Vácha"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "B612",
+      "license": "OFL",
+      "date_added": "2018-12-11",
+      "designer": [
+        "PolarSys",
+        "Nicolas Chauveau",
+        "Thomas Paillot",
+        "Jonathan Favre-Lamarine",
+        "Jean-Luc Vinot"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "B612 Mono",
+      "license": "OFL",
+      "date_added": "2018-12-11",
+      "designer": [
+        "Nicolas Chauveau",
+        "Thomas Paillot",
+        "Jonathan Favre-Lamarine",
+        "Jean-Luc Vinot"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Babylonica",
+      "license": "OFL",
+      "date_added": "2022-02-23",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bacasime Antique",
+      "license": "OFL",
+      "date_added": "2023-06-21",
+      "designer": [
+        "The DocRepair Project",
+        "Claus Eggers Sørensen"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bad Script",
+      "license": "OFL",
+      "date_added": "2011-12-13",
+      "designer": [
+        "Gaslight"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Badeen Display",
+      "license": "OFL",
+      "date_added": "2024-12-09",
+      "designer": [
+        "Hani Alasadi"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bagel Fat One",
+      "license": "OFL",
+      "date_added": "2023-06-05",
+      "designer": [
+        "Kyungwon Kim",
+        "JAMO"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bahiana",
+      "license": "OFL",
+      "date_added": "2016-12-02",
+      "designer": [
+        "Omnibus-Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bahianita",
+      "license": "OFL",
+      "date_added": "2019-06-11",
+      "designer": [
+        "Omnibus-Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bai Jamjuree",
+      "license": "OFL",
+      "date_added": "2018-09-10",
+      "designer": [
+        "Cadson Demak"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bakbak One",
+      "license": "OFL",
+      "date_added": "2021-09-09",
+      "designer": [
+        "Saumya Kishore",
+        "Sanchit Sawaria"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Ballet",
+      "license": "OFL",
+      "date_added": "2020-09-23",
+      "designer": [
+        "Omnibus-Type",
+        "Maximiliano Sproviero"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Baloo 2",
+      "license": "OFL",
+      "date_added": "2016-01-20",
+      "designer": [
+        "Ek Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Baloo Bhai 2",
+      "license": "OFL",
+      "date_added": "2016-01-20",
+      "designer": [
+        "Ek Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Baloo Bhaijaan 2",
+      "license": "OFL",
+      "date_added": "2021-10-29",
+      "designer": [
+        "Ek Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Baloo Bhaina 2",
+      "license": "OFL",
+      "date_added": "2016-01-20",
+      "designer": [
+        "Ek Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Baloo Chettan 2",
+      "license": "OFL",
+      "date_added": "2016-01-20",
+      "designer": [
+        "Ek Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Baloo Da 2",
+      "license": "OFL",
+      "date_added": "2016-01-20",
+      "designer": [
+        "Ek Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Baloo Paaji 2",
+      "license": "OFL",
+      "date_added": "2016-01-20",
+      "designer": [
+        "Ek Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Baloo Tamma 2",
+      "license": "OFL",
+      "date_added": "2016-01-20",
+      "designer": [
+        "Ek Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Baloo Tammudu 2",
+      "license": "OFL",
+      "date_added": "2016-01-20",
+      "designer": [
+        "Ek Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Baloo Thambi 2",
+      "license": "OFL",
+      "date_added": "2016-01-20",
+      "designer": [
+        "Ek Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Balsamiq Sans",
+      "license": "OFL",
+      "date_added": "2020-04-09",
+      "designer": [
+        "Michael Angeles"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Balthazar",
+      "license": "OFL",
+      "date_added": "2011-12-13",
+      "designer": [
+        "Dario Manuel Muhafara"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bangers",
+      "license": "OFL",
+      "date_added": "2011-02-09",
+      "designer": [
+        "Vernon Adams"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Barlow",
+      "license": "OFL",
+      "date_added": "2017-10-26",
+      "designer": [
+        "Jeremy Tribby"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Barlow Condensed",
+      "license": "OFL",
+      "date_added": "2017-10-26",
+      "designer": [
+        "Jeremy Tribby"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Barlow Semi Condensed",
+      "license": "OFL",
+      "date_added": "2017-10-26",
+      "designer": [
+        "Jeremy Tribby"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Barriecito",
+      "license": "OFL",
+      "date_added": "2019-06-11",
+      "designer": [
+        "Omnibus-Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Barrio",
+      "license": "OFL",
+      "date_added": "2016-12-02",
+      "designer": [
+        "Omnibus-Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Basic",
+      "license": "OFL",
+      "date_added": "2011-12-15",
+      "designer": [
+        "Magnus Gaarde"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Baskervville",
+      "license": "OFL",
+      "date_added": "2019-10-04",
+      "designer": [
+        "ANRT"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Baskervville SC",
+      "license": "OFL",
+      "date_added": "2024-06-25",
+      "designer": [
+        "ANRT"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Battambang",
+      "license": "OFL",
+      "date_added": "2011-03-02",
+      "designer": [
+        "Danh Hong"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Baumans",
+      "license": "OFL",
+      "date_added": "2011-12-07",
+      "designer": [
+        "Cyreal"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bayon",
+      "license": "OFL",
+      "date_added": "2011-03-02",
+      "designer": [
+        "Danh Hong"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "BBH Bartle",
+      "license": "OFL",
+      "date_added": "2025-12-08",
+      "designer": [
+        "Studio DRAMA"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "BBH Bogle",
+      "license": "OFL",
+      "date_added": "2025-12-08",
+      "designer": [
+        "Studio DRAMA"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "BBH Hegarty",
+      "license": "OFL",
+      "date_added": "2025-12-08",
+      "designer": [
+        "Studio DRAMA"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Be Vietnam Pro",
+      "license": "OFL",
+      "date_added": "2021-06-13",
+      "designer": [
+        "Lâm Bảo",
+        "Tony Le",
+        "ViệtAnh Nguyễn"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Beau Rivage",
+      "license": "OFL",
+      "date_added": "2022-02-16",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bebas Neue",
+      "license": "OFL",
+      "date_added": "2019-10-16",
+      "designer": [
+        "Ryoichi Tsunekawa"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Beiruti",
+      "license": "OFL",
+      "date_added": "2024-06-25",
+      "designer": [
+        "Boutros Fonts",
+        "Arlette Boutros",
+        "Volker Schnebel"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Belanosima",
+      "license": "OFL",
+      "date_added": "2023-06-14",
+      "designer": [
+        "The DocRepair Project",
+        "Santiago Orozco"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Belgrano",
+      "license": "OFL",
+      "date_added": "2011-12-19",
+      "designer": [
+        "LatinoType"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bellefair",
+      "license": "OFL",
+      "date_added": "2017-06-28",
+      "designer": [
+        "Nick Shinn",
+        "Liron Lavi Turkenic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Belleza",
+      "license": "OFL",
+      "date_added": "2012-03-29",
+      "designer": [
+        "Eduardo Tunni"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bellota",
+      "license": "OFL",
+      "date_added": "2020-01-16",
+      "designer": [
+        "Kemie Guaida"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bellota Text",
+      "license": "OFL",
+      "date_added": "2020-01-16",
+      "designer": [
+        "Kemie Guaida"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "BenchNine",
+      "license": "OFL",
+      "date_added": "2012-09-24",
+      "designer": [
+        "Vernon Adams"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Benne",
+      "license": "OFL",
+      "date_added": "2016-03-01",
+      "designer": [
+        "John Harrington"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bentham",
+      "license": "OFL",
+      "date_added": "2010-11-30",
+      "designer": [
+        "Ben Weiner"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Berkshire Swash",
+      "license": "OFL",
+      "date_added": "2012-03-14",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Besley",
+      "license": "OFL",
+      "date_added": "2021-01-05",
+      "designer": [
+        "Owen Earl"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Betania Patmos",
+      "license": "OFL",
+      "date_added": "2026-02-12",
+      "designer": [
+        "Carolina Giovagnoli"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Betania Patmos GDL",
+      "license": "OFL",
+      "date_added": "2026-02-12",
+      "designer": [
+        "Carolina Giovagnoli"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Betania Patmos In",
+      "license": "OFL",
+      "date_added": "2026-02-12",
+      "designer": [
+        "Carolina Giovagnoli"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Betania Patmos In GDL",
+      "license": "OFL",
+      "date_added": "2026-02-12",
+      "designer": [
+        "Carolina Giovagnoli"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Beth Ellen",
+      "license": "OFL",
+      "date_added": "2019-05-09",
+      "designer": [
+        "Rob Jelinski",
+        "Alyson Fraser Diaz"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bevan",
+      "license": "OFL",
+      "date_added": "2011-02-23",
+      "designer": [
+        "Vernon Adams"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "BhuTuka Expanded One",
+      "license": "OFL",
+      "date_added": "2022-01-21",
+      "designer": [
+        "Erin McLaughlin"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Big Shoulders",
+      "license": "OFL",
+      "date_added": "2025-02-05",
+      "designer": [
+        "Patric King"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Big Shoulders Inline",
+      "license": "OFL",
+      "date_added": "2025-02-05",
+      "designer": [
+        "Patric King"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Big Shoulders Stencil",
+      "license": "OFL",
+      "date_added": "2025-02-05",
+      "designer": [
+        "Patric King"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bigelow Rules",
+      "license": "OFL",
+      "date_added": "2012-11-02",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bigshot One",
+      "license": "OFL",
+      "date_added": "2011-05-04",
+      "designer": [
+        "Gesine Todt"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bilbo",
+      "license": "OFL",
+      "date_added": "2011-12-07",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bilbo Swash Caps",
+      "license": "OFL",
+      "date_added": "2011-12-13",
+      "designer": [
+        "TypeSETit"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "BioRhyme",
+      "license": "OFL",
+      "date_added": "2016-03-01",
+      "designer": [
+        "Aoife Mooney"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "BioRhyme Expanded",
+      "license": "OFL",
+      "date_added": "2016-06-15",
+      "designer": [
+        "Aoife Mooney"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Birthstone",
+      "license": "OFL",
+      "date_added": "2021-08-06",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Birthstone Bounce",
+      "license": "OFL",
+      "date_added": "2021-09-02",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Biryani",
+      "license": "OFL",
+      "date_added": "2015-04-22",
+      "designer": [
+        "Dan Reynolds",
+        "Mathieu Réguer"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bitcount",
+      "license": "OFL",
+      "date_added": "2025-01-09",
+      "designer": [
+        "Petr van Blokland"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bitcount Grid Double",
+      "license": "OFL",
+      "date_added": "2025-01-09",
+      "designer": [
+        "Petr van Blokland"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bitcount Grid Double Ink",
+      "license": "OFL",
+      "date_added": "2025-09-11",
+      "designer": [
+        "Petr van Blokland"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bitcount Grid Single",
+      "license": "OFL",
+      "date_added": "2025-01-09",
+      "designer": [
+        "Petr van Blokland"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bitcount Grid Single Ink",
+      "license": "OFL",
+      "date_added": "2025-09-11",
+      "designer": [
+        "Petr van Blokland"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bitcount Ink",
+      "license": "OFL",
+      "date_added": "2025-09-11",
+      "designer": [
+        "Petr van Blokland"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bitcount Prop Double",
+      "license": "OFL",
+      "date_added": "2025-01-09",
+      "designer": [
+        "Petr van Blokland"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bitcount Prop Double Ink",
+      "license": "OFL",
+      "date_added": "2025-09-11",
+      "designer": [
+        "Petr van Blokland"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bitcount Prop Single",
+      "license": "OFL",
+      "date_added": "2025-01-09",
+      "designer": [
+        "Petr van Blokland"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bitcount Prop Single Ink",
+      "license": "OFL",
+      "date_added": "2025-09-11",
+      "designer": [
+        "Petr van Blokland"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bitcount Single",
+      "license": "OFL",
+      "date_added": "2025-01-09",
+      "designer": [
+        "Petr van Blokland"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bitcount Single Ink",
+      "license": "OFL",
+      "date_added": "2025-09-11",
+      "designer": [
+        "Petr van Blokland"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bitter",
+      "license": "OFL",
+      "date_added": "2011-12-19",
+      "designer": [
+        "Sol Matas"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "BIZ UDGothic",
+      "license": "OFL",
+      "date_added": "2022-03-16",
+      "designer": [
+        "Type Bank Co.",
+        "Morisawa Inc."
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "BIZ UDMincho",
+      "license": "OFL",
+      "date_added": "2022-03-16",
+      "designer": [
+        "Type Bank Co.",
+        "Morisawa Inc."
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "BIZ UDPGothic",
+      "license": "OFL",
+      "date_added": "2022-03-16",
+      "designer": [
+        "Type Bank Co.",
+        "Morisawa Inc."
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "BIZ UDPMincho",
+      "license": "OFL",
+      "date_added": "2022-03-16",
+      "designer": [
+        "Type Bank Co.",
+        "Morisawa Inc."
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "BJCree",
+      "license": "OFL",
+      "date_added": "2026-03-26",
+      "designer": [
+        "SIL International"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Black And White Picture",
+      "license": "OFL",
+      "date_added": "2018-02-27",
+      "designer": [
+        "AsiaSoft Inc."
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Black Han Sans",
+      "license": "OFL",
+      "date_added": "2018-02-23",
+      "designer": [
+        "Zess Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Black Ops One",
+      "license": "OFL",
+      "date_added": "2011-07-27",
+      "designer": [
+        "James Grieshaber",
+        "Eben Sorkin"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Blaka",
+      "license": "OFL",
+      "date_added": "2022-04-25",
+      "designer": [
+        "Mohamed Gaber"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Blaka Hollow",
+      "license": "OFL",
+      "date_added": "2022-04-25",
+      "designer": [
+        "Mohamed Gaber"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Blaka Ink",
+      "license": "OFL",
+      "date_added": "2022-02-26",
+      "designer": [
+        "Mohamed Gaber"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Blinker",
+      "license": "OFL",
+      "date_added": "2019-06-23",
+      "designer": [
+        "Juergen Huber"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bodoni Moda",
+      "license": "OFL",
+      "date_added": "2020-11-25",
+      "designer": [
+        "Owen Earl"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bodoni Moda SC",
+      "license": "OFL",
+      "date_added": "2024-06-25",
+      "designer": [
+        "Owen Earl"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bokor",
+      "license": "OFL",
+      "date_added": "2011-03-02",
+      "designer": [
+        "Danh Hong"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Boldonse",
+      "license": "OFL",
+      "date_added": "2025-03-13",
+      "designer": [
+        "Universitype"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Bona Nova",
+      "license": "OFL",
+      "date_added": "2021-04-13",
+      "designer": [
+        "Capitalics",
+        "Mateusz Machalski",
+        "Andrzej Heidrich"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
