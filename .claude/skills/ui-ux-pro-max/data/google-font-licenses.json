@@ -5278,3 +5278,1363 @@
       "name": "Fjalla One",
       "license": "OFL",
       "date_added": "2012-10-27",
+      "designer": [
+        "Sorkin Type",
+        "Irina Smirnova"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Fjord One",
+      "license": "OFL",
+      "date_added": "2011-11-02",
+      "designer": [
+        "Viktoriya Grabowska"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Flamenco",
+      "license": "OFL",
+      "date_added": "2011-12-19",
+      "designer": [
+        "LatinoType"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Flavors",
+      "license": "OFL",
+      "date_added": "2011-12-19",
+      "designer": [
+        "Sideshow"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Fleur De Leah",
+      "license": "OFL",
+      "date_added": "2021-09-02",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Flow Block",
+      "license": "OFL",
+      "date_added": "2021-10-21",
+      "designer": [
+        "Dan Ross"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Flow Circular",
+      "license": "OFL",
+      "date_added": "2021-10-21",
+      "designer": [
+        "Dan Ross"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Flow Rounded",
+      "license": "OFL",
+      "date_added": "2021-10-21",
+      "designer": [
+        "Dan Ross"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Foldit",
+      "license": "OFL",
+      "date_added": "2022-10-02",
+      "designer": [
+        "Sophia Tai"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Fondamento",
+      "license": "OFL",
+      "date_added": "2011-11-16",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Fontdiner Swanky",
+      "license": "APACHE2",
+      "date_added": "2011-01-06",
+      "designer": [
+        "Font Diner"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Forum",
+      "license": "OFL",
+      "date_added": "2011-07-06",
+      "designer": [
+        "Denis Masharov"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Fragment Mono",
+      "license": "OFL",
+      "date_added": "2022-10-23",
+      "designer": [
+        "Wei Huang",
+        "URW Design Studio"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Francois One",
+      "license": "OFL",
+      "date_added": "2011-05-04",
+      "designer": [
+        "Vernon Adams"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Frank Ruhl Libre",
+      "license": "OFL",
+      "date_added": "2016-06-20",
+      "designer": [
+        "Yanek Iontef"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Fraunces",
+      "license": "OFL",
+      "date_added": "2020-07-23",
+      "designer": [
+        "Undercase Type",
+        "Phaedra Charles",
+        "Flavia Zimbardi"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Freckle Face",
+      "license": "OFL",
+      "date_added": "2012-11-26",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Fredericka the Great",
+      "license": "OFL",
+      "date_added": "2011-12-19",
+      "designer": [
+        "Tart Workshop"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Fredoka",
+      "license": "OFL",
+      "date_added": "2021-12-15",
+      "designer": [
+        "Milena Brandão",
+        "Hafontia"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Freehand",
+      "license": "OFL",
+      "date_added": "2011-03-02",
+      "designer": [
+        "Danh Hong"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Freeman",
+      "license": "OFL",
+      "date_added": "2024-05-01",
+      "designer": [
+        "Rodrigo Fuenzalida",
+        "Aoife Mooney",
+        "Vernon Adams"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Fresca",
+      "license": "OFL",
+      "date_added": "2011-12-07",
+      "designer": [
+        "Fontstage"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Frijole",
+      "license": "OFL",
+      "date_added": "2011-12-19",
+      "designer": [
+        "Sideshow"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Fruktur",
+      "license": "OFL",
+      "date_added": "2013-01-16",
+      "designer": [
+        "Viktoriya Grabowska",
+        "Eben Sorkin"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Fugaz One",
+      "license": "OFL",
+      "date_added": "2011-12-19",
+      "designer": [
+        "LatinoType"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Fuggles",
+      "license": "OFL",
+      "date_added": "2021-04-29",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Funnel Display",
+      "license": "OFL",
+      "date_added": "2024-11-05",
+      "designer": [
+        "NORD ID",
+        "Kristian Möller"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Funnel Sans",
+      "license": "OFL",
+      "date_added": "2024-11-05",
+      "designer": [
+        "NORD ID",
+        "Kristian Möller"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Fustat",
+      "license": "OFL",
+      "date_added": "2024-06-04",
+      "designer": [
+        "Mohamed Gaber",
+        "Laura Garcia Mut",
+        "Khaled Hosny"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Fuzzy Bubbles",
+      "license": "OFL",
+      "date_added": "2021-11-02",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Ga Maamli",
+      "license": "OFL",
+      "date_added": "2024-06-25",
+      "designer": [
+        "Afotey Clement Nii Odai",
+        "Ama Diaka",
+        "David Abbey-Thompson"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gabarito",
+      "license": "OFL",
+      "date_added": "2023-09-12",
+      "designer": [
+        "Naipe Foundry",
+        "Leandro Assis",
+        "Álvaro Franca",
+        "Felipe Casaprima"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gabriela",
+      "license": "OFL",
+      "date_added": "2013-03-06",
+      "designer": [
+        "Eduardo Tunni"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gaegu",
+      "license": "OFL",
+      "date_added": "2018-02-28",
+      "designer": [
+        "JIKJI SOFT"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gafata",
+      "license": "OFL",
+      "date_added": "2012-10-31",
+      "designer": [
+        "Lautaro Hourcade"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gajraj One",
+      "license": "OFL",
+      "date_added": "2023-01-22",
+      "designer": [
+        "Saurabh Sharma"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Galada",
+      "license": "OFL",
+      "date_added": "2016-06-20",
+      "designer": [
+        "Black Foundry"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Galdeano",
+      "license": "OFL",
+      "date_added": "2011-12-07",
+      "designer": [
+        "Dario Manuel Muhafara"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Galindo",
+      "license": "OFL",
+      "date_added": "2012-08-13",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gamja Flower",
+      "license": "OFL",
+      "date_added": "2018-02-23",
+      "designer": [
+        "YoonDesign Inc"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gantari",
+      "license": "OFL",
+      "date_added": "2022-05-25",
+      "designer": [
+        "Lafontype"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gasoek One",
+      "license": "OFL",
+      "date_added": "2023-05-17",
+      "designer": [
+        "Jiashuo Zhang",
+        "JAMO"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gayathri",
+      "license": "OFL",
+      "date_added": "2019-06-10",
+      "designer": [
+        "SMC",
+        "Binoy Dominic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Geist",
+      "license": "OFL",
+      "date_added": "2024-10-01",
+      "designer": [
+        "Andrés Briganti",
+        "Mateo Zaragoza",
+        "Guillermo Rauch",
+        "Evil Rabbit",
+        "José Rago",
+        "Facundo Santana"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Geist Mono",
+      "license": "OFL",
+      "date_added": "2024-10-02",
+      "designer": [
+        "Andrés Briganti",
+        "Mateo Zaragoza",
+        "Guillermo Rauch",
+        "Evil Rabbit",
+        "José Rago",
+        "Facundo Santana"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Geist Pixel",
+      "license": "OFL",
+      "date_added": "2026-06-29",
+      "designer": [
+        "Andrés Briganti",
+        "Evil Rabbit",
+        "Guillermo Rauch"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gelasio",
+      "license": "OFL",
+      "date_added": "2019-12-03",
+      "designer": [
+        "Eben Sorkin"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gemunu Libre",
+      "license": "OFL",
+      "date_added": "2017-05-29",
+      "designer": [
+        "Mooniak"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Genos",
+      "license": "OFL",
+      "date_added": "2021-10-07",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gentium Book Plus",
+      "license": "OFL",
+      "date_added": "2022-05-18",
+      "designer": [
+        "SIL International"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gentium Plus",
+      "license": "OFL",
+      "date_added": "2022-05-13",
+      "designer": [
+        "SIL International"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Geo",
+      "license": "OFL",
+      "date_added": "2010-11-30",
+      "designer": [
+        "Ben Weiner"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Geologica",
+      "license": "OFL",
+      "date_added": "2023-05-29",
+      "designer": [
+        "Monokrom",
+        "Sindre Bremnes",
+        "Frode Helland"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Geom",
+      "license": "OFL",
+      "date_added": "2025-12-08",
+      "designer": [
+        "Thanos Poulakidas"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Geomini",
+      "license": "OFL",
+      "date_added": "2026-07-08",
+      "designer": [
+        "FontBob"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Georama",
+      "license": "OFL",
+      "date_added": "2020-07-01",
+      "designer": [
+        "Production Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Geostar",
+      "license": "OFL",
+      "date_added": "2011-08-10",
+      "designer": [
+        "Joe Prince"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Geostar Fill",
+      "license": "OFL",
+      "date_added": "2011-08-10",
+      "designer": [
+        "Joe Prince"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Germania One",
+      "license": "OFL",
+      "date_added": "2012-01-18",
+      "designer": [
+        "John Vargas Beltrán"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "GFS Didot",
+      "license": "OFL",
+      "date_added": "2010-09-21",
+      "designer": [
+        "Greek Font Society"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "GFS Neohellenic",
+      "license": "OFL",
+      "date_added": "2010-09-21",
+      "designer": [
+        "Greek Font Society"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gideon Roman",
+      "license": "OFL",
+      "date_added": "2021-08-26",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gidole",
+      "license": "OFL",
+      "date_added": "2025-03-13",
+      "designer": [
+        "Andreas Larsen"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gidugu",
+      "license": "OFL",
+      "date_added": "2014-12-10",
+      "designer": [
+        "Purushoth Kumar Guttula"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gilda Display",
+      "license": "OFL",
+      "date_added": "2012-10-31",
+      "designer": [
+        "Eduardo Tunni"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Girassol",
+      "license": "OFL",
+      "date_added": "2019-12-05",
+      "designer": [
+        "Liam Spradlin"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Give You Glory",
+      "license": "OFL",
+      "date_added": "2011-07-13",
+      "designer": [
+        "Kimberly Geswein"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Glass Antiqua",
+      "license": "OFL",
+      "date_added": "2012-02-22",
+      "designer": [
+        "Denis Masharov"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Glegoo",
+      "license": "OFL",
+      "date_added": "2012-01-25",
+      "designer": [
+        "Eduardo Tunni"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gloock",
+      "license": "OFL",
+      "date_added": "2023-01-05",
+      "designer": [
+        "Duarte Pinto"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gloria Hallelujah",
+      "license": "OFL",
+      "date_added": "2011-07-27",
+      "designer": [
+        "Kimberly Geswein"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Glory",
+      "license": "OFL",
+      "date_added": "2021-06-17",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gluten",
+      "license": "OFL",
+      "date_added": "2021-09-02",
+      "designer": [
+        "Tyler Finck",
+        "ETC"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Goblin One",
+      "license": "OFL",
+      "date_added": "2011-06-29",
+      "designer": [
+        "Riccardo De Franceschi"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gochi Hand",
+      "license": "OFL",
+      "date_added": "2011-10-05",
+      "designer": [
+        "HT Fonts"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Goldman",
+      "license": "OFL",
+      "date_added": "2020-07-21",
+      "designer": [
+        "Jaikishan Patel"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Golos Text",
+      "license": "OFL",
+      "date_added": "2023-01-05",
+      "designer": [
+        "Alexandra Korolkova",
+        "Vitaly Kuzmin"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Google Sans Code",
+      "license": "OFL",
+      "date_added": "2025-02-26",
+      "designer": [
+        "Google",
+        "Universal Thirst"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gorditas",
+      "license": "OFL",
+      "date_added": "2012-03-14",
+      "designer": [
+        "Gustavo Dipre"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gothic A1",
+      "license": "OFL",
+      "date_added": "2018-02-24",
+      "designer": [
+        "HanYang I&C Co"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gotu",
+      "license": "OFL",
+      "date_added": "2020-01-09",
+      "designer": [
+        "Ek Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Goudy Bookletter 1911",
+      "license": "OFL",
+      "date_added": "2011-02-09",
+      "designer": [
+        "Barry Schwartz"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gowun Batang",
+      "license": "OFL",
+      "date_added": "2021-06-10",
+      "designer": [
+        "Yanghee Ryu"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gowun Dodum",
+      "license": "OFL",
+      "date_added": "2021-06-10",
+      "designer": [
+        "Yanghee Ryu"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Graduate",
+      "license": "OFL",
+      "date_added": "2012-03-14",
+      "designer": [
+        "Eduardo Tunni"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Grand Hotel",
+      "license": "OFL",
+      "date_added": "2012-11-30",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Grandiflora One",
+      "license": "OFL",
+      "date_added": "2023-05-17",
+      "designer": [
+        "Haesung Cho",
+        "JAMO"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Grandstander",
+      "license": "OFL",
+      "date_added": "2020-07-23",
+      "designer": [
+        "Tyler Finck",
+        "ETC"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Grape Nuts",
+      "license": "OFL",
+      "date_added": "2022-02-17",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gravitas One",
+      "license": "OFL",
+      "date_added": "2011-06-29",
+      "designer": [
+        "Riccardo De Franceschi"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Great Vibes",
+      "license": "OFL",
+      "date_added": "2012-03-29",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Grechen Fuemen",
+      "license": "OFL",
+      "date_added": "2021-09-02",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Grenze",
+      "license": "OFL",
+      "date_added": "2018-09-18",
+      "designer": [
+        "Omnibus-Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Grenze Gotisch",
+      "license": "OFL",
+      "date_added": "2020-05-17",
+      "designer": [
+        "Omnibus-Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Grey Qo",
+      "license": "OFL",
+      "date_added": "2021-09-02",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Griffy",
+      "license": "OFL",
+      "date_added": "2012-09-06",
+      "designer": [
+        "Neapolitan"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gruppo",
+      "license": "OFL",
+      "date_added": "2010-12-20",
+      "designer": [
+        "Vernon Adams"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gudea",
+      "license": "OFL",
+      "date_added": "2012-01-18",
+      "designer": [
+        "Agustina Mingote"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gugi",
+      "license": "OFL",
+      "date_added": "2018-02-23",
+      "designer": [
+        "TAE System & Typefaces Co."
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gulzar",
+      "license": "OFL",
+      "date_added": "2022-05-13",
+      "designer": [
+        "Borna Izadpanah",
+        "Fiona Ross",
+        "Alice Savoie",
+        "Simon Cozens"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gupter",
+      "license": "OFL",
+      "date_added": "2019-11-13",
+      "designer": [
+        "Octavio Pardo"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gurajada",
+      "license": "OFL",
+      "date_added": "2015-01-08",
+      "designer": [
+        "Purushoth Kumar Guttula"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gveret Levin",
+      "license": "OFL",
+      "date_added": "2026-02-12",
+      "designer": [
+        "AlefAlefAlef"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Gwendolyn",
+      "license": "OFL",
+      "date_added": "2021-11-02",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Habibi",
+      "license": "OFL",
+      "date_added": "2011-12-19",
+      "designer": [
+        "Magnus Gaarde"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Hachi Maru Pop",
+      "license": "OFL",
+      "date_added": "2020-12-14",
+      "designer": [
+        "Nonty"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Hahmlet",
+      "license": "OFL",
+      "date_added": "2021-05-13",
+      "designer": [
+        "Hypertype"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Halant",
+      "license": "OFL",
+      "date_added": "2014-08-27",
+      "designer": [
+        "Indian Type Foundry"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Hammersmith One",
+      "license": "OFL",
+      "date_added": "2011-06-29",
+      "designer": [
+        "Nicole Fally"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Hanalei",
+      "license": "OFL",
+      "date_added": "2012-11-26",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Hanalei Fill",
+      "license": "OFL",
+      "date_added": "2012-11-26",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Handjet",
+      "license": "OFL",
+      "date_added": "2020-09-11",
+      "designer": [
+        "Rosetta",
+        "David Březina"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Handlee",
+      "license": "OFL",
+      "date_added": "2011-12-13",
+      "designer": [
+        "Joe Prince"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Hanken Grotesk",
+      "license": "OFL",
+      "date_added": "2022-11-16",
+      "designer": [
+        "Alfredo Marco Pradil",
+        "Hanken Design Co."
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Hanuman",
+      "license": "OFL",
+      "date_added": "2010-09-21",
+      "designer": [
+        "Danh Hong"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Happy Monkey",
+      "license": "OFL",
+      "date_added": "2012-03-14",
+      "designer": [
+        "Brenda Gallo"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Harmattan",
+      "license": "OFL",
+      "date_added": "2020-07-02",
+      "designer": [
+        "SIL International"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Headland One",
+      "license": "OFL",
+      "date_added": "2012-05-09",
+      "designer": [
+        "Gary Lonergan"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Hedvig Letters Sans",
+      "license": "OFL",
+      "date_added": "2023-11-20",
+      "designer": [
+        "Kanon Foundry",
+        "Alexander Örn",
+        "Tor Weibull",
+        "Hedvig"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Hedvig Letters Serif",
+      "license": "OFL",
+      "date_added": "2023-11-20",
+      "designer": [
+        "Kanon Foundry",
+        "Alexander Örn",
+        "Tor Weibull",
+        "Hedvig"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Heebo",
+      "license": "OFL",
+      "date_added": "2016-06-15",
+      "designer": [
+        "Oded Ezer"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Henny Penny",
+      "license": "OFL",
+      "date_added": "2012-02-22",
+      "designer": [
+        "Brownfox"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Hepta Slab",
+      "license": "OFL",
+      "date_added": "2018-09-19",
+      "designer": [
+        "Mike LaGattuta"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Herr Von Muellerhoff",
+      "license": "OFL",
+      "date_added": "2011-11-30",
+      "designer": [
+        "Sudtipos"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Hi Melody",
+      "license": "OFL",
+      "date_added": "2018-02-23",
+      "designer": [
+        "YoonDesign Inc"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Hibur Mono",
+      "license": "OFL",
+      "date_added": "2026-07-08",
+      "designer": [
+        "TypeHabesha",
+        "Behailu Berento"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Hina Mincho",
+      "license": "OFL",
+      "date_added": "2021-04-14",
+      "designer": [
+        "Satsuyako"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Hind",
+      "license": "OFL",
+      "date_added": "2014-06-25",
+      "designer": [
+        "Indian Type Foundry"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Hind Guntur",
+      "license": "OFL",
+      "date_added": "2016-06-15",
+      "designer": [
+        "Indian Type Foundry"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Hind Madurai",
+      "license": "OFL",
+      "date_added": "2016-06-15",
+      "designer": [
+        "Indian Type Foundry"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Hind Mysuru",
+      "license": "OFL",
+      "date_added": "2024-12-02",
+      "designer": [
+        "Indian Type Foundry"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Hind Siliguri",
+      "license": "OFL",
+      "date_added": "2016-06-15",
