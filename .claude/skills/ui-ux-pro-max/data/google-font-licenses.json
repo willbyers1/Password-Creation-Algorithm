@@ -10718,3 +10718,1363 @@
       "designer": [
         "Vernon Adams"
       ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Nosifer",
+      "license": "OFL",
+      "date_added": "2011-12-19",
+      "designer": [
+        "Typomondo"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Notable",
+      "license": "OFL",
+      "date_added": "2018-08-02",
+      "designer": [
+        "Eli Block",
+        "Hana Tanimura",
+        "Noemie Le Coz"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Nothing You Could Do",
+      "license": "OFL",
+      "date_added": "2011-05-11",
+      "designer": [
+        "Kimberly Geswein"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noticia Text",
+      "license": "OFL",
+      "date_added": "2012-02-08",
+      "designer": [
+        "JM Solé"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Color Emoji",
+      "license": "OFL",
+      "date_added": "2021-02-16",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Emoji",
+      "license": "OFL",
+      "date_added": "2022-04-29",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Kufi Arabic",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Music",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Naskh Arabic",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Nastaliq Urdu",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Rashi Hebrew",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans",
+      "license": "OFL",
+      "date_added": "2013-02-27",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Adlam",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Adlam Unjoined",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Anatolian Hieroglyphs",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Arabic",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Armenian",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Avestan",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Balinese",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Bamum",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Bassa Vah",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Batak",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Bengali",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Bhaiksuki",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Brahmi",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Buginese",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Buhid",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Canadian Aboriginal",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Carian",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Caucasian Albanian",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Chakma",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Cham",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Cherokee",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Chorasmian",
+      "license": "OFL",
+      "date_added": "2023-05-23",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Coptic",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Cuneiform",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Cypriot",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Cypro Minoan",
+      "license": "OFL",
+      "date_added": "2023-07-10",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Deseret",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Devanagari",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Display",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Duployan",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Egyptian Hieroglyphs",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Elbasan",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Elymaic",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Ethiopic",
+      "license": "OFL",
+      "date_added": "2016-04-15",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Georgian",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Glagolitic",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Gothic",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Grantha",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Gujarati",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Gunjala Gondi",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Gurmukhi",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Hanifi Rohingya",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Hanunoo",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Hatran",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Hebrew",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans HK",
+      "license": "OFL",
+      "date_added": "2019-03-12",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Imperial Aramaic",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Indic Siyaq Numbers",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Inscriptional Pahlavi",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Inscriptional Parthian",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Javanese",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans JP",
+      "license": "OFL",
+      "date_added": "2015-01-29",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Kaithi",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Kannada",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Kawi",
+      "license": "OFL",
+      "date_added": "2023-06-27",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Kayah Li",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Kharoshthi",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Khmer",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Khojki",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Khudawadi",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans KR",
+      "license": "OFL",
+      "date_added": "2018-02-05",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Lao",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Lao Looped",
+      "license": "OFL",
+      "date_added": "2022-09-05",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Lepcha",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Limbu",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Linear A",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Linear B",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Lisu",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Lycian",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Lydian",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Mahajani",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Malayalam",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Mandaic",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Manichaean",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Marchen",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Masaram Gondi",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Math",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Mayan Numerals",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Medefaidrin",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Meetei Mayek",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Mende Kikakui",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Meroitic",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Miao",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Modi",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Mongolian",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Mono",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Mro",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Multani",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Myanmar",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Nabataean",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Nag Mundari",
+      "license": "OFL",
+      "date_added": "2023-05-08",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Nandinagari",
+      "license": "OFL",
+      "date_added": "2023-05-08",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans New Tai Lue",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Newa",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans NKo",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans NKo Unjoined",
+      "license": "OFL",
+      "date_added": "2023-09-26",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Nushu",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Ogham",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Ol Chiki",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Old Hungarian",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Old Italic",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Old North Arabian",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Old Permic",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Old Persian",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Old Sogdian",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Old South Arabian",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Old Turkic",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Oriya",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Osage",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Osmanya",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Pahawh Hmong",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Palmyrene",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Pau Cin Hau",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans PhagsPa",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Phoenician",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Psalter Pahlavi",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Rejang",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Runic",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Samaritan",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Saurashtra",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans SC",
+      "license": "OFL",
+      "date_added": "2018-10-22",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Sharada",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Shavian",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Siddham",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
