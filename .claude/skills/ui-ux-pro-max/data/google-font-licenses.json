@@ -6638,3 +6638,1363 @@
       "name": "Hind Siliguri",
       "license": "OFL",
       "date_added": "2016-06-15",
+      "designer": [
+        "Indian Type Foundry"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Hind Vadodara",
+      "license": "OFL",
+      "date_added": "2016-06-15",
+      "designer": [
+        "Indian Type Foundry"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Holtwood One SC",
+      "license": "OFL",
+      "date_added": "2011-05-04",
+      "designer": [
+        "Vernon Adams"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Homemade Apple",
+      "license": "APACHE2",
+      "date_added": "2011-01-06",
+      "designer": [
+        "Font Diner"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Homenaje",
+      "license": "OFL",
+      "date_added": "2012-01-18",
+      "designer": [
+        "Constanza Artigas Preller",
+        "Agustina Mingote"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Honk",
+      "license": "OFL",
+      "date_added": "2024-01-23",
+      "designer": [
+        "Ek Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Host Grotesk",
+      "license": "OFL",
+      "date_added": "2024-11-05",
+      "designer": [
+        "Element Type",
+        "Doğukan Karapınar",
+        "İbrahim Kaçtıoğlu"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Hubballi",
+      "license": "OFL",
+      "date_added": "2021-12-16",
+      "designer": [
+        "Erin McLaughlin"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Hubot Sans",
+      "license": "OFL",
+      "date_added": "2024-11-04",
+      "designer": [
+        "Tobias Bjerrome Ahlin",
+        "Github",
+        "Degarism Studio",
+        "Sebastian Carewe"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Huninn",
+      "license": "OFL",
+      "date_added": "2025-06-11",
+      "designer": [
+        "justfont"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Hurricane",
+      "license": "OFL",
+      "date_added": "2021-10-07",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Iansui",
+      "license": "OFL",
+      "date_added": "2025-03-03",
+      "designer": [
+        "But Ko"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Ibarra Real Nova",
+      "license": "OFL",
+      "date_added": "2019-11-04",
+      "designer": [
+        "José María Ribagorda",
+        "Octavio Pardo"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "IBM Plex Mono",
+      "license": "OFL",
+      "date_added": "2018-03-12",
+      "designer": [
+        "Mike Abbink",
+        "Bold Monday"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "IBM Plex Sans",
+      "license": "OFL",
+      "date_added": "2018-03-11",
+      "designer": [
+        "Mike Abbink",
+        "Bold Monday"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "IBM Plex Sans Arabic",
+      "license": "OFL",
+      "date_added": "2021-06-17",
+      "designer": [
+        "Mike Abbink",
+        "Bold Monday",
+        "Khajag Apelian",
+        "Wael Morcos"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "IBM Plex Sans Condensed",
+      "license": "OFL",
+      "date_added": "2018-03-12",
+      "designer": [
+        "Mike Abbink",
+        "Bold Monday"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "IBM Plex Sans Devanagari",
+      "license": "OFL",
+      "date_added": "2021-06-18",
+      "designer": [
+        "Mike Abbink",
+        "Bold Monday"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "IBM Plex Sans Hebrew",
+      "license": "OFL",
+      "date_added": "2021-06-18",
+      "designer": [
+        "Mike Abbink",
+        "Bold Monday"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "IBM Plex Sans JP",
+      "license": "OFL",
+      "date_added": "2022-09-11",
+      "designer": [
+        "Mike Abbink",
+        "Bold Monday"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "IBM Plex Sans KR",
+      "license": "OFL",
+      "date_added": "2021-06-18",
+      "designer": [
+        "Mike Abbink",
+        "Bold Monday"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "IBM Plex Sans Thai",
+      "license": "OFL",
+      "date_added": "2021-06-18",
+      "designer": [
+        "Mike Abbink",
+        "Bold Monday"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "IBM Plex Sans Thai Looped",
+      "license": "OFL",
+      "date_added": "2021-06-18",
+      "designer": [
+        "Mike Abbink",
+        "Bold Monday"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "IBM Plex Serif",
+      "license": "OFL",
+      "date_added": "2018-03-11",
+      "designer": [
+        "Mike Abbink",
+        "Bold Monday"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Iceberg",
+      "license": "OFL",
+      "date_added": "2012-01-25",
+      "designer": [
+        "Cyreal"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Iceland",
+      "license": "OFL",
+      "date_added": "2011-11-23",
+      "designer": [
+        "Cyreal"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Idiqlat",
+      "license": "OFL",
+      "date_added": "2026-02-12",
+      "designer": [
+        "SIL International"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "IM Fell Double Pica",
+      "license": "OFL",
+      "date_added": "2010-05-17",
+      "designer": [
+        "Igino Marini"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "IM Fell Double Pica SC",
+      "license": "OFL",
+      "date_added": "2010-05-17",
+      "designer": [
+        "Igino Marini"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "IM Fell DW Pica",
+      "license": "OFL",
+      "date_added": "2010-05-17",
+      "designer": [
+        "Igino Marini"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "IM Fell DW Pica SC",
+      "license": "OFL",
+      "date_added": "2010-05-17",
+      "designer": [
+        "Igino Marini"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "IM Fell English",
+      "license": "OFL",
+      "date_added": "2010-05-17",
+      "designer": [
+        "Igino Marini"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "IM Fell English SC",
+      "license": "OFL",
+      "date_added": "2010-05-17",
+      "designer": [
+        "Igino Marini"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "IM Fell French Canon",
+      "license": "OFL",
+      "date_added": "2010-05-17",
+      "designer": [
+        "Igino Marini"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "IM Fell French Canon SC",
+      "license": "OFL",
+      "date_added": "2010-05-17",
+      "designer": [
+        "Igino Marini"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "IM Fell Great Primer",
+      "license": "OFL",
+      "date_added": "2010-05-17",
+      "designer": [
+        "Igino Marini"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "IM Fell Great Primer SC",
+      "license": "OFL",
+      "date_added": "2010-05-17",
+      "designer": [
+        "Igino Marini"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Imbue",
+      "license": "OFL",
+      "date_added": "2020-12-02",
+      "designer": [
+        "Tyler Finck",
+        "ETC"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Imperial Script",
+      "license": "OFL",
+      "date_added": "2021-11-18",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Imprima",
+      "license": "OFL",
+      "date_added": "2012-03-14",
+      "designer": [
+        "Eduardo Tunni"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Inclusive Sans",
+      "license": "OFL",
+      "date_added": "2023-08-04",
+      "designer": [
+        "Olivia King"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Inconsolata",
+      "license": "OFL",
+      "date_added": "2010-02-19",
+      "designer": [
+        "Raph Levien"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Inder",
+      "license": "OFL",
+      "date_added": "2011-12-19",
+      "designer": [
+        "Sorkin Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Indie Flower",
+      "license": "OFL",
+      "date_added": "2011-03-09",
+      "designer": [
+        "Kimberly Geswein"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Ingrid Darling",
+      "license": "OFL",
+      "date_added": "2022-03-11",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Inika",
+      "license": "OFL",
+      "date_added": "2012-01-11",
+      "designer": [
+        "Constanza Artigas"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Inknut Antiqua",
+      "license": "OFL",
+      "date_added": "2015-05-20",
+      "designer": [
+        "Claus Eggers Sørensen"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Inria Sans",
+      "license": "OFL",
+      "date_added": "2019-12-05",
+      "designer": [
+        "Grégori Vincens",
+        "Jérémie Hornus"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Inria Serif",
+      "license": "OFL",
+      "date_added": "2019-12-05",
+      "designer": [
+        "Grégori Vincens",
+        "Jérémie Hornus"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Inspiration",
+      "license": "OFL",
+      "date_added": "2021-11-26",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Instrument Sans",
+      "license": "OFL",
+      "date_added": "2023-05-08",
+      "designer": [
+        "Rodrigo Fuenzalida",
+        "Jordan Egstad"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Instrument Serif",
+      "license": "OFL",
+      "date_added": "2023-03-21",
+      "designer": [
+        "Rodrigo Fuenzalida",
+        "Jordan Egstad"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Intel One Mono",
+      "license": "OFL",
+      "date_added": "2025-07-14",
+      "designer": [
+        "Intel Corporation",
+        "Frere-Jones Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Inter",
+      "license": "OFL",
+      "date_added": "2020-01-24",
+      "designer": [
+        "Rasmus Andersson"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Inter Tight",
+      "license": "OFL",
+      "date_added": "2022-07-22",
+      "designer": [
+        "Rasmus Andersson"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Iosevka Charon",
+      "license": "OFL",
+      "date_added": "2026-03-10",
+      "designer": [
+        "Juliette Pluto"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Iosevka Charon Mono",
+      "license": "OFL",
+      "date_added": "2026-03-10",
+      "designer": [
+        "Juliette Pluto"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Irish Grover",
+      "license": "APACHE2",
+      "date_added": "2011-03-16",
+      "designer": [
+        "Sideshow"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Island Moments",
+      "license": "OFL",
+      "date_added": "2021-11-18",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Istok Web",
+      "license": "OFL",
+      "date_added": "2011-07-13",
+      "designer": [
+        "Andrey V. Panov"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Italiana",
+      "license": "OFL",
+      "date_added": "2012-03-14",
+      "designer": [
+        "Santiago Orozco"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Italianno",
+      "license": "OFL",
+      "date_added": "2011-12-19",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Itim",
+      "license": "OFL",
+      "date_added": "2015-07-01",
+      "designer": [
+        "Cadson Demak"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Jacquard 12",
+      "license": "OFL",
+      "date_added": "2024-05-09",
+      "designer": [
+        "Sarah Cadigan-Fried"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Jacquard 12 Charted",
+      "license": "OFL",
+      "date_added": "2024-04-10",
+      "designer": [
+        "Sarah Cadigan-Fried"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Jacquard 24",
+      "license": "OFL",
+      "date_added": "2024-04-10",
+      "designer": [
+        "Sarah Cadigan-Fried"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Jacquard 24 Charted",
+      "license": "OFL",
+      "date_added": "2024-03-14",
+      "designer": [
+        "Sarah Cadigan-Fried"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Jacquarda Bastarda 9",
+      "license": "OFL",
+      "date_added": "2024-01-24",
+      "designer": [
+        "Sarah Cadigan-Fried"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Jacquarda Bastarda 9 Charted",
+      "license": "OFL",
+      "date_added": "2024-04-10",
+      "designer": [
+        "Sarah Cadigan-Fried"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Jacques Francois",
+      "license": "OFL",
+      "date_added": "2012-09-07",
+      "designer": [
+        "Cyreal"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Jacques Francois Shadow",
+      "license": "OFL",
+      "date_added": "2012-09-07",
+      "designer": [
+        "Cyreal"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Jaini",
+      "license": "OFL",
+      "date_added": "2024-05-01",
+      "designer": [
+        "Ek Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Jaini Purva",
+      "license": "OFL",
+      "date_added": "2024-05-01",
+      "designer": [
+        "Ek Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Jaldi",
+      "license": "OFL",
+      "date_added": "2015-04-22",
+      "designer": [
+        "Omnibus-Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Jaro",
+      "license": "OFL",
+      "date_added": "2024-03-14",
+      "designer": [
+        "Agyei Archer",
+        "Céline Hurka",
+        "Mirko Velimirović"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Jersey 10",
+      "license": "OFL",
+      "date_added": "2024-04-10",
+      "designer": [
+        "Sarah Cadigan-Fried"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Jersey 10 Charted",
+      "license": "OFL",
+      "date_added": "2024-04-10",
+      "designer": [
+        "Sarah Cadigan-Fried"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Jersey 15",
+      "license": "OFL",
+      "date_added": "2024-04-10",
+      "designer": [
+        "Sarah Cadigan-Fried"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Jersey 15 Charted",
+      "license": "OFL",
+      "date_added": "2024-04-10",
+      "designer": [
+        "Sarah Cadigan-Fried"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Jersey 20",
+      "license": "OFL",
+      "date_added": "2024-04-10",
+      "designer": [
+        "Sarah Cadigan-Fried"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Jersey 20 Charted",
+      "license": "OFL",
+      "date_added": "2024-04-10",
+      "designer": [
+        "Sarah Cadigan-Fried"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Jersey 25",
+      "license": "OFL",
+      "date_added": "2024-04-10",
+      "designer": [
+        "Sarah Cadigan-Fried"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Jersey 25 Charted",
+      "license": "OFL",
+      "date_added": "2024-05-01",
+      "designer": [
+        "Sarah Cadigan-Fried"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "JetBrains Mono",
+      "license": "OFL",
+      "date_added": "2020-11-18",
+      "designer": [
+        "JetBrains",
+        "Philipp Nurullin",
+        "Konstantin Bulenkov"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Jim Nightshade",
+      "license": "OFL",
+      "date_added": "2012-01-04",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Joan",
+      "license": "OFL",
+      "date_added": "2022-04-28",
+      "designer": [
+        "Paolo Biagini"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Jockey One",
+      "license": "OFL",
+      "date_added": "2011-10-26",
+      "designer": [
+        "TypeTogether"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Jolly Lodger",
+      "license": "OFL",
+      "date_added": "2012-03-14",
+      "designer": [
+        "Font Diner"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Jomhuria",
+      "license": "OFL",
+      "date_added": "2016-06-15",
+      "designer": [
+        "KB Studio"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Jomolhari",
+      "license": "OFL",
+      "date_added": "2019-09-10",
+      "designer": [
+        "Christopher J. Fynn"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Josefin Sans",
+      "license": "OFL",
+      "date_added": "2010-11-17",
+      "designer": [
+        "Santiago Orozco"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Josefin Slab",
+      "license": "OFL",
+      "date_added": "2010-11-17",
+      "designer": [
+        "Santiago Orozco"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Jost",
+      "license": "OFL",
+      "date_added": "2020-02-11",
+      "designer": [
+        "Owen Earl"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Joti One",
+      "license": "OFL",
+      "date_added": "2012-10-31",
+      "designer": [
+        "Eduardo Tunni"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Jua",
+      "license": "OFL",
+      "date_added": "2018-02-24",
+      "designer": [
+        "Woowahan Brothers"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Judson",
+      "license": "OFL",
+      "date_added": "2011-05-04",
+      "designer": [
+        "Daniel Johnson"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Julee",
+      "license": "OFL",
+      "date_added": "2011-09-07",
+      "designer": [
+        "Julián Tunni"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Julius Sans One",
+      "license": "OFL",
+      "date_added": "2012-10-05",
+      "designer": [
+        "Luciano Vergara"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Junge",
+      "license": "OFL",
+      "date_added": "2012-01-18",
+      "designer": [
+        "Cyreal"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Jura",
+      "license": "OFL",
+      "date_added": "2011-05-18",
+      "designer": [
+        "Daniel Johnson",
+        "Cyreal"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Just Another Hand",
+      "license": "APACHE2",
+      "date_added": "2010-12-20",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Just Me Again Down Here",
+      "license": "OFL",
+      "date_added": "2010-12-07",
+      "designer": [
+        "Kimberly Geswein"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "K2D",
+      "license": "OFL",
+      "date_added": "2018-09-10",
+      "designer": [
+        "Cadson Demak"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Kablammo",
+      "license": "OFL",
+      "date_added": "2023-06-06",
+      "designer": [
+        "Vectro Type Foundry",
+        "Travis Kochel",
+        "Lizy Gershenzon",
+        "Daria Cohen",
+        "Ethan Cohen"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Kadwa",
+      "license": "OFL",
+      "date_added": "2015-06-17",
+      "designer": [
+        "Sol Matas"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Kaisei Decol",
+      "license": "OFL",
+      "date_added": "2021-05-21",
+      "designer": [
+        "Font-Kai"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Kaisei HarunoUmi",
+      "license": "OFL",
+      "date_added": "2021-05-21",
+      "designer": [
+        "Font-Kai"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Kaisei Opti",
+      "license": "OFL",
+      "date_added": "2021-05-21",
+      "designer": [
+        "Font-Kai"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Kaisei Tokumin",
+      "license": "OFL",
+      "date_added": "2021-05-21",
+      "designer": [
+        "Font-Kai"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Kalam",
+      "license": "OFL",
+      "date_added": "2014-10-17",
+      "designer": [
+        "Indian Type Foundry"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Kalnia",
+      "license": "OFL",
+      "date_added": "2023-12-05",
+      "designer": [
+        "Frida Medrano"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Kalnia Glaze",
+      "license": "OFL",
+      "date_added": "2024-03-26",
+      "designer": [
+        "Frida Medrano"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Kameron",
+      "license": "OFL",
+      "date_added": "2011-06-08",
+      "designer": [
+        "Vernon Adams"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Kanchenjunga",
+      "license": "OFL",
+      "date_added": "2025-04-17",
+      "designer": [
+        "Becca Hirsbrunner Spalinger"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Kanit",
+      "license": "OFL",
+      "date_added": "2015-12-07",
+      "designer": [
+        "Cadson Demak"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Kantumruy Pro",
+      "license": "OFL",
+      "date_added": "2022-05-12",
+      "designer": [
+        "Tep Sovichet",
+        "Wei Huang"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Kapakana",
+      "license": "OFL",
+      "date_added": "2025-05-20",
+      "designer": [
+        "Kousuke Nagai"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Karantina",
+      "license": "OFL",
+      "date_added": "2021-03-11",
+      "designer": [
+        "Rony Koch"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Karla",
+      "license": "OFL",
+      "date_added": "2012-03-14",
+      "designer": [
+        "Jonny Pinhorn"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Karla Tamil Inclined",
+      "license": "OFL",
+      "date_added": "2024-10-28",
+      "designer": [
+        "Jonathan Pinhorn"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Karla Tamil Upright",
+      "license": "OFL",
+      "date_added": "2024-10-28",
+      "designer": [
+        "Jonathan Pinhorn"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Karma",
+      "license": "OFL",
+      "date_added": "2014-06-25",
+      "designer": [
+        "Indian Type Foundry"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Katibeh",
+      "license": "OFL",
+      "date_added": "2016-06-15",
+      "designer": [
+        "KB Studio"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Kaushan Script",
+      "license": "OFL",
+      "date_added": "2012-01-25",
+      "designer": [
+        "Impallari Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Kavivanar",
+      "license": "OFL",
+      "date_added": "2016-06-20",
+      "designer": [
+        "Tharique Azeez"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Kavoon",
+      "license": "OFL",
+      "date_added": "2013-01-23",
+      "designer": [
+        "Viktoriya Grabowska"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Kay Pho Du",
+      "license": "OFL",
+      "date_added": "2023-10-23",
+      "designer": [
+        "SIL International"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Kdam Thmor Pro",
+      "license": "OFL",
+      "date_added": "2022-05-11",
+      "designer": [
+        "Tep Sovichet",
+        "Hak Longdey"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Keania One",
+      "license": "OFL",
+      "date_added": "2012-10-31",
+      "designer": [
+        "Julia Petretta"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Kedebideri",
+      "license": "OFL",
+      "date_added": "2025-09-10",
+      "designer": [
+        "SIL International"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Kelly Slab",
+      "license": "OFL",
+      "date_added": "2011-07-27",
+      "designer": [
+        "Denis Masharov"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Kenia",
+      "license": "OFL",
+      "date_added": "2010-12-15",
+      "designer": [
+        "Julia Petretta"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Khand",
+      "license": "OFL",
+      "date_added": "2014-07-14",
+      "designer": [
+        "Indian Type Foundry"
+      ],
