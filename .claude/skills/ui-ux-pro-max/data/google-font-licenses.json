@@ -16158,3 +16158,1363 @@
       "license": "OFL",
       "date_added": "2022-05-02",
       "designer": [
+        "Font Bureau",
+        "David Berlow",
+        "Santiago Orozco",
+        "Irene Vlachou",
+        "Ilya Ruderman",
+        "Yury Ostromentsky",
+        "Mikhail Strukov"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Roboto Mono",
+      "license": "OFL",
+      "date_added": "2025-05-12",
+      "designer": [
+        "Christian Robertson"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Roboto Serif",
+      "license": "OFL",
+      "date_added": "2022-02-10",
+      "designer": [
+        "Commercial Type",
+        "Greg Gazdowicz"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Roboto Slab",
+      "license": "APACHE2",
+      "date_added": "2013-04-10",
+      "designer": [
+        "Christian Robertson"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rochester",
+      "license": "APACHE2",
+      "date_added": "2011-08-03",
+      "designer": [
+        "Sideshow"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rock 3D",
+      "license": "OFL",
+      "date_added": "2020-12-14",
+      "designer": [
+        "Shibuya Font"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rock Salt",
+      "license": "APACHE2",
+      "date_added": "2011-01-06",
+      "designer": [
+        "Sideshow"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "RocknRoll One",
+      "license": "OFL",
+      "date_added": "2020-12-15",
+      "designer": [
+        "Fontworks Inc."
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rokkitt",
+      "license": "OFL",
+      "date_added": "2011-07-27",
+      "designer": [
+        "Vernon Adams"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Romanesco",
+      "license": "OFL",
+      "date_added": "2012-08-13",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Ropa Sans",
+      "license": "OFL",
+      "date_added": "2012-01-25",
+      "designer": [
+        "Botjo Nikoltchev"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rosario",
+      "license": "OFL",
+      "date_added": "2011-09-07",
+      "designer": [
+        "Omnibus-Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rosarivo",
+      "license": "OFL",
+      "date_added": "2012-03-29",
+      "designer": [
+        "Pablo Ugerman"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rouge Script",
+      "license": "OFL",
+      "date_added": "2012-01-11",
+      "designer": [
+        "Sabrina Mariela Lopez"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rowdies",
+      "license": "OFL",
+      "date_added": "2019-10-10",
+      "designer": [
+        "Jaikishan Patel"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rozha One",
+      "license": "OFL",
+      "date_added": "2014-08-13",
+      "designer": [
+        "Indian Type Foundry"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rubik",
+      "license": "OFL",
+      "date_added": "2015-07-22",
+      "designer": [
+        "Hubert and Fischer",
+        "Meir Sadan",
+        "Cyreal",
+        "Daniel Grumer",
+        "Omaima Dajani"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rubik 80s Fade",
+      "license": "OFL",
+      "date_added": "2022-11-24",
+      "designer": [
+        "NaN",
+        "Luke Prowse"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rubik Beastly",
+      "license": "OFL",
+      "date_added": "2021-09-02",
+      "designer": [
+        "NaN",
+        "Luke Prowse"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rubik Broken Fax",
+      "license": "OFL",
+      "date_added": "2023-12-13",
+      "designer": [
+        "NaN",
+        "Luke Prowse"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rubik Bubbles",
+      "license": "OFL",
+      "date_added": "2022-02-17",
+      "designer": [
+        "NaN",
+        "Luke Prowse"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rubik Burned",
+      "license": "OFL",
+      "date_added": "2022-06-15",
+      "designer": [
+        "NaN",
+        "Luke Prowse"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rubik Dirt",
+      "license": "OFL",
+      "date_added": "2022-06-15",
+      "designer": [
+        "NaN",
+        "Luke Prowse"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rubik Distressed",
+      "license": "OFL",
+      "date_added": "2022-06-15",
+      "designer": [
+        "NaN",
+        "Luke Prowse"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rubik Doodle Shadow",
+      "license": "OFL",
+      "date_added": "2023-12-13",
+      "designer": [
+        "NaN",
+        "Luke Prowse"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rubik Doodle Triangles",
+      "license": "OFL",
+      "date_added": "2023-12-13",
+      "designer": [
+        "NaN",
+        "Luke Prowse"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rubik Gemstones",
+      "license": "OFL",
+      "date_added": "2022-11-24",
+      "designer": [
+        "NaN",
+        "Luke Prowse"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rubik Glitch",
+      "license": "OFL",
+      "date_added": "2022-02-17",
+      "designer": [
+        "NaN",
+        "Luke Prowse"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rubik Glitch Pop",
+      "license": "OFL",
+      "date_added": "2024-01-23",
+      "designer": [
+        "NaN",
+        "Luke Prowse"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rubik Iso",
+      "license": "OFL",
+      "date_added": "2022-06-15",
+      "designer": [
+        "NaN",
+        "Luke Prowse"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rubik Lines",
+      "license": "OFL",
+      "date_added": "2023-12-13",
+      "designer": [
+        "NaN",
+        "Luke Prowse"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rubik Maps",
+      "license": "OFL",
+      "date_added": "2023-12-13",
+      "designer": [
+        "NaN",
+        "Luke Prowse"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rubik Marker Hatch",
+      "license": "OFL",
+      "date_added": "2022-06-15",
+      "designer": [
+        "NaN",
+        "Luke Prowse"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rubik Maze",
+      "license": "OFL",
+      "date_added": "2022-06-15",
+      "designer": [
+        "NaN",
+        "Luke Prowse"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rubik Microbe",
+      "license": "OFL",
+      "date_added": "2022-02-17",
+      "designer": [
+        "NaN",
+        "Luke Prowse"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rubik Mono One",
+      "license": "OFL",
+      "date_added": "2014-05-05",
+      "designer": [
+        "Hubert and Fischer"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rubik Moonrocks",
+      "license": "OFL",
+      "date_added": "2022-02-17",
+      "designer": [
+        "NaN",
+        "Luke Prowse"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rubik Pixels",
+      "license": "OFL",
+      "date_added": "2023-03-31",
+      "designer": [
+        "NaN",
+        "Luke Prowse"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rubik Puddles",
+      "license": "OFL",
+      "date_added": "2022-02-17",
+      "designer": [
+        "NaN",
+        "Luke Prowse"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rubik Scribble",
+      "license": "OFL",
+      "date_added": "2023-12-13",
+      "designer": [
+        "NaN",
+        "Luke Prowse"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rubik Spray Paint",
+      "license": "OFL",
+      "date_added": "2022-11-24",
+      "designer": [
+        "NaN",
+        "Luke Prowse"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rubik Storm",
+      "license": "OFL",
+      "date_added": "2022-11-24",
+      "designer": [
+        "NaN",
+        "Luke Prowse"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rubik Vinyl",
+      "license": "OFL",
+      "date_added": "2022-11-24",
+      "designer": [
+        "NaN",
+        "Luke Prowse"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rubik Wet Paint",
+      "license": "OFL",
+      "date_added": "2022-02-17",
+      "designer": [
+        "NaN",
+        "Luke Prowse"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Ruda",
+      "license": "OFL",
+      "date_added": "2012-01-11",
+      "designer": [
+        "Mariela Monsalve",
+        "Angelina Sanchez"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rufina",
+      "license": "OFL",
+      "date_added": "2012-10-31",
+      "designer": [
+        "Martin Sommaruga"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Ruge Boogie",
+      "license": "OFL",
+      "date_added": "2011-12-19",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Ruluko",
+      "license": "OFL",
+      "date_added": "2012-01-11",
+      "designer": [
+        "Ana Sanfelippo",
+        "Angélica Díaz",
+        "Meme Hernández"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rum Raisin",
+      "license": "OFL",
+      "date_added": "2012-11-02",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Ruslan Display",
+      "license": "OFL",
+      "date_added": "2011-05-18",
+      "designer": [
+        "Oleg Snarsky",
+        "Denis Masharov",
+        "Vladimir Rabdu"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Russo One",
+      "license": "OFL",
+      "date_added": "2012-04-04",
+      "designer": [
+        "Jovanny Lemonad"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Ruthie",
+      "license": "OFL",
+      "date_added": "2011-12-19",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Ruwudu",
+      "license": "OFL",
+      "date_added": "2023-08-07",
+      "designer": [
+        "SIL International"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rye",
+      "license": "OFL",
+      "date_added": "2012-08-21",
+      "designer": [
+        "Nicole Fally"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sacramento",
+      "license": "OFL",
+      "date_added": "2012-11-01",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sahitya",
+      "license": "OFL",
+      "date_added": "2015-06-17",
+      "designer": [
+        "Juan Pablo del Peral"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sail",
+      "license": "OFL",
+      "date_added": "2011-12-19",
+      "designer": [
+        "Miguel Hernandez"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Saira",
+      "license": "OFL",
+      "date_added": "2017-07-31",
+      "designer": [
+        "Omnibus-Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Saira Condensed",
+      "license": "OFL",
+      "date_added": "2017-07-31",
+      "designer": [
+        "Omnibus-Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Saira Extra Condensed",
+      "license": "OFL",
+      "date_added": "2017-07-31",
+      "designer": [
+        "Omnibus-Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Saira Semi Condensed",
+      "license": "OFL",
+      "date_added": "2017-07-31",
+      "designer": [
+        "Omnibus-Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Saira Stencil",
+      "license": "OFL",
+      "date_added": "2026-04-02",
+      "designer": [
+        "Hector Gatti",
+        "Omnibus-Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Salsa",
+      "license": "OFL",
+      "date_added": "2011-10-12",
+      "designer": [
+        "John Vargas Beltrán"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sanchez",
+      "license": "OFL",
+      "date_added": "2012-10-31",
+      "designer": [
+        "Daniel Hernandez"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sancreek",
+      "license": "OFL",
+      "date_added": "2011-10-12",
+      "designer": [
+        "Vernon Adams"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sankofa Display",
+      "license": "OFL",
+      "date_added": "2024-07-29",
+      "designer": [
+        "Batsirai Madzonga"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sansation",
+      "license": "OFL",
+      "date_added": "2025-04-17",
+      "designer": [
+        "Bernd Montag"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sansita",
+      "license": "OFL",
+      "date_added": "2016-12-04",
+      "designer": [
+        "Omnibus-Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sansita Swashed",
+      "license": "OFL",
+      "date_added": "2020-08-31",
+      "designer": [
+        "Omnibus-Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sarabun",
+      "license": "OFL",
+      "date_added": "2013-10-28",
+      "designer": [
+        "Suppakit Chalermlarp"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sarala",
+      "license": "OFL",
+      "date_added": "2015-06-17",
+      "designer": [
+        "HT Fonts",
+        "Andres Torresi"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sarina",
+      "license": "OFL",
+      "date_added": "2011-12-19",
+      "designer": [
+        "James Grieshaber"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sarpanch",
+      "license": "OFL",
+      "date_added": "2014-09-03",
+      "designer": [
+        "Indian Type Foundry"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sassy Frass",
+      "license": "OFL",
+      "date_added": "2021-10-12",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Satisfy",
+      "license": "APACHE2",
+      "date_added": "2011-10-12",
+      "designer": [
+        "Sideshow"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Savate",
+      "license": "OFL",
+      "date_added": "2025-06-04",
+      "designer": [
+        "Plomb Type",
+        "Max Esnée"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sawarabi Gothic",
+      "license": "OFL",
+      "date_added": "2018-05-17",
+      "designer": [
+        "mshio"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sawarabi Mincho",
+      "license": "OFL",
+      "date_added": "2018-05-17",
+      "designer": [
+        "mshio"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Scada",
+      "license": "OFL",
+      "date_added": "2012-07-30",
+      "designer": [
+        "Jovanny Lemonad"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Scheherazade New",
+      "license": "OFL",
+      "date_added": "2021-05-12",
+      "designer": [
+        "SIL International"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Schibsted Grotesk",
+      "license": "OFL",
+      "date_added": "2023-03-02",
+      "designer": [
+        "Bakken & Bæck",
+        "Henrik Kongsvoll"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Schoolbell",
+      "license": "APACHE2",
+      "date_added": "2011-01-06",
+      "designer": [
+        "Font Diner"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Science Gothic",
+      "license": "OFL",
+      "date_added": "2025-11-19",
+      "designer": [
+        "Thomas Phinney",
+        "Vassil Kateliev",
+        "Brandon Buerkle"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Scope One",
+      "license": "OFL",
+      "date_added": "2016-06-15",
+      "designer": [
+        "Dalton Maag"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Seaweed Script",
+      "license": "OFL",
+      "date_added": "2012-02-29",
+      "designer": [
+        "Neapolitan"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Secular One",
+      "license": "OFL",
+      "date_added": "2016-03-31",
+      "designer": [
+        "Michal Sahar"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sedan",
+      "license": "OFL",
+      "date_added": "2024-04-10",
+      "designer": [
+        "Sebastián Salazar"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sedan SC",
+      "license": "OFL",
+      "date_added": "2024-05-01",
+      "designer": [
+        "Sebastián Salazar"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sedgwick Ave",
+      "license": "OFL",
+      "date_added": "2017-08-01",
+      "designer": [
+        "Pedro Vergani",
+        "Kevin Burke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sedgwick Ave Display",
+      "license": "OFL",
+      "date_added": "2017-08-01",
+      "designer": [
+        "Pedro Vergani",
+        "Kevin Burke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sekuya",
+      "license": "OFL",
+      "date_added": "2025-12-08",
+      "designer": [
+        "SEKUYA"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sen",
+      "license": "OFL",
+      "date_added": "2020-01-17",
+      "designer": [
+        "Kosal Sen"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Send Flowers",
+      "license": "OFL",
+      "date_added": "2022-03-11",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sevillana",
+      "license": "OFL",
+      "date_added": "2012-02-22",
+      "designer": [
+        "Brownfox"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Seymour One",
+      "license": "OFL",
+      "date_added": "2012-10-24",
+      "designer": [
+        "Vernon Adams"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Shadows Into Light",
+      "license": "OFL",
+      "date_added": "2011-06-08",
+      "designer": [
+        "Kimberly Geswein"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Shadows Into Light Two",
+      "license": "OFL",
+      "date_added": "2012-02-22",
+      "designer": [
+        "Kimberly Geswein"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Shafarik",
+      "license": "OFL",
+      "date_added": "2025-02-11",
+      "designer": [
+        "Aleksandr Andreev"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Shalimar",
+      "license": "OFL",
+      "date_added": "2021-10-14",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Shantell Sans",
+      "license": "OFL",
+      "date_added": "2023-01-16",
+      "designer": [
+        "Shantell Martin",
+        "Arrow Type",
+        "Anya Danilova"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Shanti",
+      "license": "OFL",
+      "date_added": "2011-05-11",
+      "designer": [
+        "Vernon Adams"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Share",
+      "license": "OFL",
+      "date_added": "2012-02-08",
+      "designer": [
+        "Carrois Apostrophe"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Share Tech",
+      "license": "OFL",
+      "date_added": "2012-10-31",
+      "designer": [
+        "Carrois Apostrophe"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Share Tech Mono",
+      "license": "OFL",
+      "date_added": "2012-10-31",
+      "designer": [
+        "Carrois Apostrophe"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Shippori Antique",
+      "license": "OFL",
+      "date_added": "2021-04-14",
+      "designer": [
+        "FONTDASU"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Shippori Antique B1",
+      "license": "OFL",
+      "date_added": "2021-04-14",
+      "designer": [
+        "FONTDASU"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Shippori Mincho",
+      "license": "OFL",
+      "date_added": "2021-01-04",
+      "designer": [
+        "FONTDASU"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Shippori Mincho B1",
+      "license": "OFL",
+      "date_added": "2021-01-04",
+      "designer": [
+        "FONTDASU"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Shizuru",
+      "license": "OFL",
+      "date_added": "2020-12-08",
+      "designer": [
+        "Shibuya Font"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Shojumaru",
+      "license": "OFL",
+      "date_added": "2012-01-25",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Short Stack",
+      "license": "OFL",
+      "date_added": "2011-08-17",
+      "designer": [
+        "James Grieshaber"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Shrikhand",
+      "license": "OFL",
+      "date_added": "2016-06-15",
+      "designer": [
+        "Jonny Pinhorn"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Siemreap",
+      "license": "OFL",
+      "date_added": "2011-04-20",
+      "designer": [
+        "Danh Hong"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sigmar",
+      "license": "OFL",
+      "date_added": "2023-02-23",
+      "designer": [
+        "Vernon Adams"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sigmar One",
+      "license": "OFL",
+      "date_added": "2011-05-04",
+      "designer": [
+        "Vernon Adams"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Signika",
+      "license": "OFL",
+      "date_added": "2011-11-23",
+      "designer": [
+        "Anna Giedryś"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Signika Negative",
+      "license": "OFL",
+      "date_added": "2011-11-23",
+      "designer": [
+        "Anna Giedryś"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Silkscreen",
+      "license": "OFL",
+      "date_added": "2022-06-22",
+      "designer": [
+        "Jason Kottke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Simonetta",
+      "license": "OFL",
+      "date_added": "2012-04-04",
+      "designer": [
+        "Brownfox"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Single Day",
+      "license": "OFL",
+      "date_added": "2018-02-22",
+      "designer": [
+        "DXKorea Inc"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sintony",
+      "license": "OFL",
+      "date_added": "2013-01-30",
+      "designer": [
+        "Eduardo Rodriguez Tunni"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sirin Stencil",
+      "license": "OFL",
+      "date_added": "2012-01-18",
+      "designer": [
+        "Cyreal"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sirivennela",
+      "license": "OFL",
+      "date_added": "2025-08-25",
+      "designer": [
+        "Appaji Ambarisha Darbha"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Six Caps",
+      "license": "OFL",
+      "date_added": "2011-02-16",
+      "designer": [
+        "Vernon Adams"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sixtyfour",
+      "license": "OFL",
+      "date_added": "2024-01-23",
+      "designer": [
+        "Jens Kutílek"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sixtyfour Convergence",
+      "license": "OFL",
+      "date_added": "2024-07-02",
+      "designer": [
+        "Simon Cozens",
+        "Jens Kutílek"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Skranji",
+      "license": "OFL",
+      "date_added": "2012-08-21",
+      "designer": [
+        "Neapolitan"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Slabo 13px",
+      "license": "OFL",
+      "date_added": "2014-05-30",
+      "designer": [
+        "John Hudson"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Slabo 27px",
+      "license": "OFL",
+      "date_added": "2014-05-30",
+      "designer": [
+        "John Hudson"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Slackey",
+      "license": "APACHE2",
+      "date_added": "2011-01-06",
+      "designer": [
+        "Sideshow"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Slackside One",
+      "license": "OFL",
+      "date_added": "2020-12-14",
+      "designer": [
+        "Maniackers Design"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Smokum",
