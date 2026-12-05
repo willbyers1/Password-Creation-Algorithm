@@ -17518,3 +17518,1363 @@
     },
     {
       "name": "Smokum",
+      "license": "APACHE2",
+      "date_added": "2011-08-03",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Smooch",
+      "license": "OFL",
+      "date_added": "2021-11-02",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Smooch Sans",
+      "license": "OFL",
+      "date_added": "2021-12-17",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Smythe",
+      "license": "OFL",
+      "date_added": "2011-04-20",
+      "designer": [
+        "Vernon Adams"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "SN Pro",
+      "license": "OFL",
+      "date_added": "2026-01-27",
+      "designer": [
+        "Tobias Whetton",
+        "Supernotes"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sniglet",
+      "license": "OFL",
+      "date_added": "2010-12-15",
+      "designer": [
+        "Haley Fiege"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Snippet",
+      "license": "OFL",
+      "date_added": "2011-07-20",
+      "designer": [
+        "Gesine Todt"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Snowburst One",
+      "license": "OFL",
+      "date_added": "2012-11-26",
+      "designer": [
+        "Annet Stirling"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sofadi One",
+      "license": "OFL",
+      "date_added": "2012-09-30",
+      "designer": [
+        "Botjo Nikoltchev"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sofia",
+      "license": "OFL",
+      "date_added": "2011-12-19",
+      "designer": [
+        "LatinoType"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sofia Sans",
+      "license": "OFL",
+      "date_added": "2021-01-13",
+      "designer": [
+        "Lettersoup",
+        "Botio Nikoltchev",
+        "Ani Petrova"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sofia Sans Condensed",
+      "license": "OFL",
+      "date_added": "2022-11-16",
+      "designer": [
+        "Lettersoup",
+        "Botio Nikoltchev",
+        "Ani Petrova"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sofia Sans Extra Condensed",
+      "license": "OFL",
+      "date_added": "2022-11-16",
+      "designer": [
+        "Lettersoup",
+        "Botio Nikoltchev",
+        "Ani Petrova"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sofia Sans Semi Condensed",
+      "license": "OFL",
+      "date_added": "2022-11-16",
+      "designer": [
+        "Lettersoup",
+        "Botio Nikoltchev",
+        "Ani Petrova"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Solitreo",
+      "license": "OFL",
+      "date_added": "2022-12-14",
+      "designer": [
+        "Nathan Gross",
+        "Bryan Kirschen"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Solway",
+      "license": "OFL",
+      "date_added": "2018-08-06",
+      "designer": [
+        "Mariya Lish",
+        "The Northern Block"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sometype Mono",
+      "license": "OFL",
+      "date_added": "2023-10-17",
+      "designer": [
+        "Ryoichi Tsunekawa"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Song Myung",
+      "license": "OFL",
+      "date_added": "2018-02-23",
+      "designer": [
+        "JIKJI"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sono",
+      "license": "OFL",
+      "date_added": "2022-07-29",
+      "designer": [
+        "Tyler Finck"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sonsie One",
+      "license": "OFL",
+      "date_added": "2012-01-18",
+      "designer": [
+        "Riccardo De Franceschi"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sora",
+      "license": "OFL",
+      "date_added": "2020-06-10",
+      "designer": [
+        "Jonathan Barnbrook",
+        "Julián Moncada"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sorts Mill Goudy",
+      "license": "OFL",
+      "date_added": "2011-09-07",
+      "designer": [
+        "Barry Schwartz"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sour Gummy",
+      "license": "OFL",
+      "date_added": "2024-11-05",
+      "designer": [
+        "Stefie Justprince"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Source Code Pro",
+      "license": "OFL",
+      "date_added": "2012-09-20",
+      "designer": [
+        "Paul D. Hunt"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Source Sans 3",
+      "license": "OFL",
+      "date_added": "2021-09-17",
+      "designer": [
+        "Paul D. Hunt"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Source Serif 4",
+      "license": "OFL",
+      "date_added": "2021-11-16",
+      "designer": [
+        "Frank Grießhammer"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Space Grotesk",
+      "license": "OFL",
+      "date_added": "2020-10-06",
+      "designer": [
+        "Florian Karsten"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Space Mono",
+      "license": "OFL",
+      "date_added": "2016-06-15",
+      "designer": [
+        "Colophon Foundry"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Special Elite",
+      "license": "APACHE2",
+      "date_added": "2011-04-20",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Special Gothic",
+      "license": "OFL",
+      "date_added": "2025-04-07",
+      "designer": [
+        "Alistair McCready"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Special Gothic Condensed One",
+      "license": "OFL",
+      "date_added": "2025-04-07",
+      "designer": [
+        "Alistair McCready"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Special Gothic Expanded One",
+      "license": "OFL",
+      "date_added": "2025-04-07",
+      "designer": [
+        "Alistair McCready"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Spectral",
+      "license": "OFL",
+      "date_added": "2017-06-12",
+      "designer": [
+        "Production Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Spectral SC",
+      "license": "OFL",
+      "date_added": "2017-10-10",
+      "designer": [
+        "Production Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Spicy Rice",
+      "license": "OFL",
+      "date_added": "2011-12-13",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Spinnaker",
+      "license": "OFL",
+      "date_added": "2011-09-28",
+      "designer": [
+        "Elena Albertoni"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Spirax",
+      "license": "OFL",
+      "date_added": "2011-11-23",
+      "designer": [
+        "Brenda Gallo"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Splash",
+      "license": "OFL",
+      "date_added": "2022-05-18",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Spline Sans",
+      "license": "OFL",
+      "date_added": "2021-11-22",
+      "designer": [
+        "Eben Sorkin",
+        "Mirko Velimirović"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Spline Sans Mono",
+      "license": "OFL",
+      "date_added": "2022-03-27",
+      "designer": [
+        "Eben Sorkin",
+        "Mirko Velimirović"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Squada One",
+      "license": "OFL",
+      "date_added": "2011-12-15",
+      "designer": [
+        "Joe Prince"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Square Peg",
+      "license": "OFL",
+      "date_added": "2022-03-23",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sree Krushnadevaraya",
+      "license": "OFL",
+      "date_added": "2015-01-12",
+      "designer": [
+        "Purushoth Kumar Guttula"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sriracha",
+      "license": "OFL",
+      "date_added": "2015-07-01",
+      "designer": [
+        "Cadson Demak"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Srisakdi",
+      "license": "OFL",
+      "date_added": "2018-09-10",
+      "designer": [
+        "Cadson Demak"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Staatliches",
+      "license": "OFL",
+      "date_added": "2018-12-09",
+      "designer": [
+        "Brian LaRossa",
+        "Erica Carras"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Stack Sans Headline",
+      "license": "OFL",
+      "date_added": "2025-11-03",
+      "designer": [
+        "Koto"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Stack Sans Notch",
+      "license": "OFL",
+      "date_added": "2025-11-03",
+      "designer": [
+        "Koto"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Stack Sans Text",
+      "license": "OFL",
+      "date_added": "2025-11-03",
+      "designer": [
+        "Koto"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Stalemate",
+      "license": "OFL",
+      "date_added": "2012-11-03",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Stalinist One",
+      "license": "OFL",
+      "date_added": "2012-08-20",
+      "designer": [
+        "Alexey Maslov",
+        "Jovanny Lemonad"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Stardos Stencil",
+      "license": "OFL",
+      "date_added": "2011-07-06",
+      "designer": [
+        "Vernon Adams"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Stick",
+      "license": "OFL",
+      "date_added": "2020-12-15",
+      "designer": [
+        "Fontworks Inc."
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Stick No Bills",
+      "license": "OFL",
+      "date_added": "2021-06-29",
+      "designer": [
+        "Mooniak"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Stint Ultra Condensed",
+      "license": "OFL",
+      "date_added": "2011-12-07",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Stint Ultra Expanded",
+      "license": "OFL",
+      "date_added": "2012-02-15",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "STIX Two Math",
+      "license": "OFL",
+      "date_added": "2021-04-15",
+      "designer": [
+        "Tiro Typeworks",
+        "Ross Mills",
+        "John Hudson",
+        "Paul Hanslow"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "STIX Two Text",
+      "license": "OFL",
+      "date_added": "2021-04-15",
+      "designer": [
+        "Tiro Typeworks",
+        "Ross Mills",
+        "John Hudson",
+        "Paul Hanslow"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Stoke",
+      "license": "OFL",
+      "date_added": "2012-08-03",
+      "designer": [
+        "Nicole Fally"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Story Script",
+      "license": "OFL",
+      "date_added": "2025-08-25",
+      "designer": [
+        "Lana Roulhac",
+        "Ben Buysse"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Strait",
+      "license": "OFL",
+      "date_added": "2012-10-26",
+      "designer": [
+        "Eduardo Tunni"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Strichpunkt Sans",
+      "license": "OFL",
+      "date_added": "2026-05-12",
+      "designer": [
+        "René Bieder"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Style Script",
+      "license": "OFL",
+      "date_added": "2021-05-14",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Stylish",
+      "license": "OFL",
+      "date_added": "2018-02-27",
+      "designer": [
+        "AsiaSoft Inc"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sue Ellen Francisco",
+      "license": "OFL",
+      "date_added": "2011-04-14",
+      "designer": [
+        "Kimberly Geswein"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Suez One",
+      "license": "OFL",
+      "date_added": "2016-03-31",
+      "designer": [
+        "Michal Sahar"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sulphur Point",
+      "license": "OFL",
+      "date_added": "2019-09-25",
+      "designer": [
+        "Dale Sattler"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sumana",
+      "license": "OFL",
+      "date_added": "2015-04-29",
+      "designer": [
+        "Cyreal"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sunflower",
+      "license": "OFL",
+      "date_added": "2018-02-27",
+      "designer": [
+        "JIKJISOFT"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sunshiney",
+      "license": "APACHE2",
+      "date_added": "2011-01-06",
+      "designer": [
+        "Sideshow"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Supermercado One",
+      "license": "OFL",
+      "date_added": "2011-11-02",
+      "designer": [
+        "James Grieshaber"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Sura",
+      "license": "OFL",
+      "date_added": "2015-06-17",
+      "designer": [
+        "Carolina Giovagnoli"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Suranna",
+      "license": "OFL",
+      "date_added": "2015-01-12",
+      "designer": [
+        "Purushoth Kumar Guttula"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Suravaram",
+      "license": "OFL",
+      "date_added": "2015-01-12",
+      "designer": [
+        "Purushoth Kumar Guttula"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "SUSE",
+      "license": "OFL",
+      "date_added": "2024-08-13",
+      "designer": [
+        "René Bieder"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "SUSE Mono",
+      "license": "OFL",
+      "date_added": "2025-09-17",
+      "designer": [
+        "René Bieder"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Suwannaphum",
+      "license": "OFL",
+      "date_added": "2011-03-02",
+      "designer": [
+        "Danh Hong"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Swanky and Moo Moo",
+      "license": "OFL",
+      "date_added": "2011-04-27",
+      "designer": [
+        "Kimberly Geswein"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Syncopate",
+      "license": "APACHE2",
+      "date_added": "2011-04-27",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Syne",
+      "license": "OFL",
+      "date_added": "2020-08-25",
+      "designer": [
+        "Bonjour Monde",
+        "Lucas Descroix",
+        "George Triantafyllakos"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Syne Mono",
+      "license": "OFL",
+      "date_added": "2020-08-25",
+      "designer": [
+        "Bonjour Monde",
+        "Lucas Descroix"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Syne Tactile",
+      "license": "OFL",
+      "date_added": "2020-08-25",
+      "designer": [
+        "Bonjour Monde",
+        "Lucas Descroix"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Tac One",
+      "license": "OFL",
+      "date_added": "2024-03-20",
+      "designer": [
+        "Afrotype",
+        "Seyi Olusanya",
+        "Eyiyemi Adegbite",
+        "David Udoh",
+        "Mirko Velimirović"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Tagesschrift",
+      "license": "OFL",
+      "date_added": "2025-04-17",
+      "designer": [
+        "Yanone"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Tai Heritage Pro",
+      "license": "OFL",
+      "date_added": "2022-05-12",
+      "designer": [
+        "SIL International"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Tajawal",
+      "license": "OFL",
+      "date_added": "2018-04-04",
+      "designer": [
+        "Boutros Fonts",
+        "Mourad Boutros",
+        "Soulaf Khalifeh"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Tangerine",
+      "license": "OFL",
+      "date_added": "2010-06-08",
+      "designer": [
+        "Toshi Omagari"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Tapestry",
+      "license": "OFL",
+      "date_added": "2022-04-07",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Taprom",
+      "license": "OFL",
+      "date_added": "2011-03-02",
+      "designer": [
+        "Danh Hong",
+        "Neapolitan"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "TASA Explorer",
+      "license": "OFL",
+      "date_added": "2025-08-25",
+      "designer": [
+        "Local Remote",
+        "Weizhong Zhang"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "TASA Orbiter",
+      "license": "OFL",
+      "date_added": "2025-08-25",
+      "designer": [
+        "Local Remote",
+        "Weizhong Zhang"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Tauri",
+      "license": "OFL",
+      "date_added": "2013-02-27",
+      "designer": [
+        "Yvonne Schüttler"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Taviraj",
+      "license": "OFL",
+      "date_added": "2016-06-15",
+      "designer": [
+        "Cadson Demak"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Teachers",
+      "license": "OFL",
+      "date_added": "2024-05-01",
+      "designer": [
+        "Alfredo Marco Pradil",
+        "Chank Diesel"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Teko",
+      "license": "OFL",
+      "date_added": "2014-06-25",
+      "designer": [
+        "Indian Type Foundry"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Tektur",
+      "license": "OFL",
+      "date_added": "2023-06-15",
+      "designer": [
+        "Adam Jagosz"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Telex",
+      "license": "OFL",
+      "date_added": "2012-01-18",
+      "designer": [
+        "HT Fonts",
+        "Andres Torresi"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Tenali Ramakrishna",
+      "license": "OFL",
+      "date_added": "2014-12-10",
+      "designer": [
+        "Appaji Ambarisha Darbha"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Tenor Sans",
+      "license": "OFL",
+      "date_added": "2011-05-25",
+      "designer": [
+        "Denis Masharov"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Text Me One",
+      "license": "OFL",
+      "date_added": "2012-10-31",
+      "designer": [
+        "Julia Petretta"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Texturina",
+      "license": "OFL",
+      "date_added": "2020-10-23",
+      "designer": [
+        "Guillermo Torres",
+        "Omnibus-Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Thasadith",
+      "license": "OFL",
+      "date_added": "2018-09-10",
+      "designer": [
+        "Cadson Demak"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "The Girl Next Door",
+      "license": "OFL",
+      "date_added": "2011-04-20",
+      "designer": [
+        "Kimberly Geswein"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "The Nautigal",
+      "license": "OFL",
+      "date_added": "2021-11-18",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Tienne",
+      "license": "OFL",
+      "date_added": "2011-07-27",
+      "designer": [
+        "Vernon Adams"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "TikTok Sans",
+      "license": "OFL",
+      "date_added": "2025-04-28",
+      "designer": [
+        "Grilli Type",
+        "Contrast Foundry",
+        "Type Network"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Tillana",
+      "license": "OFL",
+      "date_added": "2015-06-03",
+      "designer": [
+        "Indian Type Foundry"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Tilt Neon",
+      "license": "OFL",
+      "date_added": "2022-12-01",
+      "designer": [
+        "Andy Clymer"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Tilt Prism",
+      "license": "OFL",
+      "date_added": "2022-12-01",
+      "designer": [
+        "Andy Clymer"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Tilt Warp",
+      "license": "OFL",
+      "date_added": "2022-12-01",
+      "designer": [
+        "Andy Clymer"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Timmana",
+      "license": "OFL",
+      "date_added": "2015-01-12",
+      "designer": [
+        "Appaji Ambarisha Darbha"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Tinos",
+      "license": "OFL",
+      "date_added": "2026-05-12",
+      "designer": [
+        "Steve Matteson"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Tiny5",
+      "license": "OFL",
+      "date_added": "2024-05-29",
+      "designer": [
+        "Stefan Schmidt"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Tiro Bangla",
+      "license": "OFL",
+      "date_added": "2022-05-25",
+      "designer": [
+        "Tiro Typeworks",
+        "John Hudson",
+        "Fiona Ross",
+        "Neelakash Kshetrimayum"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Tiro Devanagari Hindi",
+      "license": "OFL",
+      "date_added": "2022-05-25",
+      "designer": [
+        "Tiro Typeworks",
+        "John Hudson",
+        "Fiona Ross",
+        "Paul Hanslow"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Tiro Devanagari Marathi",
+      "license": "OFL",
+      "date_added": "2022-05-25",
+      "designer": [
+        "Tiro Typeworks",
+        "John Hudson",
+        "Fiona Ross",
+        "Paul Hanslow"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Tiro Devanagari Sanskrit",
+      "license": "OFL",
+      "date_added": "2022-05-25",
+      "designer": [
+        "Tiro Typeworks",
+        "John Hudson",
+        "Fiona Ross",
+        "Paul Hanslow"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Tiro Gurmukhi",
+      "license": "OFL",
+      "date_added": "2022-05-25",
+      "designer": [
+        "Tiro Typeworks",
+        "John Hudson",
+        "Fiona Ross",
+        "Paul Hanslow"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Tiro Kannada",
+      "license": "OFL",
+      "date_added": "2022-05-25",
+      "designer": [
+        "Tiro Typeworks",
+        "John Hudson",
+        "Fiona Ross",
+        "Kaja Słojewska"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Tiro Tamil",
+      "license": "OFL",
+      "date_added": "2022-05-25",
+      "designer": [
+        "Tiro Typeworks",
+        "Fernando Mello",
+        "Fiona Ross",
+        "Kaja Słojewska"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Tiro Telugu",
+      "license": "OFL",
+      "date_added": "2022-05-25",
+      "designer": [
+        "Tiro Typeworks",
+        "John Hudson",
+        "Fiona Ross",
+        "Kaja Słojewska"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Tirra",
+      "license": "OFL",
+      "date_added": "2025-08-25",
+      "designer": [
+        "SIL International"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Titan One",
+      "license": "OFL",
+      "date_added": "2012-01-11",
+      "designer": [
+        "Rodrigo Fuenzalida"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Titillium Web",
+      "license": "OFL",
+      "date_added": "2012-10-01",
+      "designer": [
+        "Accademia di Belle Arti di Urbino"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Tomorrow",
+      "license": "OFL",
+      "date_added": "2019-10-02",
+      "designer": [
+        "Tony de Marco",
+        "Monica Rizzolli"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Tourney",
+      "license": "OFL",
+      "date_added": "2021-04-29",
+      "designer": [
+        "Tyler Finck",
+        "ETC"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Trade Winds",
+      "license": "OFL",
+      "date_added": "2011-12-19",
+      "designer": [
+        "Sideshow"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Train One",
+      "license": "OFL",
+      "date_added": "2020-12-15",
+      "designer": [
+        "Fontworks Inc."
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Triodion",
+      "license": "OFL",
+      "date_added": "2024-12-05",
+      "designer": [
+        "Aleksandr Andreev"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Trirong",
+      "license": "OFL",
+      "date_added": "2016-06-15",
+      "designer": [
