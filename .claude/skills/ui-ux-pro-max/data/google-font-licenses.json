@@ -14798,3 +14798,1363 @@
     {
       "name": "Playwrite NO",
       "license": "OFL",
+      "date_added": "2024-05-15",
+      "designer": [
+        "TypeTogether",
+        "Veronika Burian",
+        "José Scaglione"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Playwrite NO Guides",
+      "license": "OFL",
+      "date_added": "2024-12-09",
+      "designer": [
+        "TypeTogether",
+        "Veronika Burian",
+        "José Scaglione"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Playwrite NZ",
+      "license": "OFL",
+      "date_added": "2024-05-29",
+      "designer": [
+        "TypeTogether",
+        "Veronika Burian",
+        "José Scaglione"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Playwrite NZ Basic",
+      "license": "OFL",
+      "date_added": "2026-01-27",
+      "designer": [
+        "TypeTogether",
+        "Veronika Burian",
+        "José Scaglione"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Playwrite NZ Basic Guides",
+      "license": "OFL",
+      "date_added": "2026-01-27",
+      "designer": [
+        "TypeTogether",
+        "Veronika Burian",
+        "José Scaglione"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Playwrite NZ Guides",
+      "license": "OFL",
+      "date_added": "2024-11-26",
+      "designer": [
+        "TypeTogether",
+        "Veronika Burian",
+        "José Scaglione"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Playwrite PE",
+      "license": "OFL",
+      "date_added": "2024-05-15",
+      "designer": [
+        "TypeTogether",
+        "Veronika Burian",
+        "José Scaglione"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Playwrite PE Guides",
+      "license": "OFL",
+      "date_added": "2024-12-09",
+      "designer": [
+        "TypeTogether",
+        "Veronika Burian",
+        "José Scaglione"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Playwrite PL",
+      "license": "OFL",
+      "date_added": "2024-05-15",
+      "designer": [
+        "TypeTogether",
+        "Veronika Burian",
+        "José Scaglione"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Playwrite PL Guides",
+      "license": "OFL",
+      "date_added": "2024-12-09",
+      "designer": [
+        "TypeTogether",
+        "Veronika Burian",
+        "José Scaglione"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Playwrite PT",
+      "license": "OFL",
+      "date_added": "2024-05-15",
+      "designer": [
+        "TypeTogether",
+        "Veronika Burian",
+        "José Scaglione"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Playwrite PT Guides",
+      "license": "OFL",
+      "date_added": "2024-12-09",
+      "designer": [
+        "TypeTogether",
+        "Veronika Burian",
+        "José Scaglione"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Playwrite RO",
+      "license": "OFL",
+      "date_added": "2024-05-15",
+      "designer": [
+        "TypeTogether",
+        "Veronika Burian",
+        "José Scaglione"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Playwrite RO Guides",
+      "license": "OFL",
+      "date_added": "2024-12-09",
+      "designer": [
+        "TypeTogether",
+        "Veronika Burian",
+        "José Scaglione"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Playwrite SK",
+      "license": "OFL",
+      "date_added": "2024-05-15",
+      "designer": [
+        "TypeTogether",
+        "Veronika Burian",
+        "José Scaglione"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Playwrite SK Guides",
+      "license": "OFL",
+      "date_added": "2024-12-09",
+      "designer": [
+        "TypeTogether",
+        "Veronika Burian",
+        "José Scaglione"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Playwrite TZ",
+      "license": "OFL",
+      "date_added": "2024-05-29",
+      "designer": [
+        "TypeTogether",
+        "Veronika Burian",
+        "José Scaglione"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Playwrite TZ Guides",
+      "license": "OFL",
+      "date_added": "2024-12-09",
+      "designer": [
+        "TypeTogether",
+        "Veronika Burian",
+        "José Scaglione"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Playwrite US Modern",
+      "license": "OFL",
+      "date_added": "2024-05-29",
+      "designer": [
+        "TypeTogether",
+        "Veronika Burian",
+        "José Scaglione"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Playwrite US Modern Guides",
+      "license": "OFL",
+      "date_added": "2024-12-09",
+      "designer": [
+        "TypeTogether",
+        "Veronika Burian",
+        "José Scaglione"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Playwrite US Trad",
+      "license": "OFL",
+      "date_added": "2024-05-29",
+      "designer": [
+        "TypeTogether",
+        "Veronika Burian",
+        "José Scaglione"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Playwrite US Trad Guides",
+      "license": "OFL",
+      "date_added": "2024-12-09",
+      "designer": [
+        "TypeTogether",
+        "Veronika Burian",
+        "José Scaglione"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Playwrite VN",
+      "license": "OFL",
+      "date_added": "2024-04-02",
+      "designer": [
+        "TypeTogether",
+        "Veronika Burian",
+        "José Scaglione"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Playwrite VN Guides",
+      "license": "OFL",
+      "date_added": "2024-12-09",
+      "designer": [
+        "TypeTogether",
+        "Veronika Burian",
+        "José Scaglione"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Playwrite ZA",
+      "license": "OFL",
+      "date_added": "2024-05-29",
+      "designer": [
+        "TypeTogether",
+        "Veronika Burian",
+        "José Scaglione"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Playwrite ZA Guides",
+      "license": "OFL",
+      "date_added": "2024-12-09",
+      "designer": [
+        "TypeTogether",
+        "Veronika Burian",
+        "José Scaglione"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Pliant",
+      "license": "OFL",
+      "date_added": "2026-06-05",
+      "designer": [
+        "Non Foundry",
+        "Jona Saucedo"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Plus Jakarta Sans",
+      "license": "OFL",
+      "date_added": "2022-03-23",
+      "designer": [
+        "Tokotype"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Pochaevsk",
+      "license": "OFL",
+      "date_added": "2024-12-05",
+      "designer": [
+        "Aleksandr Andreev"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Podkova",
+      "license": "OFL",
+      "date_added": "2011-05-18",
+      "designer": [
+        "Cyreal"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Poetsen One",
+      "license": "OFL",
+      "date_added": "2024-05-01",
+      "designer": [
+        "Rodrigo Fuenzalida",
+        "Pablo Impallari"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Poiret One",
+      "license": "OFL",
+      "date_added": "2012-02-29",
+      "designer": [
+        "Denis Masharov"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Poller One",
+      "license": "OFL",
+      "date_added": "2011-09-28",
+      "designer": [
+        "Yvonne Schüttler"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Poltawski Nowy",
+      "license": "OFL",
+      "date_added": "2023-04-19",
+      "designer": [
+        "Adam Półtawski",
+        "Mateusz Machalski",
+        "Borys Kosmynka",
+        "Ania Wieluńska"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Poly",
+      "license": "OFL",
+      "date_added": "2011-11-02",
+      "designer": [
+        "Nicolás Silva"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Pompiere",
+      "license": "OFL",
+      "date_added": "2011-07-20",
+      "designer": [
+        "Karolina Lach"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Ponnala",
+      "license": "OFL",
+      "date_added": "2024-11-18",
+      "designer": [
+        "Appaji Ambarisha Darbha"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Ponomar",
+      "license": "OFL",
+      "date_added": "2025-02-26",
+      "designer": [
+        "Aleksandr Andreev"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Pontano Sans",
+      "license": "OFL",
+      "date_added": "2012-03-14",
+      "designer": [
+        "Vernon Adams"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Poor Story",
+      "license": "OFL",
+      "date_added": "2018-02-23",
+      "designer": [
+        "Yoon Design"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Poppins",
+      "license": "OFL",
+      "date_added": "2015-06-03",
+      "designer": [
+        "Indian Type Foundry",
+        "Jonny Pinhorn",
+        "Ninad Kale"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Port Lligat Sans",
+      "license": "OFL",
+      "date_added": "2012-01-18",
+      "designer": [
+        "Tipo"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Port Lligat Slab",
+      "license": "OFL",
+      "date_added": "2012-01-18",
+      "designer": [
+        "Tipo"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Potta One",
+      "license": "OFL",
+      "date_added": "2020-12-14",
+      "designer": [
+        "Font Zone 108"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Pragati Narrow",
+      "license": "OFL",
+      "date_added": "2015-04-22",
+      "designer": [
+        "Omnibus-Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Praise",
+      "license": "OFL",
+      "date_added": "2021-10-12",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Prata",
+      "license": "OFL",
+      "date_added": "2011-09-07",
+      "designer": [
+        "Cyreal"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Preahvihear",
+      "license": "OFL",
+      "date_added": "2011-03-02",
+      "designer": [
+        "Danh Hong"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Press Start 2P",
+      "license": "OFL",
+      "date_added": "2012-04-04",
+      "designer": [
+        "CodeMan38"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Pridi",
+      "license": "OFL",
+      "date_added": "2016-06-15",
+      "designer": [
+        "Cadson Demak"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Princess Sofia",
+      "license": "OFL",
+      "date_added": "2012-02-15",
+      "designer": [
+        "Tart Workshop"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Prociono",
+      "license": "OFL",
+      "date_added": "2011-08-31",
+      "designer": [
+        "Barry Schwartz"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Prompt",
+      "license": "OFL",
+      "date_added": "2016-06-15",
+      "designer": [
+        "Cadson Demak"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Prosto One",
+      "license": "OFL",
+      "date_added": "2012-02-29",
+      "designer": [
+        "Jovanny Lemonad",
+        "Pavel Emelyanov"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Protest Guerrilla",
+      "license": "OFL",
+      "date_added": "2024-01-30",
+      "designer": [
+        "Octavio Pardo"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Protest Revolution",
+      "license": "OFL",
+      "date_added": "2024-01-30",
+      "designer": [
+        "Octavio Pardo"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Protest Riot",
+      "license": "OFL",
+      "date_added": "2024-01-30",
+      "designer": [
+        "Octavio Pardo"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Protest Strike",
+      "license": "OFL",
+      "date_added": "2024-01-30",
+      "designer": [
+        "Octavio Pardo"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Proza Libre",
+      "license": "OFL",
+      "date_added": "2016-06-15",
+      "designer": [
+        "Jasper de Waard"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "PT Mono",
+      "license": "OFL",
+      "date_added": "2012-02-29",
+      "designer": [
+        "ParaType"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "PT Sans",
+      "license": "OFL",
+      "date_added": "2010-09-21",
+      "designer": [
+        "ParaType"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "PT Sans Caption",
+      "license": "OFL",
+      "date_added": "2010-09-21",
+      "designer": [
+        "ParaType"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "PT Sans Narrow",
+      "license": "OFL",
+      "date_added": "2010-09-21",
+      "designer": [
+        "ParaType"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "PT Serif",
+      "license": "OFL",
+      "date_added": "2011-02-09",
+      "designer": [
+        "ParaType"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "PT Serif Caption",
+      "license": "OFL",
+      "date_added": "2011-02-09",
+      "designer": [
+        "ParaType"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Public Sans",
+      "license": "OFL",
+      "date_added": "2019-06-07",
+      "designer": [
+        "USWDS",
+        "Dan Williams",
+        "Pablo Impallari",
+        "Rodrigo Fuenzalida"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Puppies Play",
+      "license": "OFL",
+      "date_added": "2021-10-12",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Puritan",
+      "license": "OFL",
+      "date_added": "2010-11-30",
+      "designer": [
+        "Ben Weiner"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Purple Purse",
+      "license": "OFL",
+      "date_added": "2012-11-16",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Qahiri",
+      "license": "OFL",
+      "date_added": "2021-04-03",
+      "designer": [
+        "Khaled Hosny"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Quando",
+      "license": "OFL",
+      "date_added": "2012-07-10",
+      "designer": [
+        "Joana Correia"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Quantico",
+      "license": "OFL",
+      "date_added": "2011-12-19",
+      "designer": [
+        "MADType"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Quattrocento",
+      "license": "OFL",
+      "date_added": "2012-03-20",
+      "designer": [
+        "Impallari Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Quattrocento Sans",
+      "license": "OFL",
+      "date_added": "2012-02-15",
+      "designer": [
+        "Impallari Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Questrial",
+      "license": "OFL",
+      "date_added": "2011-08-10",
+      "designer": [
+        "Joe Prince",
+        "Laura Meseguer"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Quicksand",
+      "license": "OFL",
+      "date_added": "2011-10-19",
+      "designer": [
+        "Andrew Paglinawan"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Quintessential",
+      "license": "OFL",
+      "date_added": "2012-11-02",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Qwigley",
+      "license": "OFL",
+      "date_added": "2011-12-19",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Qwitcher Grypen",
+      "license": "OFL",
+      "date_added": "2021-11-26",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Racing Sans One",
+      "license": "OFL",
+      "date_added": "2012-08-13",
+      "designer": [
+        "Impallari Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Radio Canada",
+      "license": "OFL",
+      "date_added": "2022-04-25",
+      "designer": [
+        "Charles Daoud",
+        "Coppers and Brasses",
+        "Alexandre Saumier Demers",
+        "Jacques Le Bailly"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Radio Canada Big",
+      "license": "OFL",
+      "date_added": "2024-05-01",
+      "designer": [
+        "Étienne Aubert Bonn"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Radley",
+      "license": "OFL",
+      "date_added": "2011-12-13",
+      "designer": [
+        "Vernon Adams"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rajdhani",
+      "license": "OFL",
+      "date_added": "2014-07-09",
+      "designer": [
+        "Indian Type Foundry"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rakkas",
+      "license": "OFL",
+      "date_added": "2016-06-15",
+      "designer": [
+        "Zeynep Akay"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Raleway",
+      "license": "OFL",
+      "date_added": "2012-09-07",
+      "designer": [
+        "Matt McInerney",
+        "Pablo Impallari",
+        "Rodrigo Fuenzalida"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Raleway Dots",
+      "license": "OFL",
+      "date_added": "2012-09-07",
+      "designer": [
+        "Matt McInerney",
+        "Pablo Impallari",
+        "Rodrigo Fuenzalida",
+        "Brenda Gallo"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Ramabhadra",
+      "license": "OFL",
+      "date_added": "2014-12-10",
+      "designer": [
+        "Purushoth Kumar Guttula"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Ramaraja",
+      "license": "OFL",
+      "date_added": "2015-01-08",
+      "designer": [
+        "Appaji Ambarisha Darbha"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rambla",
+      "license": "OFL",
+      "date_added": "2012-10-31",
+      "designer": [
+        "Martin Sommaruga"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rammetto One",
+      "license": "OFL",
+      "date_added": "2011-11-02",
+      "designer": [
+        "Vernon Adams"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rampart One",
+      "license": "OFL",
+      "date_added": "2021-06-08",
+      "designer": [
+        "Fontworks Inc."
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Ramsina",
+      "license": "OFL",
+      "date_added": "2026-02-12",
+      "designer": [
+        "SIL International"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Ranchers",
+      "license": "OFL",
+      "date_added": "2012-09-07",
+      "designer": [
+        "Impallari Type"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rancho",
+      "license": "APACHE2",
+      "date_added": "2011-10-12",
+      "designer": [
+        "Sideshow"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Ranga",
+      "license": "OFL",
+      "date_added": "2015-01-28",
+      "designer": [
+        "TipTopTyp"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rasa",
+      "license": "OFL",
+      "date_added": "2016-06-15",
+      "designer": [
+        "Rosetta",
+        "Anna Giedryś",
+        "David Březina"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rationale",
+      "license": "OFL",
+      "date_added": "2011-08-03",
+      "designer": [
+        "Cyreal"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Ravi Prakash",
+      "license": "OFL",
+      "date_added": "2015-01-12",
+      "designer": [
+        "Appaji Ambarisha Darbha"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Readex Pro",
+      "license": "OFL",
+      "date_added": "2021-09-16",
+      "designer": [
+        "Thomas Jockin",
+        "Nadine Chahine",
+        "Bonnie Shaver-Troup",
+        "Santiago Orozco",
+        "Héctor Gómez"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Recursive",
+      "license": "OFL",
+      "date_added": "2019-06-28",
+      "designer": [
+        "Arrow Type",
+        "Stephen Nixon"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Red Hat Display",
+      "license": "OFL",
+      "date_added": "2019-04-09",
+      "designer": [
+        "MCKL"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Red Hat Mono",
+      "license": "OFL",
+      "date_added": "2021-06-10",
+      "designer": [
+        "MCKL"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Red Hat Text",
+      "license": "OFL",
+      "date_added": "2019-04-09",
+      "designer": [
+        "MCKL"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Red Rose",
+      "license": "OFL",
+      "date_added": "2020-07-02",
+      "designer": [
+        "Jaikishan Patel"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Redacted",
+      "license": "OFL",
+      "date_added": "2013-09-18",
+      "designer": [
+        "Christian Naths"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Redacted Script",
+      "license": "OFL",
+      "date_added": "2013-09-18",
+      "designer": [
+        "Christian Naths"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Reddit Mono",
+      "license": "OFL",
+      "date_added": "2024-03-20",
+      "designer": [
+        "Stephen Hutchings",
+        "OrangeRed"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Reddit Sans",
+      "license": "OFL",
+      "date_added": "2023-10-10",
+      "designer": [
+        "Stephen Hutchings",
+        "OrangeRed"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Reddit Sans Condensed",
+      "license": "OFL",
+      "date_added": "2024-02-21",
+      "designer": [
+        "Stephen Hutchings",
+        "OrangeRed"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Redressed",
+      "license": "APACHE2",
+      "date_added": "2011-06-21",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Reem Kufi",
+      "license": "OFL",
+      "date_added": "2016-05-31",
+      "designer": [
+        "Khaled Hosny",
+        "Santiago Orozco"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Reem Kufi Fun",
+      "license": "OFL",
+      "date_added": "2021-11-01",
+      "designer": [
+        "Khaled Hosny",
+        "Santiago Orozco"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Reem Kufi Ink",
+      "license": "OFL",
+      "date_added": "2021-11-01",
+      "designer": [
+        "Khaled Hosny",
+        "Santiago Orozco"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Reenie Beanie",
+      "license": "OFL",
+      "date_added": "2010-05-10",
+      "designer": [
+        "James Grieshaber"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Reggae One",
+      "license": "OFL",
+      "date_added": "2020-12-15",
+      "designer": [
+        "Fontworks Inc."
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "REM",
+      "license": "OFL",
+      "date_added": "2023-07-20",
+      "designer": [
+        "Octavio Pardo"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rethink Sans",
+      "license": "OFL",
+      "date_added": "2023-09-05",
+      "designer": [
+        "Hans Thiessen"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Revalia",
+      "license": "OFL",
+      "date_added": "2012-03-14",
+      "designer": [
+        "Johan Kallas",
+        "Mihkel Virkus"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Rhodium Libre",
+      "license": "OFL",
+      "date_added": "2015-06-03",
+      "designer": [
+        "James Puckett"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Ribeye",
+      "license": "OFL",
+      "date_added": "2011-11-23",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Ribeye Marrow",
+      "license": "OFL",
+      "date_added": "2011-11-23",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Righteous",
+      "license": "OFL",
+      "date_added": "2011-11-23",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Risque",
+      "license": "OFL",
+      "date_added": "2012-11-11",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Road Rage",
+      "license": "OFL",
+      "date_added": "2021-10-21",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Roboto",
+      "license": "OFL",
+      "date_added": "2013-01-08",
+      "designer": [
+        "Christian Robertson",
+        "ParaType",
+        "Font Bureau"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Roboto Condensed",
+      "license": "OFL",
+      "date_added": "2012-06-26",
+      "designer": [
+        "Christian Robertson"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Roboto Flex",
+      "license": "OFL",
+      "date_added": "2022-05-02",
+      "designer": [
