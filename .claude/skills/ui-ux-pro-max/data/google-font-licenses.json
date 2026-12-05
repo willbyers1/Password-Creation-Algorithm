@@ -12078,3 +12078,1363 @@
       "license": "OFL",
       "date_added": "2020-11-19",
       "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans SignWriting",
+      "license": "OFL",
+      "date_added": "2022-10-30",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Sinhala",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Sogdian",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Sora Sompeng",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Soyombo",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Sundanese",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Sunuwar",
+      "license": "OFL",
+      "date_added": "2025-06-26",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Syloti Nagri",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Symbols",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Symbols 2",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Syriac",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Syriac Eastern",
+      "license": "OFL",
+      "date_added": "2023-07-10",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Syriac Western",
+      "license": "OFL",
+      "date_added": "2025-10-28",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Tagalog",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Tagbanwa",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Tai Le",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Tai Tham",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Tai Viet",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Takri",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Tamil",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Tamil Supplement",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Tangsa",
+      "license": "OFL",
+      "date_added": "2022-09-11",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans TC",
+      "license": "OFL",
+      "date_added": "2018-10-22",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Telugu",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Thaana",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Thai",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Thai Looped",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Tifinagh",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Tirhuta",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Ugaritic",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Vai",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Vithkuqi",
+      "license": "OFL",
+      "date_added": "2022-10-10",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Wancho",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Warang Citi",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Yi",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Sans Zanabazar Square",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif",
+      "license": "OFL",
+      "date_added": "2013-02-27",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Ahom",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Armenian",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Balinese",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Bengali",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Devanagari",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Display",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Dives Akuru",
+      "license": "OFL",
+      "date_added": "2025-02-05",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Dogra",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Ethiopic",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Georgian",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Grantha",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Gujarati",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Gurmukhi",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Hebrew",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Hentaigana",
+      "license": "OFL",
+      "date_added": "2025-01-27",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif HK",
+      "license": "OFL",
+      "date_added": "2022-05-11",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif JP",
+      "license": "OFL",
+      "date_added": "2018-08-22",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Kannada",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Khitan Small Script",
+      "license": "OFL",
+      "date_added": "2023-07-10",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Khmer",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Khojki",
+      "license": "OFL",
+      "date_added": "2022-08-29",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif KR",
+      "license": "OFL",
+      "date_added": "2018-08-22",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Lao",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Makasar",
+      "license": "OFL",
+      "date_added": "2023-06-27",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Malayalam",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Myanmar",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif NP Hmong",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Old Uyghur",
+      "license": "OFL",
+      "date_added": "2023-09-25",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Oriya",
+      "license": "OFL",
+      "date_added": "2022-07-04",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Ottoman Siyaq",
+      "license": "OFL",
+      "date_added": "2023-06-21",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif SC",
+      "license": "OFL",
+      "date_added": "2018-12-03",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Sinhala",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Tamil",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Tangut",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif TC",
+      "license": "OFL",
+      "date_added": "2018-12-03",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Telugu",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Thai",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Tibetan",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Todhri",
+      "license": "OFL",
+      "date_added": "2025-01-21",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Toto",
+      "license": "OFL",
+      "date_added": "2022-09-04",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Vithkuqi",
+      "license": "OFL",
+      "date_added": "2022-10-10",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Serif Yezidi",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Traditional Nushu",
+      "license": "OFL",
+      "date_added": "2020-11-19",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Noto Znamenny Musical Notation",
+      "license": "OFL",
+      "date_added": "2023-12-10",
+      "designer": [
+        "Google"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Nova Cut",
+      "license": "OFL",
+      "date_added": "2011-03-23",
+      "designer": [
+        "Wojciech Kalinowski"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Nova Flat",
+      "license": "OFL",
+      "date_added": "2011-03-23",
+      "designer": [
+        "Wojciech Kalinowski"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Nova Mono",
+      "license": "OFL",
+      "date_added": "2011-03-23",
+      "designer": [
+        "Wojciech Kalinowski"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Nova Oval",
+      "license": "OFL",
+      "date_added": "2011-03-23",
+      "designer": [
+        "Wojciech Kalinowski"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Nova Round",
+      "license": "OFL",
+      "date_added": "2011-03-23",
+      "designer": [
+        "Wojciech Kalinowski"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Nova Script",
+      "license": "OFL",
+      "date_added": "2011-03-23",
+      "designer": [
+        "Wojciech Kalinowski"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Nova Slim",
+      "license": "OFL",
+      "date_added": "2011-03-23",
+      "designer": [
+        "Wojciech Kalinowski"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Nova Square",
+      "license": "OFL",
+      "date_added": "2011-04-14",
+      "designer": [
+        "Wojciech Kalinowski"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "NTR",
+      "license": "OFL",
+      "date_added": "2014-12-10",
+      "designer": [
+        "Purushoth Kumar Guttula"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Numans",
+      "license": "OFL",
+      "date_added": "2011-08-17",
+      "designer": [
+        "Jovanny Lemonad"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Nunito",
+      "license": "OFL",
+      "date_added": "2012-08-12",
+      "designer": [
+        "Vernon Adams",
+        "Cyreal",
+        "Jacques Le Bailly"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Nunito Sans",
+      "license": "OFL",
+      "date_added": "2016-12-07",
+      "designer": [
+        "Vernon Adams",
+        "Jacques Le Bailly",
+        "Manvel Shmavonyan",
+        "Alexei Vanyashin"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Nuosu SIL",
+      "license": "OFL",
+      "date_added": "2022-04-28",
+      "designer": [
+        "SIL International"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Odibee Sans",
+      "license": "OFL",
+      "date_added": "2019-11-08",
+      "designer": [
+        "James Barnard"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Odor Mean Chey",
+      "license": "OFL",
+      "date_added": "2011-03-02",
+      "designer": [
+        "Danh Hong"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Offside",
+      "license": "OFL",
+      "date_added": "2012-10-26",
+      "designer": [
+        "Eduardo Tunni"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Oi",
+      "license": "OFL",
+      "date_added": "2021-02-03",
+      "designer": [
+        "Kostas Bartsokas"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Ojuju",
+      "license": "OFL",
+      "date_added": "2024-02-26",
+      "designer": [
+        "Ụdị Foundry",
+        "Chisaokwu Joboson",
+        "Mirko Velimirović"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Old Standard TT",
+      "license": "OFL",
+      "date_added": "2010-05-18",
+      "designer": [
+        "Alexey Kryukov"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Oldenburg",
+      "license": "OFL",
+      "date_added": "2011-12-19",
+      "designer": [
+        "Nicole Fally"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Ole",
+      "license": "OFL",
+      "date_added": "2021-12-02",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Oleo Script",
+      "license": "OFL",
+      "date_added": "2012-03-29",
+      "designer": [
+        "soytutype fonts"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Oleo Script Swash Caps",
+      "license": "OFL",
+      "date_added": "2012-11-12",
+      "designer": [
+        "soytutype fonts"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Onest",
+      "license": "OFL",
+      "date_added": "2023-09-05",
+      "designer": [
+        "Dmitri Voloshin",
+        "Andrey Kudryavtsev"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Oooh Baby",
+      "license": "OFL",
+      "date_added": "2021-11-26",
+      "designer": [
+        "Robert Leuschke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Open Sans",
+      "license": "OFL",
+      "date_added": "2011-02-02",
+      "designer": [
+        "Steve Matteson"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Oranienbaum",
+      "license": "OFL",
+      "date_added": "2012-08-20",
+      "designer": [
+        "Oleg Pospelov",
+        "Jovanny Lemonad"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Orbit",
+      "license": "OFL",
+      "date_added": "2023-06-05",
+      "designer": [
+        "Sooun Cho",
+        "JAMO"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Orbitron",
+      "license": "OFL",
+      "date_added": "2010-12-15",
+      "designer": [
+        "Matt McInerney"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Oregano",
+      "license": "OFL",
+      "date_added": "2012-08-13",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Orelega One",
+      "license": "OFL",
+      "date_added": "2021-03-11",
+      "designer": [
+        "Haruki Wakamatsu"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Orienta",
+      "license": "OFL",
+      "date_added": "2012-09-07",
+      "designer": [
+        "Eduardo Tunni"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Original Surfer",
+      "license": "OFL",
+      "date_added": "2011-12-07",
+      "designer": [
+        "Astigmatic"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Oswald",
+      "license": "OFL",
+      "date_added": "2012-02-29",
+      "designer": [
+        "Vernon Adams",
+        "Kalapi Gajjar",
+        "Cyreal"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Outfit",
+      "license": "OFL",
+      "date_added": "2021-09-27",
+      "designer": [
+        "Smartsheet Inc",
+        "Rodrigo Fuenzalida"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Over the Rainbow",
+      "license": "OFL",
+      "date_added": "2011-04-27",
+      "designer": [
+        "Kimberly Geswein"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Overlock",
+      "license": "OFL",
+      "date_added": "2011-12-19",
+      "designer": [
+        "Dario Manuel Muhafara"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Overlock SC",
+      "license": "OFL",
+      "date_added": "2011-12-19",
+      "designer": [
+        "Dario Manuel Muhafara"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Overpass",
+      "license": "OFL",
+      "date_added": "2016-12-02",
+      "designer": [
+        "Delve Withrington",
+        "Dave Bailey",
+        "Thomas Jockin"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Overpass Mono",
+      "license": "OFL",
+      "date_added": "2016-12-02",
+      "designer": [
+        "Delve Withrington",
+        "Dave Bailey",
+        "Thomas Jockin"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Ovo",
+      "license": "OFL",
+      "date_added": "2011-07-20",
+      "designer": [
+        "Nicole Fally"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Oxanium",
+      "license": "OFL",
+      "date_added": "2020-01-30",
+      "designer": [
+        "Severin Meyer"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Oxygen",
+      "license": "OFL",
+      "date_added": "2012-03-29",
+      "designer": [
+        "Vernon Adams"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Oxygen Mono",
+      "license": "OFL",
+      "date_added": "2012-09-08",
+      "designer": [
+        "Vernon Adams"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Pacifico",
+      "license": "OFL",
+      "date_added": "2011-03-09",
+      "designer": [
+        "Vernon Adams",
+        "Jacques Le Bailly",
+        "Botjo Nikoltchev",
+        "Ani Petrova"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Padauk",
+      "license": "OFL",
+      "date_added": "2016-11-08",
+      "designer": [
+        "SIL International"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Padyakke Expanded One",
+      "license": "OFL",
+      "date_added": "2022-12-05",
+      "designer": [
+        "James Puckett"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Palanquin",
+      "license": "OFL",
+      "date_added": "2015-01-28",
+      "designer": [
+        "Pria Ravichandran"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Palanquin Dark",
+      "license": "OFL",
+      "date_added": "2015-01-28",
+      "designer": [
+        "Pria Ravichandran"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Palette Mosaic",
+      "license": "OFL",
+      "date_added": "2021-04-13",
+      "designer": [
+        "Shibuya Font"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Pangolin",
+      "license": "OFL",
+      "date_added": "2017-01-11",
+      "designer": [
+        "Kevin Burke"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Paprika",
+      "license": "OFL",
+      "date_added": "2012-10-26",
+      "designer": [
+        "Eduardo Tunni"
+      ],
+      "status": "active",
+      "verifiedAt": "2026-08-13"
+    },
+    {
+      "name": "Parastoo",
+      "license": "OFL",
+      "date_added": "2025-05-21",
+      "designer": [
