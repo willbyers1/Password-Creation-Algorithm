@@ -4718,3 +4718,1363 @@
       ],
       "publishedIn": 2.1,
       "updatedIn": 2.1,
+      "clientImport": "import { Boules } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Boules } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bounding-box",
+      "component": "BoundingBox",
+      "codepoint": 59086,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "corners",
+        "outline",
+        "polygon",
+        "rectangle",
+        "shapes"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { BoundingBox } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BoundingBox } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bowl-food",
+      "component": "BowlFood",
+      "codepoint": 60068,
+      "categories": [
+        "commerce",
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "dining",
+        "eating",
+        "food",
+        "locations",
+        "meal",
+        "ramen",
+        "restaurants"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { BowlFood } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BowlFood } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bowl-steam",
+      "component": "BowlSteam",
+      "codepoint": 59620,
+      "categories": [
+        "commerce",
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "dining",
+        "eating",
+        "food",
+        "locations",
+        "meal",
+        "restaurants"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { BowlSteam } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BowlSteam } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bowling-ball",
+      "component": "BowlingBall",
+      "codepoint": 59956,
+      "categories": [
+        "games",
+        "health & wellness",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "*new*",
+        "alley",
+        "sports"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { BowlingBall } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BowlingBall } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "box-arrow-down",
+      "component": "BoxArrowDown",
+      "codepoint": 57358,
+      "categories": [
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "archival",
+        "archived",
+        "archiving",
+        "downloaded",
+        "downloading",
+        "saved",
+        "saving"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { BoxArrowDown } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BoxArrowDown } from \"@phosphor-icons/react/ssr\"",
+      "alias": {
+        "name": "archive-box",
+        "component": "ArchiveBox"
+      }
+    },
+    {
+      "name": "box-arrow-up",
+      "component": "BoxArrowUp",
+      "codepoint": 61012,
+      "categories": [
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "*new*",
+        "archival",
+        "unarchive",
+        "upload"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { BoxArrowUp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BoxArrowUp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "boxing-glove",
+      "component": "BoxingGlove",
+      "codepoint": 59958,
+      "categories": [
+        "games",
+        "health & wellness",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "*new*",
+        "combat",
+        "fight",
+        "gym",
+        "martial arts",
+        "sports"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { BoxingGlove } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BoxingGlove } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "brackets-angle",
+      "component": "BracketsAngle",
+      "codepoint": 59490,
+      "categories": [
+        "editor",
+        "technology & development"
+      ],
+      "figmaCategory": "technology & development",
+      "tags": [
+        "angle braces",
+        "angle brackets",
+        "code"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { BracketsAngle } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BracketsAngle } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "brackets-curly",
+      "component": "BracketsCurly",
+      "codepoint": 59488,
+      "categories": [
+        "editor",
+        "technology & development"
+      ],
+      "figmaCategory": "technology & development",
+      "tags": [
+        "code",
+        "curly braces",
+        "curly brackets"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { BracketsCurly } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BracketsCurly } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "brackets-round",
+      "component": "BracketsRound",
+      "codepoint": 59492,
+      "categories": [
+        "editor",
+        "technology & development"
+      ],
+      "figmaCategory": "technology & development",
+      "tags": [
+        "code",
+        "parentheses",
+        "round braces",
+        "round brackets"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { BracketsRound } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BracketsRound } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "brackets-square",
+      "component": "BracketsSquare",
+      "codepoint": 59486,
+      "categories": [
+        "editor",
+        "technology & development"
+      ],
+      "figmaCategory": "technology & development",
+      "tags": [
+        "array",
+        "code",
+        "square braces",
+        "square brackets"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { BracketsSquare } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BracketsSquare } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "brain",
+      "component": "Brain",
+      "codepoint": 59214,
+      "categories": [
+        "health & wellness",
+        "nature"
+      ],
+      "figmaCategory": "health & wellness",
+      "tags": [
+        "mental",
+        "mind"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { Brain } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Brain } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "brandy",
+      "component": "Brandy",
+      "codepoint": 59060,
+      "categories": [
+        "commerce",
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "bars",
+        "beverages",
+        "cocktail",
+        "dining",
+        "drinks",
+        "food",
+        "locations",
+        "places",
+        "restaurants",
+        "whiskey"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { Brandy } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Brandy } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bread",
+      "component": "Bread",
+      "codepoint": 59420,
+      "categories": [
+        "commerce",
+        "maps & travel"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "bakery",
+        "food",
+        "gluten",
+        "loaf",
+        "meal",
+        "sandwich",
+        "slice",
+        "toast"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Bread } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Bread } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bridge",
+      "component": "Bridge",
+      "codepoint": 60008,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "infrastucture",
+        "transportation",
+        "travel"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Bridge } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Bridge } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "briefcase",
+      "component": "Briefcase",
+      "codepoint": 57582,
+      "categories": [
+        "objects",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "baggage",
+        "folders",
+        "portfolio",
+        "suitcase",
+        "valise"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Briefcase } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Briefcase } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "briefcase-metal",
+      "component": "BriefcaseMetal",
+      "codepoint": 58866,
+      "categories": [
+        "objects",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "baggage",
+        "folders",
+        "portfolio",
+        "suitcase",
+        "valise"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.4,
+      "clientImport": "import { BriefcaseMetal } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BriefcaseMetal } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "broadcast",
+      "component": "Broadcast",
+      "codepoint": 57586,
+      "categories": [
+        "communications",
+        "media",
+        "system"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "emit",
+        "hotspot",
+        "radio",
+        "wifi"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Broadcast } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Broadcast } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "broom",
+      "component": "Broom",
+      "codepoint": 60500,
+      "categories": [
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "cleaning",
+        "sweeping"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Broom } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Broom } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "browser",
+      "component": "Browser",
+      "codepoint": 57588,
+      "categories": [
+        "communications",
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "chrome",
+        "edge",
+        "firefox",
+        "internet",
+        "web browsers",
+        "webpage",
+        "website",
+        "windows"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Browser } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Browser } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "browsers",
+      "component": "Browsers",
+      "codepoint": 57590,
+      "categories": [
+        "communications",
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "chrome",
+        "edge",
+        "firefox",
+        "internet",
+        "web browsers",
+        "webpage",
+        "website",
+        "windows"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Browsers } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Browsers } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bug",
+      "component": "Bug",
+      "codepoint": 58868,
+      "categories": [
+        "nature",
+        "technology & development"
+      ],
+      "figmaCategory": "technology & development",
+      "tags": [
+        "debug",
+        "errors",
+        "insect",
+        "ladybug"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { Bug } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Bug } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bug-beetle",
+      "component": "BugBeetle",
+      "codepoint": 58870,
+      "categories": [
+        "nature",
+        "technology & development"
+      ],
+      "figmaCategory": "technology & development",
+      "tags": [
+        "debug",
+        "errors",
+        "insect",
+        "ladybug"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { BugBeetle } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BugBeetle } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bug-droid",
+      "component": "BugDroid",
+      "codepoint": 58872,
+      "categories": [
+        "nature",
+        "technology & development"
+      ],
+      "figmaCategory": "technology & development",
+      "tags": [
+        "android",
+        "debug",
+        "errors",
+        "google",
+        "insect"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { BugDroid } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BugDroid } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "building",
+      "component": "Building",
+      "codepoint": 57600,
+      "categories": [
+        "commerce",
+        "maps & travel"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "buildings",
+        "business",
+        "company",
+        "locations",
+        "places"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Building } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Building } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "building-apartment",
+      "component": "BuildingApartment",
+      "codepoint": 57598,
+      "categories": [
+        "commerce",
+        "maps & travel"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "buildings",
+        "locations",
+        "places"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { BuildingApartment } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BuildingApartment } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "building-office",
+      "component": "BuildingOffice",
+      "codepoint": 57598,
+      "categories": [
+        "commerce",
+        "maps & travel"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "buildings",
+        "business",
+        "company",
+        "locations",
+        "places"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { BuildingOffice } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BuildingOffice } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "buildings",
+      "component": "Buildings",
+      "codepoint": 57602,
+      "categories": [
+        "commerce",
+        "maps & travel"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "business",
+        "company",
+        "locations",
+        "places"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2,
+      "clientImport": "import { Buildings } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Buildings } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bulldozer",
+      "component": "Bulldozer",
+      "codepoint": 60524,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "construction",
+        "dig",
+        "digger",
+        "earth mover",
+        "vehicles"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Bulldozer } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Bulldozer } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bus",
+      "component": "Bus",
+      "codepoint": 57606,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "automobile",
+        "commuter",
+        "locations",
+        "places",
+        "public transit",
+        "transportation",
+        "traveling",
+        "vehicles"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2,
+      "clientImport": "import { Bus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Bus } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "butterfly",
+      "component": "Butterfly",
+      "codepoint": 60014,
+      "categories": [
+        "nature"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "animals",
+        "insects",
+        "moth"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Butterfly } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Butterfly } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cable-car",
+      "component": "CableCar",
+      "codepoint": 58524,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "*new*",
+        "commuter",
+        "gondola",
+        "locations",
+        "mountains",
+        "places",
+        "public transit",
+        "skiing",
+        "transportation",
+        "traveling",
+        "vehicles"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { CableCar } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CableCar } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cactus",
+      "component": "Cactus",
+      "codepoint": 59672,
+      "categories": [
+        "nature"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "*updated*",
+        "cacti",
+        "desert",
+        "plants",
+        "western"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 2.1,
+      "clientImport": "import { Cactus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Cactus } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cake",
+      "component": "Cake",
+      "codepoint": 59264,
+      "categories": [
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "birthday",
+        "celebration",
+        "dessert",
+        "event"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 2,
+      "clientImport": "import { Cake } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Cake } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "calculator",
+      "component": "Calculator",
+      "codepoint": 58680,
+      "categories": [
+        "finances",
+        "objects",
+        "office",
+        "technology & development"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "+",
+        "-",
+        "=",
+        "addition",
+        "arithmetic",
+        "difference",
+        "divide",
+        "dividend",
+        "division",
+        "divisor",
+        "equality",
+        "equals",
+        "mathematics",
+        "multiplication",
+        "multiply",
+        "product",
+        "quotient",
+        "subtraction",
+        "sum",
+        "±",
+        "×",
+        "÷"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { Calculator } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Calculator } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "calendar",
+      "component": "Calendar",
+      "codepoint": 57608,
+      "categories": [
+        "office",
+        "system"
+      ],
+      "figmaCategory": "time",
+      "tags": [
+        "12",
+        "dates",
+        "events",
+        "schedule",
+        "times"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2,
+      "clientImport": "import { Calendar } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Calendar } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "calendar-blank",
+      "component": "CalendarBlank",
+      "codepoint": 57610,
+      "categories": [
+        "office",
+        "system"
+      ],
+      "figmaCategory": "time",
+      "tags": [
+        "dates",
+        "events",
+        "none",
+        "schedule",
+        "times"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { CalendarBlank } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CalendarBlank } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "calendar-check",
+      "component": "CalendarCheck",
+      "codepoint": 59154,
+      "categories": [
+        "office",
+        "system"
+      ],
+      "figmaCategory": "time",
+      "tags": [
+        "checklist",
+        "dates",
+        "events",
+        "schedule",
+        "times",
+        "todo"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { CalendarCheck } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CalendarCheck } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "calendar-dot",
+      "component": "CalendarDot",
+      "codepoint": 59314,
+      "categories": [
+        "office",
+        "system"
+      ],
+      "figmaCategory": "time",
+      "tags": [
+        "*new*",
+        "dates",
+        "events",
+        "schedule",
+        "times",
+        "today"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { CalendarDot } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CalendarDot } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "calendar-dots",
+      "component": "CalendarDots",
+      "codepoint": 59316,
+      "categories": [
+        "office",
+        "system"
+      ],
+      "figmaCategory": "time",
+      "tags": [
+        "*new*",
+        "dates",
+        "events",
+        "schedule",
+        "times"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { CalendarDots } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CalendarDots } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "calendar-heart",
+      "component": "CalendarHeart",
+      "codepoint": 59568,
+      "categories": [
+        "office",
+        "system"
+      ],
+      "figmaCategory": "time",
+      "tags": [
+        "*new*",
+        "dates",
+        "events",
+        "favorite",
+        "schedule",
+        "star",
+        "times"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { CalendarHeart } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CalendarHeart } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "calendar-minus",
+      "component": "CalendarMinus",
+      "codepoint": 59924,
+      "categories": [
+        "office",
+        "system"
+      ],
+      "figmaCategory": "time",
+      "tags": [
+        "*new*",
+        "dates",
+        "delete",
+        "events",
+        "remove",
+        "schedule",
+        "times"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { CalendarMinus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CalendarMinus } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "calendar-plus",
+      "component": "CalendarPlus",
+      "codepoint": 59156,
+      "categories": [
+        "office",
+        "system"
+      ],
+      "figmaCategory": "time",
+      "tags": [
+        "add",
+        "dates",
+        "events",
+        "schedule",
+        "times"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { CalendarPlus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CalendarPlus } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "calendar-slash",
+      "component": "CalendarSlash",
+      "codepoint": 59922,
+      "categories": [
+        "office",
+        "system"
+      ],
+      "figmaCategory": "time",
+      "tags": [
+        "*new*",
+        "cancel. unavailable",
+        "dates",
+        "delete",
+        "events",
+        "remove",
+        "schedule",
+        "times"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { CalendarSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CalendarSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "calendar-star",
+      "component": "CalendarStar",
+      "codepoint": 59570,
+      "categories": [
+        "office",
+        "system"
+      ],
+      "figmaCategory": "time",
+      "tags": [
+        "*new*",
+        "dates",
+        "events",
+        "favorite",
+        "schedule",
+        "star",
+        "times"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { CalendarStar } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CalendarStar } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "calendar-x",
+      "component": "CalendarX",
+      "codepoint": 57612,
+      "categories": [
+        "office",
+        "system"
+      ],
+      "figmaCategory": "time",
+      "tags": [
+        "cancelled",
+        "closed",
+        "dates",
+        "events",
+        "schedule",
+        "times"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { CalendarX } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CalendarX } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "call-bell",
+      "component": "CallBell",
+      "codepoint": 59358,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "attendant",
+        "concierge bell",
+        "reception",
+        "service bell"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { CallBell } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CallBell } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "camera",
+      "component": "Camera",
+      "codepoint": 57614,
+      "categories": [
+        "media",
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "lens",
+        "photography",
+        "pictures"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Camera } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Camera } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "camera-plus",
+      "component": "CameraPlus",
+      "codepoint": 60504,
+      "categories": [
+        "media",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "add",
+        "album",
+        "photography",
+        "pictures"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { CameraPlus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CameraPlus } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "camera-rotate",
+      "component": "CameraRotate",
+      "codepoint": 59300,
+      "categories": [
+        "media",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "flip",
+        "landscape",
+        "orientation",
+        "photography",
+        "pictures",
+        "portrait",
+        "selfie"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { CameraRotate } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CameraRotate } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "camera-slash",
+      "component": "CameraSlash",
+      "codepoint": 57616,
+      "categories": [
+        "media",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "disabled",
+        "lens",
+        "photography",
+        "pictures"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { CameraSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CameraSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "campfire",
+      "component": "Campfire",
+      "codepoint": 59864,
+      "categories": [
+        "nature"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "bonfire",
+        "camping",
+        "flame",
+        "outdoors"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Campfire } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Campfire } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "car",
+      "component": "Car",
+      "codepoint": 57618,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "*updated*",
+        "automobile",
+        "cars",
+        "transit",
+        "transportation",
+        "traveling",
+        "vehicles"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Car } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Car } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "car-battery",
+      "component": "CarBattery",
+      "codepoint": 60976,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "charged",
+        "charger",
+        "charging",
+        "electricity",
+        "power",
+        "voltage"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { CarBattery } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CarBattery } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "car-profile",
+      "component": "CarProfile",
+      "codepoint": 59596,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "automobile",
+        "cars",
+        "transit",
+        "transportation",
+        "traveling",
+        "vehicles"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { CarProfile } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CarProfile } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "car-simple",
+      "component": "CarSimple",
+      "codepoint": 57620,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "automobile",
+        "cars",
+        "transit",
+        "transportation",
+        "traveling",
+        "vehicles"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { CarSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CarSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cardholder",
+      "component": "Cardholder",
+      "codepoint": 58874,
+      "categories": [
+        "commerce",
+        "finances",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "money",
+        "paying",
+        "payment",
+        "purchase",
+        "wallet"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { Cardholder } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Cardholder } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cards",
+      "component": "Cards",
+      "codepoint": 57592,
+      "categories": [
+        "design",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "card",
+        "layers",
+        "slides",
+        "slideshow",
+        "webpage",
+        "website",
+        "windows"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Cards } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Cards } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cards-three",
+      "component": "CardsThree",
+      "codepoint": 61008,
+      "categories": [
+        "design",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "*new*",
+        "card",
+        "layers",
+        "slides",
+        "slideshow",
+        "stack",
+        "webpage",
+        "website",
+        "windows"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { CardsThree } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CardsThree } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "caret-circle-double-down",
+      "component": "CaretCircleDoubleDown",
+      "codepoint": 57622,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "chevron",
+        "directional",
+        "pointer",
+        "pointing",
+        "triangle"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { CaretCircleDoubleDown } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CaretCircleDoubleDown } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "caret-circle-double-left",
+      "component": "CaretCircleDoubleLeft",
+      "codepoint": 57624,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "chevron",
+        "directional",
+        "pointer",
+        "pointing",
+        "triangle"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { CaretCircleDoubleLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CaretCircleDoubleLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "caret-circle-double-right",
+      "component": "CaretCircleDoubleRight",
+      "codepoint": 57626,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "chevron",
+        "directional",
+        "pointer",
+        "pointing",
+        "triangle"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { CaretCircleDoubleRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CaretCircleDoubleRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
