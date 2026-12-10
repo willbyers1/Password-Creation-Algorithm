@@ -3358,3 +3358,1363 @@
       "categories": [
         "games",
         "health & wellness",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "mlb",
+        "sports"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.4,
+      "clientImport": "import { Baseball } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Baseball } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "baseball-cap",
+      "component": "BaseballCap",
+      "codepoint": 59944,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "clothes",
+        "clothing",
+        "hat",
+        "sports"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { BaseballCap } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BaseballCap } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "baseball-helmet",
+      "component": "BaseballHelmet",
+      "codepoint": 61002,
+      "categories": [
+        "games",
+        "health & wellness",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "*new*",
+        "mlb",
+        "sports"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { BaseballHelmet } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BaseballHelmet } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "basket",
+      "component": "Basket",
+      "codepoint": 59748,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "buying",
+        "cart",
+        "checkout",
+        "ecommerce",
+        "groceries",
+        "locations",
+        "market",
+        "places",
+        "shopping"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Basket } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Basket } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "basketball",
+      "component": "Basketball",
+      "codepoint": 59172,
+      "categories": [
+        "games",
+        "health & wellness",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "nba",
+        "sports"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.4,
+      "clientImport": "import { Basketball } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Basketball } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bathtub",
+      "component": "Bathtub",
+      "codepoint": 59422,
+      "categories": [
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "bath",
+        "bathroom",
+        "faucet",
+        "shower"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Bathtub } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Bathtub } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "battery-charging",
+      "component": "BatteryCharging",
+      "codepoint": 57530,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "charged",
+        "charger",
+        "charging",
+        "power"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2,
+      "clientImport": "import { BatteryCharging } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BatteryCharging } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "battery-charging-vertical",
+      "component": "BatteryChargingVertical",
+      "codepoint": 57532,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "charged",
+        "charger",
+        "charging",
+        "power"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2,
+      "clientImport": "import { BatteryChargingVertical } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BatteryChargingVertical } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "battery-empty",
+      "component": "BatteryEmpty",
+      "codepoint": 57534,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "charged",
+        "charger",
+        "charging",
+        "dead",
+        "power"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2,
+      "clientImport": "import { BatteryEmpty } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BatteryEmpty } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "battery-full",
+      "component": "BatteryFull",
+      "codepoint": 57536,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "charged",
+        "charger",
+        "charging",
+        "filled",
+        "power"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2,
+      "clientImport": "import { BatteryFull } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BatteryFull } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "battery-high",
+      "component": "BatteryHigh",
+      "codepoint": 57538,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "charged",
+        "charger",
+        "charging",
+        "power"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2,
+      "clientImport": "import { BatteryHigh } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BatteryHigh } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "battery-low",
+      "component": "BatteryLow",
+      "codepoint": 57540,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "charged",
+        "charger",
+        "charging",
+        "power"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2,
+      "clientImport": "import { BatteryLow } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BatteryLow } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "battery-medium",
+      "component": "BatteryMedium",
+      "codepoint": 57542,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "charged",
+        "charger",
+        "charging",
+        "power"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2,
+      "clientImport": "import { BatteryMedium } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BatteryMedium } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "battery-plus",
+      "component": "BatteryPlus",
+      "codepoint": 59400,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "charged",
+        "charger",
+        "charging",
+        "power"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 2,
+      "clientImport": "import { BatteryPlus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BatteryPlus } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "battery-plus-vertical",
+      "component": "BatteryPlusVertical",
+      "codepoint": 60496,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "charged",
+        "charger",
+        "charging",
+        "power"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { BatteryPlusVertical } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BatteryPlusVertical } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "battery-vertical-empty",
+      "component": "BatteryVerticalEmpty",
+      "codepoint": 59334,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "charged",
+        "charger",
+        "charging",
+        "dead",
+        "power"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { BatteryVerticalEmpty } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BatteryVerticalEmpty } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "battery-vertical-full",
+      "component": "BatteryVerticalFull",
+      "codepoint": 59332,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "charged",
+        "charger",
+        "charging",
+        "power"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { BatteryVerticalFull } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BatteryVerticalFull } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "battery-vertical-high",
+      "component": "BatteryVerticalHigh",
+      "codepoint": 59330,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "charged",
+        "charger",
+        "charging",
+        "power"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { BatteryVerticalHigh } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BatteryVerticalHigh } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "battery-vertical-low",
+      "component": "BatteryVerticalLow",
+      "codepoint": 59326,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "charged",
+        "charger",
+        "charging",
+        "power"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { BatteryVerticalLow } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BatteryVerticalLow } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "battery-vertical-medium",
+      "component": "BatteryVerticalMedium",
+      "codepoint": 59328,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "charged",
+        "charger",
+        "charging",
+        "power"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { BatteryVerticalMedium } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BatteryVerticalMedium } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "battery-warning",
+      "component": "BatteryWarning",
+      "codepoint": 57544,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "charged",
+        "charger",
+        "charging",
+        "critical",
+        "empty",
+        "power"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { BatteryWarning } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BatteryWarning } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "battery-warning-vertical",
+      "component": "BatteryWarningVertical",
+      "codepoint": 57546,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "charged",
+        "charger",
+        "charging",
+        "critical",
+        "empty",
+        "power"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { BatteryWarningVertical } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BatteryWarningVertical } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "beach-ball",
+      "component": "BeachBall",
+      "codepoint": 60708,
+      "categories": [
+        "games",
+        "health & wellness",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "*new*",
+        "ocean",
+        "party",
+        "sports"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { BeachBall } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BeachBall } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "beanie",
+      "component": "Beanie",
+      "codepoint": 59946,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "clothes",
+        "clothing",
+        "hat",
+        "sports",
+        "winter"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Beanie } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Beanie } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bed",
+      "component": "Bed",
+      "codepoint": 57548,
+      "categories": [
+        "health & wellness",
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "health & wellness",
+      "tags": [
+        "accommodations",
+        "hospital",
+        "hotels",
+        "locations",
+        "medical",
+        "places",
+        "sleeping"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Bed } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Bed } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "beer-bottle",
+      "component": "BeerBottle",
+      "codepoint": 59312,
+      "categories": [
+        "commerce",
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "bars",
+        "beverages",
+        "dining",
+        "drinks",
+        "food",
+        "locations",
+        "places",
+        "restaurants"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { BeerBottle } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BeerBottle } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "beer-stein",
+      "component": "BeerStein",
+      "codepoint": 60258,
+      "categories": [
+        "commerce",
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "bars",
+        "beverages",
+        "dining",
+        "drinks",
+        "food",
+        "locations",
+        "places",
+        "restaurants"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { BeerStein } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BeerStein } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "behance-logo",
+      "component": "BehanceLogo",
+      "codepoint": 59380,
+      "categories": [
+        "brands",
+        "design"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "illustration",
+        "interface",
+        "logos",
+        "ui"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { BehanceLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BehanceLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bell",
+      "component": "Bell",
+      "codepoint": 57550,
+      "categories": [
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "alarm",
+        "calls",
+        "clock",
+        "events",
+        "notifications",
+        "ringer",
+        "schedule",
+        "timer",
+        "times"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Bell } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Bell } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bell-ringing",
+      "component": "BellRinging",
+      "codepoint": 58856,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "alarm",
+        "calls",
+        "clock",
+        "events",
+        "notifications",
+        "ringer",
+        "schedule",
+        "timer",
+        "times"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { BellRinging } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BellRinging } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bell-simple",
+      "component": "BellSimple",
+      "codepoint": 57552,
+      "categories": [
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "alarm",
+        "calls",
+        "clock",
+        "events",
+        "notifications",
+        "ringer",
+        "schedule",
+        "timer",
+        "times"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { BellSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BellSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bell-simple-ringing",
+      "component": "BellSimpleRinging",
+      "codepoint": 58858,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "alarm",
+        "calls",
+        "clock",
+        "events",
+        "notifications",
+        "ringer",
+        "schedule",
+        "timer",
+        "times"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { BellSimpleRinging } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BellSimpleRinging } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bell-simple-slash",
+      "component": "BellSimpleSlash",
+      "codepoint": 57554,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "alarm",
+        "clock",
+        "disabled",
+        "events",
+        "notifications",
+        "ringer",
+        "schedule",
+        "silenced",
+        "silent",
+        "timer",
+        "times"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { BellSimpleSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BellSimpleSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bell-simple-z",
+      "component": "BellSimpleZ",
+      "codepoint": 58860,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "alarm",
+        "clock",
+        "events",
+        "notifications",
+        "ringer",
+        "schedule",
+        "snooze",
+        "timer",
+        "times"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { BellSimpleZ } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BellSimpleZ } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bell-slash",
+      "component": "BellSlash",
+      "codepoint": 57556,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "alarm",
+        "calls",
+        "clock",
+        "disabled",
+        "events",
+        "notifications",
+        "ringer",
+        "schedule",
+        "silenced",
+        "silent",
+        "timer",
+        "times"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { BellSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BellSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bell-z",
+      "component": "BellZ",
+      "codepoint": 58862,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "alarm",
+        "clock",
+        "events",
+        "notifications",
+        "ringer",
+        "schedule",
+        "snooze",
+        "timer",
+        "times"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { BellZ } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BellZ } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "belt",
+      "component": "Belt",
+      "codepoint": 59948,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "clothes",
+        "clothing"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Belt } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Belt } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bezier-curve",
+      "component": "BezierCurve",
+      "codepoint": 60160,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "drawing",
+        "path",
+        "pen",
+        "shapes",
+        "vector"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { BezierCurve } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BezierCurve } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bicycle",
+      "component": "Bicycle",
+      "codepoint": 57558,
+      "categories": [
+        "health & wellness",
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "bicycling",
+        "bikers",
+        "commuter",
+        "cyclists",
+        "exercises",
+        "fitness",
+        "transit",
+        "transportation"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Bicycle } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Bicycle } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "binary",
+      "component": "Binary",
+      "codepoint": 61024,
+      "categories": [
+        "system",
+        "technology & development"
+      ],
+      "figmaCategory": "technology & development",
+      "tags": [
+        "*new*",
+        "0",
+        "1",
+        "coding",
+        "digital",
+        "executable",
+        "programming"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Binary } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Binary } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "binoculars",
+      "component": "Binoculars",
+      "codepoint": 60004,
+      "categories": [
+        "maps & travel",
+        "nature",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "explore",
+        "find",
+        "glasses",
+        "search",
+        "telescope"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Binoculars } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Binoculars } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "biohazard",
+      "component": "Biohazard",
+      "codepoint": 59872,
+      "categories": [
+        "health & wellness"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "*new*",
+        "caution",
+        "contamination",
+        "danger",
+        "poison",
+        "quarantine",
+        "toxic"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Biohazard } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Biohazard } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bird",
+      "component": "Bird",
+      "codepoint": 59180,
+      "categories": [
+        "nature"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "*updated*",
+        "animals",
+        "pets"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 2.1,
+      "clientImport": "import { Bird } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Bird } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "blueprint",
+      "component": "Blueprint",
+      "codepoint": 60832,
+      "categories": [
+        "commerce",
+        "design"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "*new*",
+        "architecture",
+        "building",
+        "construction",
+        "floorplan",
+        "layout"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Blueprint } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Blueprint } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bluetooth",
+      "component": "Bluetooth",
+      "codepoint": 57562,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "connected",
+        "connection",
+        "connectivity",
+        "wireless"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Bluetooth } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Bluetooth } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bluetooth-connected",
+      "component": "BluetoothConnected",
+      "codepoint": 57564,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "connected",
+        "connection",
+        "connectivity",
+        "wireless"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { BluetoothConnected } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BluetoothConnected } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bluetooth-slash",
+      "component": "BluetoothSlash",
+      "codepoint": 57566,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "connection",
+        "connectivity",
+        "disabled",
+        "disconnected",
+        "wireless"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { BluetoothSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BluetoothSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bluetooth-x",
+      "component": "BluetoothX",
+      "codepoint": 57568,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "connection",
+        "connectivity",
+        "disconnected",
+        "errors",
+        "wireless"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { BluetoothX } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BluetoothX } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "boat",
+      "component": "Boat",
+      "codepoint": 59270,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "commuter",
+        "cruise",
+        "ferry",
+        "locations",
+        "places",
+        "public transit",
+        "sailing",
+        "ship",
+        "transportation",
+        "traveling",
+        "vehicles"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { Boat } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Boat } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bomb",
+      "component": "Bomb",
+      "codepoint": 60938,
+      "categories": [
+        "games",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "*new*",
+        "explosive",
+        "fuse",
+        "gaming",
+        "grenade",
+        "war",
+        "weapon"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Bomb } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Bomb } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bone",
+      "component": "Bone",
+      "codepoint": 59378,
+      "categories": [
+        "health & wellness",
+        "nature"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "dogbone"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Bone } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Bone } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "book",
+      "component": "Book",
+      "codepoint": 57570,
+      "categories": [
+        "media",
+        "objects",
+        "office"
+      ],
+      "figmaCategory": "education",
+      "tags": [
+        "library",
+        "novel",
+        "reader",
+        "reading",
+        "story"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Book } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Book } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "book-bookmark",
+      "component": "BookBookmark",
+      "codepoint": 57572,
+      "categories": [
+        "media",
+        "objects",
+        "office"
+      ],
+      "figmaCategory": "education",
+      "tags": [
+        "favorited",
+        "favorites",
+        "library",
+        "novel",
+        "reader",
+        "reading",
+        "story"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { BookBookmark } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BookBookmark } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "book-open",
+      "component": "BookOpen",
+      "codepoint": 57574,
+      "categories": [
+        "media",
+        "objects",
+        "office"
+      ],
+      "figmaCategory": "education",
+      "tags": [
+        "*updated*",
+        "library",
+        "novel",
+        "reader",
+        "reading",
+        "story"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { BookOpen } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BookOpen } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "book-open-text",
+      "component": "BookOpenText",
+      "codepoint": 59634,
+      "categories": [
+        "maps & travel",
+        "media",
+        "objects",
+        "office"
+      ],
+      "figmaCategory": "education",
+      "tags": [
+        "*updated*",
+        "library",
+        "novel",
+        "reader",
+        "reading",
+        "story"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2.1,
+      "clientImport": "import { BookOpenText } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BookOpenText } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "book-open-user",
+      "component": "BookOpenUser",
+      "codepoint": 60896,
+      "categories": [
+        "media",
+        "objects",
+        "office"
+      ],
+      "figmaCategory": "education",
+      "tags": [
+        "*new*",
+        "easy read",
+        "library",
+        "locations",
+        "places",
+        "reader",
+        "reading"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { BookOpenUser } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BookOpenUser } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bookmark",
+      "component": "Bookmark",
+      "codepoint": 57576,
+      "categories": [
+        "media",
+        "objects",
+        "office"
+      ],
+      "figmaCategory": "education",
+      "tags": [
+        "favorited",
+        "favorites",
+        "library",
+        "novel",
+        "placeholder",
+        "reader",
+        "reading",
+        "story"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Bookmark } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Bookmark } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bookmark-simple",
+      "component": "BookmarkSimple",
+      "codepoint": 57578,
+      "categories": [
+        "media",
+        "objects",
+        "office"
+      ],
+      "figmaCategory": "education",
+      "tags": [
+        "favorited",
+        "favorites",
+        "library",
+        "novel",
+        "placeholder",
+        "reader",
+        "reading",
+        "story"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { BookmarkSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BookmarkSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bookmarks",
+      "component": "Bookmarks",
+      "codepoint": 57580,
+      "categories": [
+        "objects",
+        "office"
+      ],
+      "figmaCategory": "education",
+      "tags": [
+        "favorited",
+        "favorites",
+        "library",
+        "novel",
+        "placeholder",
+        "reader",
+        "reading",
+        "story"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Bookmarks } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Bookmarks } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bookmarks-simple",
+      "component": "BookmarksSimple",
+      "codepoint": 58864,
+      "categories": [
+        "objects",
+        "office"
+      ],
+      "figmaCategory": "education",
+      "tags": [
+        "favorited",
+        "favorites",
+        "library",
+        "novel",
+        "placeholder",
+        "reader",
+        "reading",
+        "story"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { BookmarksSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BookmarksSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "books",
+      "component": "Books",
+      "codepoint": 59224,
+      "categories": [
+        "maps & travel",
+        "media",
+        "objects",
+        "office"
+      ],
+      "figmaCategory": "education",
+      "tags": [
+        "bookshelf",
+        "library",
+        "locations",
+        "places",
+        "reader",
+        "reading"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 2,
+      "clientImport": "import { Books } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Books } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "boot",
+      "component": "Boot",
+      "codepoint": 60618,
+      "categories": [
+        "commerce",
+        "health & wellness",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "exercise",
+        "hiking",
+        "shoes",
+        "sports"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Boot } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Boot } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "boules",
+      "component": "Boules",
+      "codepoint": 59170,
+      "categories": [
+        "games",
+        "health & wellness",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "*new*",
+        "balls",
+        "bocce",
+        "boule lyonnaise",
+        "lawn bowls",
+        "pétanque",
+        "raffa",
+        "sports"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
