@@ -638,3 +638,1363 @@
       ],
       "figmaCategory": "maps & travel",
       "tags": [
+        "boats",
+        "hope",
+        "insurance",
+        "nautical",
+        "safety",
+        "ships"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { AnchorSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { AnchorSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "android-logo",
+      "component": "AndroidLogo",
+      "codepoint": 57352,
+      "categories": [
+        "brands",
+        "system",
+        "technology & development"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "cellphone",
+        "cellular",
+        "google",
+        "logos",
+        "mobile",
+        "phone"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { AndroidLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { AndroidLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "angle",
+      "component": "Angle",
+      "codepoint": 59324,
+      "categories": [
+        "design",
+        "objects"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "*new*",
+        "arc",
+        "compass",
+        "degrees",
+        "geometry",
+        "measurement",
+        "protractor",
+        "radians",
+        "trigonometry"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Angle } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Angle } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "angular-logo",
+      "component": "AngularLogo",
+      "codepoint": 60288,
+      "categories": [
+        "brands",
+        "technology & development"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "framework",
+        "google",
+        "javascript",
+        "web"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { AngularLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { AngularLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "aperture",
+      "component": "Aperture",
+      "codepoint": 57354,
+      "categories": [
+        "design",
+        "media"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "cameras",
+        "lens",
+        "photography",
+        "pictures"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Aperture } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Aperture } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "app-store-logo",
+      "component": "AppStoreLogo",
+      "codepoint": 59764,
+      "categories": [
+        "brands"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "imac",
+        "ios",
+        "ipad",
+        "iphone",
+        "macintosh",
+        "macos"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { AppStoreLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { AppStoreLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "app-window",
+      "component": "AppWindow",
+      "codepoint": 58842,
+      "categories": [
+        "communications",
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "applications",
+        "programs",
+        "software",
+        "windows"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { AppWindow } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { AppWindow } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "apple-logo",
+      "component": "AppleLogo",
+      "codepoint": 58646,
+      "categories": [
+        "brands"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "imac",
+        "ios",
+        "ipad",
+        "iphone",
+        "macintosh",
+        "macos"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { AppleLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { AppleLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "apple-podcasts-logo",
+      "component": "ApplePodcastsLogo",
+      "codepoint": 60310,
+      "categories": [
+        "brands",
+        "media"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "imac",
+        "ios",
+        "ipad",
+        "iphone",
+        "macintosh",
+        "macos"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { ApplePodcastsLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ApplePodcastsLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "approximate-equals",
+      "component": "ApproximateEquals",
+      "codepoint": 60842,
+      "categories": [
+        "finances",
+        "technology & development"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "*new*",
+        "arithmetic",
+        "calculator",
+        "comparison",
+        "congruent",
+        "equality",
+        "equivalence",
+        "equivalent",
+        "is approximately equal to",
+        "mathematics",
+        "≈"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ApproximateEquals } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ApproximateEquals } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "archive",
+      "component": "Archive",
+      "codepoint": 57356,
+      "categories": [
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "archival",
+        "archived",
+        "archiving",
+        "downloaded",
+        "downloading",
+        "saved",
+        "saving"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Archive } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Archive } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "armchair",
+      "component": "Armchair",
+      "codepoint": 57362,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "furniture",
+        "seat"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.4,
+      "clientImport": "import { Armchair } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Armchair } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-arc-left",
+      "component": "ArrowArcLeft",
+      "codepoint": 57364,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowArcLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowArcLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-arc-right",
+      "component": "ArrowArcRight",
+      "codepoint": 57366,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowArcRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowArcRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-bend-double-up-left",
+      "component": "ArrowBendDoubleUpLeft",
+      "codepoint": 57402,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing",
+        "reply-all"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowBendDoubleUpLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowBendDoubleUpLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-bend-double-up-right",
+      "component": "ArrowBendDoubleUpRight",
+      "codepoint": 57404,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowBendDoubleUpRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowBendDoubleUpRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-bend-down-left",
+      "component": "ArrowBendDownLeft",
+      "codepoint": 57368,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowBendDownLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowBendDownLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-bend-down-right",
+      "component": "ArrowBendDownRight",
+      "codepoint": 57370,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowBendDownRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowBendDownRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-bend-left-down",
+      "component": "ArrowBendLeftDown",
+      "codepoint": 57372,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowBendLeftDown } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowBendLeftDown } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-bend-left-up",
+      "component": "ArrowBendLeftUp",
+      "codepoint": 57374,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowBendLeftUp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowBendLeftUp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-bend-right-down",
+      "component": "ArrowBendRightDown",
+      "codepoint": 57376,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowBendRightDown } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowBendRightDown } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-bend-right-up",
+      "component": "ArrowBendRightUp",
+      "codepoint": 57378,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowBendRightUp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowBendRightUp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-bend-up-left",
+      "component": "ArrowBendUpLeft",
+      "codepoint": 57380,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing",
+        "re",
+        "reply"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowBendUpLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowBendUpLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-bend-up-right",
+      "component": "ArrowBendUpRight",
+      "codepoint": 57382,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "forward",
+        "fwd",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowBendUpRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowBendUpRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-circle-down",
+      "component": "ArrowCircleDown",
+      "codepoint": 57384,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowCircleDown } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowCircleDown } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-circle-down-left",
+      "component": "ArrowCircleDownLeft",
+      "codepoint": 57386,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowCircleDownLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowCircleDownLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-circle-down-right",
+      "component": "ArrowCircleDownRight",
+      "codepoint": 57388,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowCircleDownRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowCircleDownRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-circle-left",
+      "component": "ArrowCircleLeft",
+      "codepoint": 57434,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowCircleLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowCircleLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-circle-right",
+      "component": "ArrowCircleRight",
+      "codepoint": 57390,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowCircleRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowCircleRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-circle-up",
+      "component": "ArrowCircleUp",
+      "codepoint": 57392,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowCircleUp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowCircleUp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-circle-up-left",
+      "component": "ArrowCircleUpLeft",
+      "codepoint": 57394,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowCircleUpLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowCircleUpLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-circle-up-right",
+      "component": "ArrowCircleUpRight",
+      "codepoint": 57396,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowCircleUpRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowCircleUpRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-clockwise",
+      "component": "ArrowClockwise",
+      "codepoint": 57398,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "*updated*",
+        "arrowhead",
+        "directional",
+        "flip",
+        "pointer",
+        "pointing",
+        "redo",
+        "refreshing",
+        "rotate",
+        "spin"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ArrowClockwise } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowClockwise } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-counter-clockwise",
+      "component": "ArrowCounterClockwise",
+      "codepoint": 57400,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "*updated*",
+        "arrowhead",
+        "directional",
+        "flip",
+        "pointer",
+        "pointing",
+        "refreshing",
+        "rotate",
+        "spin",
+        "undo"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ArrowCounterClockwise } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowCounterClockwise } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-down",
+      "component": "ArrowDown",
+      "codepoint": 57406,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowDown } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowDown } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-down-left",
+      "component": "ArrowDownLeft",
+      "codepoint": 57408,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowDownLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowDownLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-down-right",
+      "component": "ArrowDownRight",
+      "codepoint": 57410,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowDownRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowDownRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-elbow-down-left",
+      "component": "ArrowElbowDownLeft",
+      "codepoint": 57412,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowElbowDownLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowElbowDownLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-elbow-down-right",
+      "component": "ArrowElbowDownRight",
+      "codepoint": 57414,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowElbowDownRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowElbowDownRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-elbow-left",
+      "component": "ArrowElbowLeft",
+      "codepoint": 57416,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowElbowLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowElbowLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-elbow-left-down",
+      "component": "ArrowElbowLeftDown",
+      "codepoint": 57418,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowElbowLeftDown } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowElbowLeftDown } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-elbow-left-up",
+      "component": "ArrowElbowLeftUp",
+      "codepoint": 57420,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowElbowLeftUp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowElbowLeftUp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-elbow-right",
+      "component": "ArrowElbowRight",
+      "codepoint": 57422,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowElbowRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowElbowRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-elbow-right-down",
+      "component": "ArrowElbowRightDown",
+      "codepoint": 57424,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowElbowRightDown } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowElbowRightDown } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-elbow-right-up",
+      "component": "ArrowElbowRightUp",
+      "codepoint": 57426,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowElbowRightUp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowElbowRightUp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-elbow-up-left",
+      "component": "ArrowElbowUpLeft",
+      "codepoint": 57428,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowElbowUpLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowElbowUpLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-elbow-up-right",
+      "component": "ArrowElbowUpRight",
+      "codepoint": 57430,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowElbowUpRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowElbowUpRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-fat-down",
+      "component": "ArrowFatDown",
+      "codepoint": 58648,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "outlined",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { ArrowFatDown } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowFatDown } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-fat-left",
+      "component": "ArrowFatLeft",
+      "codepoint": 58650,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "outlined",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { ArrowFatLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowFatLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-fat-line-down",
+      "component": "ArrowFatLineDown",
+      "codepoint": 58652,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "outlined",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { ArrowFatLineDown } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowFatLineDown } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-fat-line-left",
+      "component": "ArrowFatLineLeft",
+      "codepoint": 58654,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "outlined",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { ArrowFatLineLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowFatLineLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-fat-line-right",
+      "component": "ArrowFatLineRight",
+      "codepoint": 58656,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "outlined",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { ArrowFatLineRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowFatLineRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-fat-line-up",
+      "component": "ArrowFatLineUp",
+      "codepoint": 58658,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "caps lock",
+        "directional",
+        "outlined",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { ArrowFatLineUp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowFatLineUp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-fat-lines-down",
+      "component": "ArrowFatLinesDown",
+      "codepoint": 58660,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "outlined",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { ArrowFatLinesDown } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowFatLinesDown } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-fat-lines-left",
+      "component": "ArrowFatLinesLeft",
+      "codepoint": 58662,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "outlined",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { ArrowFatLinesLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowFatLinesLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-fat-lines-right",
+      "component": "ArrowFatLinesRight",
+      "codepoint": 58664,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "outlined",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { ArrowFatLinesRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowFatLinesRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-fat-lines-up",
+      "component": "ArrowFatLinesUp",
+      "codepoint": 58666,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "outlined",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { ArrowFatLinesUp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowFatLinesUp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-fat-right",
+      "component": "ArrowFatRight",
+      "codepoint": 58668,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "outlined",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { ArrowFatRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowFatRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-fat-up",
+      "component": "ArrowFatUp",
+      "codepoint": 58670,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "outlined",
+        "pointer",
+        "pointing",
+        "shift"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { ArrowFatUp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowFatUp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-left",
+      "component": "ArrowLeft",
+      "codepoint": 57432,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-line-down",
+      "component": "ArrowLineDown",
+      "codepoint": 57436,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "bottom",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowLineDown } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowLineDown } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-line-down-left",
+      "component": "ArrowLineDownLeft",
+      "codepoint": 57438,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowLineDownLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowLineDownLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-line-down-right",
+      "component": "ArrowLineDownRight",
+      "codepoint": 57440,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowLineDownRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowLineDownRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-line-left",
+      "component": "ArrowLineLeft",
+      "codepoint": 57442,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowLineLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowLineLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-line-right",
+      "component": "ArrowLineRight",
+      "codepoint": 57444,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowLineRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowLineRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-line-up",
+      "component": "ArrowLineUp",
+      "codepoint": 57446,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing",
+        "top"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowLineUp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowLineUp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-line-up-left",
+      "component": "ArrowLineUpLeft",
+      "codepoint": 57448,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowLineUpLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowLineUpLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-line-up-right",
+      "component": "ArrowLineUpRight",
+      "codepoint": 57450,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowLineUpRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowLineUpRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-right",
+      "component": "ArrowRight",
+      "codepoint": 57452,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
