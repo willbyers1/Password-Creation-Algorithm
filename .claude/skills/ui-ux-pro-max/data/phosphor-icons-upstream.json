@@ -1998,3 +1998,1363 @@
       "tags": [
         "arrowhead",
         "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-square-down",
+      "component": "ArrowSquareDown",
+      "codepoint": 57454,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowSquareDown } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowSquareDown } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-square-down-left",
+      "component": "ArrowSquareDownLeft",
+      "codepoint": 57456,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowSquareDownLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowSquareDownLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-square-down-right",
+      "component": "ArrowSquareDownRight",
+      "codepoint": 57458,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowSquareDownRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowSquareDownRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-square-in",
+      "component": "ArrowSquareIn",
+      "codepoint": 58844,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "import",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { ArrowSquareIn } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowSquareIn } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-square-left",
+      "component": "ArrowSquareLeft",
+      "codepoint": 57460,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowSquareLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowSquareLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-square-out",
+      "component": "ArrowSquareOut",
+      "codepoint": 58846,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "export",
+        "external",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { ArrowSquareOut } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowSquareOut } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-square-right",
+      "component": "ArrowSquareRight",
+      "codepoint": 57462,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowSquareRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowSquareRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-square-up",
+      "component": "ArrowSquareUp",
+      "codepoint": 57464,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowSquareUp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowSquareUp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-square-up-left",
+      "component": "ArrowSquareUpLeft",
+      "codepoint": 57466,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowSquareUpLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowSquareUpLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-square-up-right",
+      "component": "ArrowSquareUpRight",
+      "codepoint": 57468,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowSquareUpRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowSquareUpRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-u-down-left",
+      "component": "ArrowUDownLeft",
+      "codepoint": 57470,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing",
+        "return",
+        "u-turns",
+        "undo"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowUDownLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowUDownLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-u-down-right",
+      "component": "ArrowUDownRight",
+      "codepoint": 57472,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing",
+        "redo",
+        "u-turns"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowUDownRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowUDownRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-u-left-down",
+      "component": "ArrowULeftDown",
+      "codepoint": 57474,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing",
+        "return",
+        "u-turns",
+        "undo"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowULeftDown } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowULeftDown } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-u-left-up",
+      "component": "ArrowULeftUp",
+      "codepoint": 57476,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing",
+        "redo",
+        "u-turns"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowULeftUp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowULeftUp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-u-right-down",
+      "component": "ArrowURightDown",
+      "codepoint": 57478,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing",
+        "return",
+        "u-turns",
+        "undo"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowURightDown } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowURightDown } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-u-right-up",
+      "component": "ArrowURightUp",
+      "codepoint": 57480,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing",
+        "redo",
+        "u-turns"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowURightUp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowURightUp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-u-up-left",
+      "component": "ArrowUUpLeft",
+      "codepoint": 57482,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing",
+        "return",
+        "u-turns",
+        "undo"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowUUpLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowUUpLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-u-up-right",
+      "component": "ArrowUUpRight",
+      "codepoint": 57484,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing",
+        "redo",
+        "u-turns"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowUUpRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowUUpRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-up",
+      "component": "ArrowUp",
+      "codepoint": 57486,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowUp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowUp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-up-left",
+      "component": "ArrowUpLeft",
+      "codepoint": 57488,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowUpLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowUpLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrow-up-right",
+      "component": "ArrowUpRight",
+      "codepoint": 57490,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ArrowUpRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowUpRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrows-clockwise",
+      "component": "ArrowsClockwise",
+      "codepoint": 57492,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "*updated*",
+        "arrowhead",
+        "directional",
+        "flip",
+        "pointer",
+        "pointing",
+        "redo",
+        "refreshing",
+        "rotate",
+        "spin",
+        "sync",
+        "synchronize"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ArrowsClockwise } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowsClockwise } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrows-counter-clockwise",
+      "component": "ArrowsCounterClockwise",
+      "codepoint": 57494,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "*updated*",
+        "arrowhead",
+        "directional",
+        "flip",
+        "pointer",
+        "pointing",
+        "refreshing",
+        "rotate",
+        "spin",
+        "undo"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ArrowsCounterClockwise } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowsCounterClockwise } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrows-down-up",
+      "component": "ArrowsDownUp",
+      "codepoint": 57496,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "*updated*",
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ArrowsDownUp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowsDownUp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrows-horizontal",
+      "component": "ArrowsHorizontal",
+      "codepoint": 60166,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "*updated*",
+        "cursor",
+        "directional",
+        "expand",
+        "left",
+        "pointer",
+        "resize",
+        "right"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 2.1,
+      "clientImport": "import { ArrowsHorizontal } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowsHorizontal } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrows-in",
+      "component": "ArrowsIn",
+      "codepoint": 57498,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "*updated*",
+        "arrowhead",
+        "collapse",
+        "directional",
+        "minimize",
+        "pointer",
+        "pointing",
+        "resize",
+        "shrink"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ArrowsIn } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowsIn } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrows-in-cardinal",
+      "component": "ArrowsInCardinal",
+      "codepoint": 57500,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "*updated*",
+        "arrowhead",
+        "collapse",
+        "directional",
+        "minimize",
+        "pointer",
+        "pointing",
+        "resize",
+        "shrink"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ArrowsInCardinal } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowsInCardinal } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrows-in-line-horizontal",
+      "component": "ArrowsInLineHorizontal",
+      "codepoint": 58672,
+      "categories": [
+        "arrows",
+        "design",
+        "editor"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "*updated*",
+        "align",
+        "arrowhead",
+        "center",
+        "close",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ArrowsInLineHorizontal } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowsInLineHorizontal } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrows-in-line-vertical",
+      "component": "ArrowsInLineVertical",
+      "codepoint": 58674,
+      "categories": [
+        "arrows",
+        "design",
+        "editor"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "*updated*",
+        "align",
+        "arrowhead",
+        "center",
+        "close",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ArrowsInLineVertical } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowsInLineVertical } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrows-in-simple",
+      "component": "ArrowsInSimple",
+      "codepoint": 57502,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "*updated*",
+        "arrowhead",
+        "collapse",
+        "directional",
+        "minimize",
+        "pointer",
+        "pointing",
+        "resize"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ArrowsInSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowsInSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrows-left-right",
+      "component": "ArrowsLeftRight",
+      "codepoint": 57504,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "*updated*",
+        "arrowhead",
+        "directional",
+        "pointer",
+        "pointing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ArrowsLeftRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowsLeftRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrows-merge",
+      "component": "ArrowsMerge",
+      "codepoint": 60734,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "*updated*",
+        "arrowheads",
+        "combine",
+        "join"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2.1,
+      "clientImport": "import { ArrowsMerge } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowsMerge } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrows-out",
+      "component": "ArrowsOut",
+      "codepoint": 57506,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "*updated*",
+        "arrowhead",
+        "directional",
+        "expand",
+        "fullscreen",
+        "grow",
+        "pointer",
+        "pointing",
+        "resize"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ArrowsOut } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowsOut } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrows-out-cardinal",
+      "component": "ArrowsOutCardinal",
+      "codepoint": 57508,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "*updated*",
+        "arrowhead",
+        "directional",
+        "expand",
+        "fullscreen",
+        "grow",
+        "move",
+        "pan",
+        "pointer",
+        "pointing",
+        "resize"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ArrowsOutCardinal } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowsOutCardinal } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrows-out-line-horizontal",
+      "component": "ArrowsOutLineHorizontal",
+      "codepoint": 58676,
+      "categories": [
+        "arrows",
+        "design",
+        "editor"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "*updated*",
+        "arrowhead",
+        "directional",
+        "open",
+        "pointer",
+        "pointing",
+        "split"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ArrowsOutLineHorizontal } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowsOutLineHorizontal } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrows-out-line-vertical",
+      "component": "ArrowsOutLineVertical",
+      "codepoint": 58678,
+      "categories": [
+        "arrows",
+        "design",
+        "editor"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "*updated*",
+        "arrowhead",
+        "directional",
+        "open",
+        "pointer",
+        "pointing",
+        "split"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ArrowsOutLineVertical } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowsOutLineVertical } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrows-out-simple",
+      "component": "ArrowsOutSimple",
+      "codepoint": 57510,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "*updated*",
+        "arrowhead",
+        "directional",
+        "expand",
+        "fullscreen",
+        "pointer",
+        "pointing",
+        "resize"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ArrowsOutSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowsOutSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrows-split",
+      "component": "ArrowsSplit",
+      "codepoint": 60732,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "*updated*",
+        "arrowheads",
+        "fork"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2.1,
+      "clientImport": "import { ArrowsSplit } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowsSplit } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "arrows-vertical",
+      "component": "ArrowsVertical",
+      "codepoint": 60164,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "*updated*",
+        "cursor",
+        "directional",
+        "down",
+        "expand",
+        "pointer",
+        "resize",
+        "up"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 2.1,
+      "clientImport": "import { ArrowsVertical } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArrowsVertical } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "article",
+      "component": "Article",
+      "codepoint": 57512,
+      "categories": [
+        "media",
+        "objects"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "journals",
+        "newspaper",
+        "periodicals",
+        "reading",
+        "text",
+        "writing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Article } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Article } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "article-medium",
+      "component": "ArticleMedium",
+      "codepoint": 58848,
+      "categories": [
+        "media",
+        "objects"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "*updated*",
+        "journals",
+        "newspaper",
+        "periodicals",
+        "reading",
+        "text",
+        "writing"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 2.1,
+      "clientImport": "import { ArticleMedium } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArticleMedium } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "article-ny-times",
+      "component": "ArticleNyTimes",
+      "codepoint": 58850,
+      "categories": [
+        "media",
+        "objects"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "*updated*",
+        "journals",
+        "new york times",
+        "news",
+        "newspaper",
+        "nyt",
+        "periodicals",
+        "reading",
+        "text",
+        "writing"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 2.1,
+      "clientImport": "import { ArticleNyTimes } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ArticleNyTimes } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "asclepius",
+      "component": "Asclepius",
+      "codepoint": 60980,
+      "categories": [
+        "health & wellness"
+      ],
+      "figmaCategory": "health & wellness",
+      "tags": [
+        "*new*",
+        "caduceus",
+        "doctor",
+        "drugs",
+        "hermes",
+        "hospital",
+        "medicine",
+        "mercury",
+        "mythology",
+        "pharmaceuticals",
+        "pharmacist",
+        "pharmacy",
+        "rx",
+        "snake",
+        "staff"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Asclepius } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Asclepius } from \"@phosphor-icons/react/ssr\"",
+      "alias": {
+        "name": "caduceus",
+        "component": "Caduceus"
+      }
+    },
+    {
+      "name": "asterisk",
+      "component": "Asterisk",
+      "codepoint": 57514,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "6",
+        "bullet point",
+        "emergency",
+        "star",
+        "wildcard"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Asterisk } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Asterisk } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "asterisk-simple",
+      "component": "AsteriskSimple",
+      "codepoint": 59442,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "*updated*",
+        "5",
+        "bullet point",
+        "emergency",
+        "star",
+        "wildcard"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 2.1,
+      "clientImport": "import { AsteriskSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { AsteriskSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "at",
+      "component": "At",
+      "codepoint": 57516,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "@",
+        "address",
+        "arobase",
+        "at symbol",
+        "commercial at",
+        "email"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1.4,
+      "clientImport": "import { At } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { At } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "atom",
+      "component": "Atom",
+      "codepoint": 58852,
+      "categories": [
+        "nature",
+        "technology & development"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "atomic",
+        "automation",
+        "electron",
+        "nuclear",
+        "nucleus",
+        "physics",
+        "react",
+        "reactor",
+        "science"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { Atom } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Atom } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "avocado",
+      "component": "Avocado",
+      "codepoint": 60932,
+      "categories": [
+        "commerce",
+        "nature"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "food",
+        "fruit",
+        "groceries",
+        "market",
+        "vegetable",
+        "veggie"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Avocado } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Avocado } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "axe",
+      "component": "Axe",
+      "codepoint": 59900,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "carpentry",
+        "construction",
+        "forestry",
+        "tools"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Axe } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Axe } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "baby",
+      "component": "Baby",
+      "codepoint": 59252,
+      "categories": [
+        "health & wellness",
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "child",
+        "children",
+        "infant",
+        "toddler"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.4,
+      "clientImport": "import { Baby } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Baby } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "baby-carriage",
+      "component": "BabyCarriage",
+      "codepoint": 59416,
+      "categories": [
+        "commerce",
+        "people"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "child",
+        "children",
+        "infant",
+        "pram",
+        "stroller",
+        "toddler"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { BabyCarriage } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BabyCarriage } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "backpack",
+      "component": "Backpack",
+      "codepoint": 59682,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "bag",
+        "camping",
+        "knapsack",
+        "school"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Backpack } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Backpack } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "backspace",
+      "component": "Backspace",
+      "codepoint": 57518,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "delete",
+        "keyboard",
+        "remove"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Backspace } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Backspace } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bag",
+      "component": "Bag",
+      "codepoint": 57520,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "baggage",
+        "folders",
+        "portfolio",
+        "suitcase",
+        "valise"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Bag } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Bag } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bag-simple",
+      "component": "BagSimple",
+      "codepoint": 58854,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "baggage",
+        "folders",
+        "portfolio",
+        "suitcase",
+        "valise"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { BagSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { BagSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "balloon",
+      "component": "Balloon",
+      "codepoint": 59244,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "birthday",
+        "helium",
+        "party"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Balloon } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Balloon } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bandaids",
+      "component": "Bandaids",
+      "codepoint": 57522,
+      "categories": [
+        "health & wellness"
+      ],
+      "figmaCategory": "health & wellness",
+      "tags": [
+        "bandages",
+        "first aid",
+        "injury",
+        "medical",
+        "medicine"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Bandaids } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Bandaids } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "bank",
+      "component": "Bank",
+      "codepoint": 57524,
+      "categories": [
+        "finances",
+        "maps & travel"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "banking",
+        "checking",
+        "deposit",
+        "locations",
+        "money",
+        "places",
+        "savings",
+        "withdraw"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Bank } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Bank } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "barbell",
+      "component": "Barbell",
+      "codepoint": 57526,
+      "categories": [
+        "health & wellness"
+      ],
+      "figmaCategory": "health & wellness",
+      "tags": [
+        "dumbbells",
+        "exercises",
+        "fitness",
+        "gym",
+        "strength training",
+        "weights",
+        "workout"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2,
+      "clientImport": "import { Barbell } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Barbell } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "barcode",
+      "component": "Barcode",
+      "codepoint": 57528,
+      "categories": [
+        "commerce",
+        "system"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "products",
+        "qr",
+        "scanner",
+        "shopping",
+        "upc"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Barcode } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Barcode } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "barn",
+      "component": "Barn",
+      "codepoint": 60530,
+      "categories": [
+        "commerce",
+        "maps & travel"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "agriculture",
+        "animals",
+        "buildings",
+        "farming",
+        "livestock"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Barn } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Barn } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "barricade",
+      "component": "Barricade",
+      "codepoint": 59720,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "construction",
+        "gate",
+        "safety"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Barricade } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Barricade } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "baseball",
+      "component": "Baseball",
+      "codepoint": 59162,
+      "categories": [
+        "games",
+        "health & wellness",
