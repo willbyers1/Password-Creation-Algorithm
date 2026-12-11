@@ -12958,3 +12958,1443 @@
         "office",
         "system"
       ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "archive",
+        "compression",
+        "documents"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FileZip } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileZip } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "files",
+      "component": "Files",
+      "codepoint": 59152,
+      "categories": [
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "documents",
+        "library",
+        "open"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { Files } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Files } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "film-reel",
+      "component": "FilmReel",
+      "codepoint": 59584,
+      "categories": [
+        "media",
+        "objects"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "films",
+        "movies",
+        "recording",
+        "videography"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { FilmReel } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FilmReel } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "film-script",
+      "component": "FilmScript",
+      "codepoint": 60240,
+      "categories": [
+        "media",
+        "office"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "movie",
+        "screenplay"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FilmScript } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FilmScript } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "film-slate",
+      "component": "FilmSlate",
+      "codepoint": 59586,
+      "categories": [
+        "media",
+        "objects"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "*updated*",
+        "clapper",
+        "movie"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 2.1,
+      "clientImport": "import { FilmSlate } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FilmSlate } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "film-strip",
+      "component": "FilmStrip",
+      "codepoint": 59282,
+      "categories": [
+        "media"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "analog",
+        "camera",
+        "darkroom",
+        "movie",
+        "photography"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.4,
+      "clientImport": "import { FilmStrip } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FilmStrip } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "fingerprint",
+      "component": "Fingerprint",
+      "codepoint": 57918,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "authenticated",
+        "authentication",
+        "biometrics",
+        "encrypted",
+        "encryption",
+        "locked",
+        "login",
+        "secured",
+        "security"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Fingerprint } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Fingerprint } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "fingerprint-simple",
+      "component": "FingerprintSimple",
+      "codepoint": 57920,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "authenticated",
+        "authentication",
+        "biometrics",
+        "encrypted",
+        "encryption",
+        "locked",
+        "login",
+        "secured",
+        "security"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { FingerprintSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FingerprintSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "finn-the-human",
+      "component": "FinnTheHuman",
+      "codepoint": 58732,
+      "categories": [
+        "games"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "adventure time",
+        "cartoons",
+        "character",
+        "television",
+        "tv"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { FinnTheHuman } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FinnTheHuman } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "fire",
+      "component": "Fire",
+      "codepoint": 57922,
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "burning",
+        "flame",
+        "lighter",
+        "match"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Fire } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Fire } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "fire-extinguisher",
+      "component": "FireExtinguisher",
+      "codepoint": 59880,
+      "categories": [
+        "objects"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "caution",
+        "danger",
+        "emergency",
+        "hazard",
+        "prevention",
+        "safety"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { FireExtinguisher } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FireExtinguisher } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "fire-simple",
+      "component": "FireSimple",
+      "codepoint": 58912,
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "burning",
+        "flame",
+        "lighter",
+        "match"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { FireSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FireSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "fire-truck",
+      "component": "FireTruck",
+      "codepoint": 58740,
+      "categories": [
+        "health & wellness"
+      ],
+      "figmaCategory": "health & wellness",
+      "tags": [
+        "*new*",
+        "emergency",
+        "emt",
+        "firefighter",
+        "first-aid",
+        "injury",
+        "medical",
+        "medicine",
+        "safety"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { FireTruck } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FireTruck } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "first-aid",
+      "component": "FirstAid",
+      "codepoint": 58734,
+      "categories": [
+        "health & wellness"
+      ],
+      "figmaCategory": "health & wellness",
+      "tags": [
+        "cross",
+        "doctor",
+        "emergency",
+        "hospital",
+        "injury",
+        "medical",
+        "medicine",
+        "safety"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { FirstAid } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FirstAid } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "first-aid-kit",
+      "component": "FirstAidKit",
+      "codepoint": 58736,
+      "categories": [
+        "health & wellness"
+      ],
+      "figmaCategory": "health & wellness",
+      "tags": [
+        "bandages",
+        "doctor",
+        "emergency",
+        "injury",
+        "medical",
+        "medicine",
+        "safety"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { FirstAidKit } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FirstAidKit } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "fish",
+      "component": "Fish",
+      "codepoint": 59176,
+      "categories": [
+        "commerce",
+        "nature"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "animals",
+        "dining",
+        "food",
+        "pets",
+        "restaurants",
+        "seafood"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { Fish } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Fish } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "fish-simple",
+      "component": "FishSimple",
+      "codepoint": 59178,
+      "categories": [
+        "commerce",
+        "nature"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "animals",
+        "dining",
+        "food",
+        "pets",
+        "restaurants",
+        "seafood"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { FishSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FishSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "flag",
+      "component": "Flag",
+      "codepoint": 57924,
+      "categories": [
+        "maps & travel",
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "completed",
+        "countries",
+        "country",
+        "finished",
+        "flags"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Flag } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Flag } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "flag-banner",
+      "component": "FlagBanner",
+      "codepoint": 58914,
+      "categories": [
+        "maps & travel",
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "completed",
+        "countries",
+        "country",
+        "finished",
+        "flags",
+        "ribbon",
+        "swallowtail"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 2,
+      "clientImport": "import { FlagBanner } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FlagBanner } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "flag-banner-fold",
+      "component": "FlagBannerFold",
+      "codepoint": 60658,
+      "categories": [
+        "maps & travel",
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "*new*",
+        "completed",
+        "countries",
+        "country",
+        "finished",
+        "flags",
+        "ribbon",
+        "swallowtail"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { FlagBannerFold } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FlagBannerFold } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "flag-checkered",
+      "component": "FlagCheckered",
+      "codepoint": 59960,
+      "categories": [
+        "games",
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "finish line",
+        "flags",
+        "race",
+        "racing"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FlagCheckered } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FlagCheckered } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "flag-pennant",
+      "component": "FlagPennant",
+      "codepoint": 60656,
+      "categories": [
+        "games",
+        "maps & travel",
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "flags",
+        "race",
+        "sports",
+        "team"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { FlagPennant } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FlagPennant } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "flame",
+      "component": "Flame",
+      "codepoint": 58916,
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "burning",
+        "fire",
+        "lighter",
+        "match"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { Flame } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Flame } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "flashlight",
+      "component": "Flashlight",
+      "codepoint": 57926,
+      "categories": [
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "find",
+        "locate",
+        "search",
+        "torch"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Flashlight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Flashlight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "flask",
+      "component": "Flask",
+      "codepoint": 59294,
+      "categories": [
+        "nature",
+        "objects",
+        "technology & development"
+      ],
+      "figmaCategory": "health & wellness",
+      "tags": [
+        "beaker",
+        "chemistry",
+        "erlenmeyer",
+        "experiment",
+        "science"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { Flask } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Flask } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "flip-horizontal",
+      "component": "FlipHorizontal",
+      "codepoint": 60778,
+      "categories": [
+        "design",
+        "editor"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "*new*",
+        "invert",
+        "mirror",
+        "rotate"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { FlipHorizontal } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FlipHorizontal } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "flip-vertical",
+      "component": "FlipVertical",
+      "codepoint": 60780,
+      "categories": [
+        "design",
+        "editor"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "*new*",
+        "invert",
+        "mirror",
+        "rotate"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { FlipVertical } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FlipVertical } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "floppy-disk",
+      "component": "FloppyDisk",
+      "codepoint": 57928,
+      "categories": [
+        "editor",
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "directories",
+        "directory",
+        "diskette",
+        "documents",
+        "files",
+        "folders",
+        "save",
+        "write"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { FloppyDisk } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FloppyDisk } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "floppy-disk-back",
+      "component": "FloppyDiskBack",
+      "codepoint": 60148,
+      "categories": [
+        "editor",
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "*updated*",
+        "directories",
+        "directory",
+        "diskette",
+        "documents",
+        "files",
+        "folders",
+        "save",
+        "write"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 2.1,
+      "clientImport": "import { FloppyDiskBack } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FloppyDiskBack } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "flow-arrow",
+      "component": "FlowArrow",
+      "codepoint": 59116,
+      "categories": [
+        "arrows",
+        "design",
+        "office"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "*updated*",
+        "arrowhead",
+        "flowchart"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 2.1,
+      "clientImport": "import { FlowArrow } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FlowArrow } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "flower",
+      "component": "Flower",
+      "codepoint": 59230,
+      "categories": [
+        "nature"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "environmental",
+        "green",
+        "plants"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { Flower } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Flower } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "flower-lotus",
+      "component": "FlowerLotus",
+      "codepoint": 59084,
+      "categories": [
+        "nature"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "environmental",
+        "green",
+        "plants",
+        "spirituality"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { FlowerLotus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FlowerLotus } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "flower-tulip",
+      "component": "FlowerTulip",
+      "codepoint": 60108,
+      "categories": [
+        "nature"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "environmental",
+        "green",
+        "plants"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { FlowerTulip } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FlowerTulip } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "flying-saucer",
+      "component": "FlyingSaucer",
+      "codepoint": 60234,
+      "categories": [
+        "games",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "aliens",
+        "extra terrestrial",
+        "sci-fi",
+        "space",
+        "ufo"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FlyingSaucer } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FlyingSaucer } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "folder",
+      "component": "Folder",
+      "codepoint": 57930,
+      "categories": [
+        "editor",
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "directories",
+        "directory",
+        "files",
+        "folders"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Folder } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Folder } from \"@phosphor-icons/react/ssr\"",
+      "alias": {
+        "name": "folder-notch",
+        "component": "FolderNotch"
+      }
+    },
+    {
+      "name": "folder-dashed",
+      "component": "FolderDashed",
+      "codepoint": 59640,
+      "categories": [
+        "editor",
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "directories",
+        "directory",
+        "dotted",
+        "files",
+        "folders",
+        "missing",
+        "temporary"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FolderDashed } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FolderDashed } from \"@phosphor-icons/react/ssr\"",
+      "alias": {
+        "name": "folder-dotted",
+        "component": "FolderDotted"
+      }
+    },
+    {
+      "name": "folder-lock",
+      "component": "FolderLock",
+      "codepoint": 59964,
+      "categories": [
+        "editor",
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "directories",
+        "directory",
+        "files",
+        "folders",
+        "private",
+        "secure"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FolderLock } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FolderLock } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "folder-minus",
+      "component": "FolderMinus",
+      "codepoint": 57940,
+      "categories": [
+        "editor",
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "-",
+        "delete",
+        "directories",
+        "directory",
+        "files",
+        "remove",
+        "write"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { FolderMinus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FolderMinus } from \"@phosphor-icons/react/ssr\"",
+      "alias": {
+        "name": "folder-notch-minus",
+        "component": "FolderNotchMinus"
+      }
+    },
+    {
+      "name": "folder-open",
+      "component": "FolderOpen",
+      "codepoint": 57942,
+      "categories": [
+        "editor",
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "directories",
+        "directory",
+        "files",
+        "folders",
+        "load"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { FolderOpen } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FolderOpen } from \"@phosphor-icons/react/ssr\"",
+      "alias": {
+        "name": "folder-notch-open",
+        "component": "FolderNotchOpen"
+      }
+    },
+    {
+      "name": "folder-plus",
+      "component": "FolderPlus",
+      "codepoint": 57944,
+      "categories": [
+        "editor",
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "+",
+        "add",
+        "create",
+        "directories",
+        "directory",
+        "files",
+        "new",
+        "save",
+        "write"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { FolderPlus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FolderPlus } from \"@phosphor-icons/react/ssr\"",
+      "alias": {
+        "name": "folder-notch-plus",
+        "component": "FolderNotchPlus"
+      }
+    },
+    {
+      "name": "folder-simple",
+      "component": "FolderSimple",
+      "codepoint": 57946,
+      "categories": [
+        "editor",
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "directories",
+        "directory",
+        "files",
+        "folders"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { FolderSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FolderSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "folder-simple-dashed",
+      "component": "FolderSimpleDashed",
+      "codepoint": 60458,
+      "categories": [
+        "editor",
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "directories",
+        "directory",
+        "dotted",
+        "files",
+        "folders",
+        "missing",
+        "temporary"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FolderSimpleDashed } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FolderSimpleDashed } from \"@phosphor-icons/react/ssr\"",
+      "alias": {
+        "name": "folder-simple-dotted",
+        "component": "FolderSimpleDotted"
+      }
+    },
+    {
+      "name": "folder-simple-lock",
+      "component": "FolderSimpleLock",
+      "codepoint": 60254,
+      "categories": [
+        "editor",
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "directories",
+        "directory",
+        "files",
+        "folders",
+        "private",
+        "secure"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FolderSimpleLock } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FolderSimpleLock } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "folder-simple-minus",
+      "component": "FolderSimpleMinus",
+      "codepoint": 57948,
+      "categories": [
+        "editor",
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "-",
+        "delete",
+        "directories",
+        "directory",
+        "files",
+        "remove",
+        "write"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { FolderSimpleMinus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FolderSimpleMinus } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "folder-simple-plus",
+      "component": "FolderSimplePlus",
+      "codepoint": 57950,
+      "categories": [
+        "editor",
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "+",
+        "add",
+        "create",
+        "directories",
+        "directory",
+        "files",
+        "new",
+        "save",
+        "write"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { FolderSimplePlus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FolderSimplePlus } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "folder-simple-star",
+      "component": "FolderSimpleStar",
+      "codepoint": 60462,
+      "categories": [
+        "editor",
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "directories",
+        "directory",
+        "favorite",
+        "files",
+        "folders",
+        "starred"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FolderSimpleStar } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FolderSimpleStar } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "folder-simple-user",
+      "component": "FolderSimpleUser",
+      "codepoint": 60256,
+      "categories": [
+        "editor",
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "directories",
+        "directory",
+        "files",
+        "folders",
+        "personal"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FolderSimpleUser } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FolderSimpleUser } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "folder-star",
+      "component": "FolderStar",
+      "codepoint": 60038,
+      "categories": [
+        "editor",
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "directories",
+        "directory",
+        "favorite",
+        "files",
+        "folders",
+        "starred"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FolderStar } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FolderStar } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "folder-user",
+      "component": "FolderUser",
+      "codepoint": 60230,
+      "categories": [
+        "editor",
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "directories",
+        "directory",
+        "files",
+        "folders",
+        "personal"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FolderUser } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FolderUser } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "folders",
+      "component": "Folders",
+      "codepoint": 57952,
+      "categories": [
+        "editor",
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "copied",
+        "copy",
+        "directories",
+        "directory",
+        "duplicated",
+        "files",
+        "folders"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Folders } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Folders } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "football",
+      "component": "Football",
+      "codepoint": 59160,
+      "categories": [
+        "games",
+        "health & wellness",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "american football",
+        "nfl",
+        "sports"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { Football } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Football } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "football-helmet",
+      "component": "FootballHelmet",
+      "codepoint": 61004,
+      "categories": [
+        "games",
+        "health & wellness",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "*new*",
+        "american football",
+        "nfl",
+        "sports"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { FootballHelmet } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FootballHelmet } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "footprints",
+      "component": "Footprints",
+      "codepoint": 60040,
+      "categories": [
+        "health & wellness",
+        "maps & travel"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "hike",
+        "hiking",
+        "path",
+        "route",
+        "trail",
+        "walk"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Footprints } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Footprints } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "fork-knife",
+      "component": "ForkKnife",
+      "codepoint": 57954,
+      "categories": [
+        "commerce",
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "dining",
+        "eating",
+        "food",
+        "meal",
+        "restaurants",
+        "utensils"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ForkKnife } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ForkKnife } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "four-k",
+      "component": "FourK",
+      "codepoint": 59996,
+      "categories": [
+        "media"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "*new*",
+        "resolution",
+        "uhd",
+        "video"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { FourK } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FourK } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "frame-corners",
+      "component": "FrameCorners",
+      "codepoint": 58918,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "capture",
+        "expand",
+        "fullscreen",
+        "maximized",
+        "resize",
+        "windowed"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { FrameCorners } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FrameCorners } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "framer-logo",
+      "component": "FramerLogo",
+      "codepoint": 57956,
+      "categories": [
+        "brands",
+        "design"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "interface",
+        "logos",
+        "motion",
+        "prototype",
+        "prototyping",
+        "ui"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { FramerLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FramerLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "function",
+      "component": "Function",
+      "codepoint": 60388,
+      "categories": [
+        "technology & development"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "arithmetic",
+        "f-stop",
+        "mathematics"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Function } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Function } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "funnel",
+      "component": "Funnel",
+      "codepoint": 57958,
+      "categories": [
+        "editor",
+        "objects"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "filters",
+        "refine",
+        "sorting"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Funnel } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Funnel } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "funnel-simple",
+      "component": "FunnelSimple",
+      "codepoint": 57960,
+      "categories": [
+        "editor",
+        "objects"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "filters",
+        "refine",
+        "sorting"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { FunnelSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FunnelSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "funnel-simple-x",
+      "component": "FunnelSimpleX",
+      "codepoint": 57962,
+      "categories": [
+        "editor",
+        "objects"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "*new*",
+        "filters",
+        "refine",
+        "sorting"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { FunnelSimpleX } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FunnelSimpleX } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "funnel-x",
+      "component": "FunnelX",
+      "codepoint": 57964,
+      "categories": [
+        "editor",
+        "objects"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "*new*",
+        "filters",
+        "refine",
+        "sorting"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { FunnelX } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FunnelX } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "game-controller",
+      "component": "GameController",
+      "codepoint": 57966,
+      "categories": [
+        "games",
+        "media",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "gaming",
+        "microsoft xbox",
+        "nintendo switch",
+        "sony playstation",
+        "video games"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { GameController } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GameController } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "garage",
+      "component": "Garage",
+      "codepoint": 60630,
+      "categories": [
+        "commerce",
+        "maps & travel"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "automobile",
+        "buildings",
+        "transportation",
+        "vehicles"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Garage } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Garage } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "gas-can",
+      "component": "GasCan",
+      "codepoint": 59598,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "fuel",
+        "gasoline",
+        "jerrycan",
+        "petrol"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { GasCan } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GasCan } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "gas-pump",
+      "component": "GasPump",
+      "codepoint": 59240,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "fuel",
+        "gas station",
+        "gasoline",
+        "petrol"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { GasPump } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GasPump } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "gauge",
+      "component": "Gauge",
+      "codepoint": 58920,
+      "categories": [
+        "objects",
