@@ -7438,3 +7438,1363 @@
         "communications"
       ],
       "figmaCategory": "communication",
+      "tags": [
+        "bubble",
+        "comment",
+        "messages",
+        "messaging",
+        "send",
+        "sent",
+        "sms",
+        "texting"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ChatTeardrop } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChatTeardrop } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chat-teardrop-dots",
+      "component": "ChatTeardropDots",
+      "codepoint": 57718,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "bubble",
+        "comment",
+        "messages",
+        "messaging",
+        "send",
+        "sent",
+        "sms",
+        "texting"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ChatTeardropDots } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChatTeardropDots } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chat-teardrop-slash",
+      "component": "ChatTeardropSlash",
+      "codepoint": 57716,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "*new*",
+        "bubble",
+        "comment",
+        "messages",
+        "messaging",
+        "sms",
+        "texting"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ChatTeardropSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChatTeardropSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chat-teardrop-text",
+      "component": "ChatTeardropText",
+      "codepoint": 57720,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "bubble",
+        "comment",
+        "messages",
+        "messaging",
+        "send",
+        "sent",
+        "sms",
+        "texting"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ChatTeardropText } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChatTeardropText } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chat-text",
+      "component": "ChatText",
+      "codepoint": 57722,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "bubble",
+        "comment",
+        "messages",
+        "messaging",
+        "send",
+        "sent",
+        "sms",
+        "square",
+        "texting"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ChatText } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChatText } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chats",
+      "component": "Chats",
+      "codepoint": 57724,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "bubble",
+        "comment",
+        "messages",
+        "messaging",
+        "send",
+        "sent",
+        "sms",
+        "square",
+        "texting"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Chats } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Chats } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chats-circle",
+      "component": "ChatsCircle",
+      "codepoint": 57726,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "bubble",
+        "comment",
+        "messages",
+        "messaging",
+        "round",
+        "send",
+        "sent",
+        "sms",
+        "texting"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ChatsCircle } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChatsCircle } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chats-teardrop",
+      "component": "ChatsTeardrop",
+      "codepoint": 57728,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "bubble",
+        "comment",
+        "messages",
+        "messaging",
+        "send",
+        "sent",
+        "sms",
+        "texting"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ChatsTeardrop } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChatsTeardrop } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "check",
+      "component": "Check",
+      "codepoint": 57730,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "checkbox",
+        "done",
+        "list",
+        "ok",
+        "task",
+        "to-do",
+        "todo"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Check } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Check } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "check-circle",
+      "component": "CheckCircle",
+      "codepoint": 57732,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "checkbox",
+        "done",
+        "list",
+        "ok",
+        "round",
+        "task",
+        "to-do",
+        "todo"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { CheckCircle } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CheckCircle } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "check-fat",
+      "component": "CheckFat",
+      "codepoint": 60326,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "checkbox",
+        "done",
+        "list",
+        "ok",
+        "task",
+        "to-do",
+        "todo"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { CheckFat } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CheckFat } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "check-square",
+      "component": "CheckSquare",
+      "codepoint": 57734,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "checkbox",
+        "done",
+        "list",
+        "ok",
+        "rectangle",
+        "task",
+        "to-do",
+        "todo"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { CheckSquare } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CheckSquare } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "check-square-offset",
+      "component": "CheckSquareOffset",
+      "codepoint": 57736,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "*updated*",
+        "checkbox",
+        "done",
+        "list",
+        "ok",
+        "rectangle",
+        "task",
+        "to-do",
+        "todo"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { CheckSquareOffset } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CheckSquareOffset } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "checkerboard",
+      "component": "Checkerboard",
+      "codepoint": 59588,
+      "categories": [
+        "games"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "*new*",
+        "crossword"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Checkerboard } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Checkerboard } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "checks",
+      "component": "Checks",
+      "codepoint": 58682,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "*updated*",
+        "checkbox",
+        "done",
+        "list",
+        "ok",
+        "task",
+        "to-do",
+        "todo"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Checks } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Checks } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cheers",
+      "component": "Cheers",
+      "codepoint": 59978,
+      "categories": [
+        "commerce",
+        "maps & travel"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "bars",
+        "beverages",
+        "champagne",
+        "dining",
+        "drinks",
+        "food",
+        "glass",
+        "locations",
+        "places",
+        "restaurants",
+        "toast"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Cheers } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Cheers } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cheese",
+      "component": "Cheese",
+      "codepoint": 59902,
+      "categories": [
+        "commerce"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "dairy",
+        "dining",
+        "food",
+        "wedge"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Cheese } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Cheese } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chef-hat",
+      "component": "ChefHat",
+      "codepoint": 60814,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "clothes",
+        "clothing",
+        "cooking",
+        "cuisine",
+        "kitchen"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ChefHat } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChefHat } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cherries",
+      "component": "Cherries",
+      "codepoint": 59440,
+      "categories": [
+        "commerce",
+        "nature"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "cherry",
+        "food",
+        "fruit",
+        "groceries",
+        "market"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Cherries } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Cherries } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "church",
+      "component": "Church",
+      "codepoint": 60650,
+      "categories": [
+        "maps & travel"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "cathedral",
+        "christ",
+        "christianity",
+        "religion",
+        "worship"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Church } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Church } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cigarette",
+      "component": "Cigarette",
+      "codepoint": 60816,
+      "categories": [
+        "commerce",
+        "health & wellness"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "smoking",
+        "tobacco"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Cigarette } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Cigarette } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cigarette-slash",
+      "component": "CigaretteSlash",
+      "codepoint": 60818,
+      "categories": [
+        "commerce",
+        "health & wellness"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "non-smoking",
+        "tobacco"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { CigaretteSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CigaretteSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "circle",
+      "component": "Circle",
+      "codepoint": 57738,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "polygons",
+        "round",
+        "shapes"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Circle } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Circle } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "circle-dashed",
+      "component": "CircleDashed",
+      "codepoint": 58882,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "missing",
+        "polygons",
+        "round",
+        "shapes"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { CircleDashed } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CircleDashed } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "circle-half",
+      "component": "CircleHalf",
+      "codepoint": 57740,
+      "categories": [
+        "design",
+        "editor"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "brightness",
+        "contrast",
+        "round",
+        "shapes"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1.4,
+      "clientImport": "import { CircleHalf } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CircleHalf } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "circle-half-tilt",
+      "component": "CircleHalfTilt",
+      "codepoint": 57742,
+      "categories": [
+        "design",
+        "editor"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "brightness",
+        "contrast",
+        "round",
+        "shapes"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1.4,
+      "clientImport": "import { CircleHalfTilt } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CircleHalfTilt } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "circle-notch",
+      "component": "CircleNotch",
+      "codepoint": 60228,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "loader",
+        "loading",
+        "progress",
+        "round",
+        "shapes",
+        "spinner",
+        "waiting"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { CircleNotch } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CircleNotch } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "circles-four",
+      "component": "CirclesFour",
+      "codepoint": 57744,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "4",
+        "polygons",
+        "round",
+        "shapes"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { CirclesFour } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CirclesFour } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "circles-three",
+      "component": "CirclesThree",
+      "codepoint": 57746,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "3",
+        "asana",
+        "polygons",
+        "round",
+        "shapes"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { CirclesThree } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CirclesThree } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "circles-three-plus",
+      "component": "CirclesThreePlus",
+      "codepoint": 57748,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "+",
+        "3",
+        "polygons",
+        "round",
+        "shapes"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { CirclesThreePlus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CirclesThreePlus } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "circuitry",
+      "component": "Circuitry",
+      "codepoint": 59842,
+      "categories": [
+        "technology & development"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "circuit",
+        "computer",
+        "electronics",
+        "microchip",
+        "motherboard",
+        "processor"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Circuitry } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Circuitry } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "city",
+      "component": "City",
+      "codepoint": 60010,
+      "categories": [
+        "commerce",
+        "maps & travel"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "buildings",
+        "locations",
+        "places",
+        "skyline",
+        "skyscrapers"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { City } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { City } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "clipboard",
+      "component": "Clipboard",
+      "codepoint": 57750,
+      "categories": [
+        "editor",
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "checklist",
+        "copied",
+        "copy"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Clipboard } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Clipboard } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "clipboard-text",
+      "component": "ClipboardText",
+      "codepoint": 57752,
+      "categories": [
+        "editor",
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "checklist",
+        "copied",
+        "copy"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ClipboardText } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ClipboardText } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "clock",
+      "component": "Clock",
+      "codepoint": 57754,
+      "categories": [
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "time",
+      "tags": [
+        "alarm",
+        "events",
+        "schedule",
+        "timer",
+        "times",
+        "watch"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Clock } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Clock } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "clock-afternoon",
+      "component": "ClockAfternoon",
+      "codepoint": 57756,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "time",
+      "tags": [
+        "alarm",
+        "events",
+        "schedule",
+        "timer",
+        "times",
+        "watch"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ClockAfternoon } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ClockAfternoon } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "clock-clockwise",
+      "component": "ClockClockwise",
+      "codepoint": 57758,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "time",
+      "tags": [
+        "alarm",
+        "events",
+        "fast forward",
+        "restore",
+        "schedule",
+        "timer",
+        "times",
+        "update"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ClockClockwise } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ClockClockwise } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "clock-countdown",
+      "component": "ClockCountdown",
+      "codepoint": 60716,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "time",
+      "tags": [
+        "alarm",
+        "events",
+        "schedule",
+        "timer",
+        "times",
+        "watch"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { ClockCountdown } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ClockCountdown } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "clock-counter-clockwise",
+      "component": "ClockCounterClockwise",
+      "codepoint": 57760,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "time",
+      "tags": [
+        "alarm",
+        "backup",
+        "events",
+        "history",
+        "rewind",
+        "schedule",
+        "timer",
+        "times"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ClockCounterClockwise } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ClockCounterClockwise } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "clock-user",
+      "component": "ClockUser",
+      "codepoint": 60908,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "time",
+      "tags": [
+        "*new*",
+        "events",
+        "schedule",
+        "shift",
+        "timer",
+        "times",
+        "watch"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ClockUser } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ClockUser } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "closed-captioning",
+      "component": "ClosedCaptioning",
+      "codepoint": 57764,
+      "categories": [
+        "media"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "a11y",
+        "accessibility",
+        "subtitles",
+        "television",
+        "transcribed",
+        "transcription",
+        "tv"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ClosedCaptioning } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ClosedCaptioning } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cloud",
+      "component": "Cloud",
+      "codepoint": 57770,
+      "categories": [
+        "system",
+        "weather"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "backup",
+        "cloudy",
+        "meteorology",
+        "overcast",
+        "serverless",
+        "storage"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1.4,
+      "clientImport": "import { Cloud } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Cloud } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cloud-arrow-down",
+      "component": "CloudArrowDown",
+      "codepoint": 57772,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "backup",
+        "download",
+        "serverless",
+        "storage"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1.4,
+      "clientImport": "import { CloudArrowDown } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CloudArrowDown } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cloud-arrow-up",
+      "component": "CloudArrowUp",
+      "codepoint": 57774,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "backup",
+        "serverless",
+        "storage",
+        "upload"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1.4,
+      "clientImport": "import { CloudArrowUp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CloudArrowUp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cloud-check",
+      "component": "CloudCheck",
+      "codepoint": 57776,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "backup",
+        "serverless",
+        "storage",
+        "sync",
+        "synchronized"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1.4,
+      "clientImport": "import { CloudCheck } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CloudCheck } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cloud-fog",
+      "component": "CloudFog",
+      "codepoint": 58684,
+      "categories": [
+        "weather"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "cloudy",
+        "foggy",
+        "haze",
+        "meteorology",
+        "mist",
+        "overcast"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.4,
+      "clientImport": "import { CloudFog } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CloudFog } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cloud-lightning",
+      "component": "CloudLightning",
+      "codepoint": 57778,
+      "categories": [
+        "weather"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "cloudy",
+        "meteorology",
+        "overcast",
+        "stormy",
+        "thunderstorm"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1.4,
+      "clientImport": "import { CloudLightning } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CloudLightning } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cloud-moon",
+      "component": "CloudMoon",
+      "codepoint": 58686,
+      "categories": [
+        "weather"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "cloudy",
+        "evening",
+        "meteorology",
+        "night",
+        "partly cloudy"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { CloudMoon } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CloudMoon } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cloud-rain",
+      "component": "CloudRain",
+      "codepoint": 57780,
+      "categories": [
+        "weather"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "cloudy",
+        "meteorology",
+        "raining",
+        "rainstorm",
+        "rainy",
+        "stormy"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1.4,
+      "clientImport": "import { CloudRain } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CloudRain } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cloud-slash",
+      "component": "CloudSlash",
+      "codepoint": 57782,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "backup",
+        "disabled",
+        "serverless",
+        "storage",
+        "sync"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { CloudSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CloudSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cloud-snow",
+      "component": "CloudSnow",
+      "codepoint": 57784,
+      "categories": [
+        "weather"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "cloudy",
+        "meteorology",
+        "snowing",
+        "snowstorm",
+        "snowy",
+        "stormy"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1.4,
+      "clientImport": "import { CloudSnow } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CloudSnow } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cloud-sun",
+      "component": "CloudSun",
+      "codepoint": 58688,
+      "categories": [
+        "weather"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "cloudy",
+        "meteorology",
+        "partly cloudy",
+        "partly sunny"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { CloudSun } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CloudSun } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cloud-warning",
+      "component": "CloudWarning",
+      "codepoint": 60056,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "backup",
+        "errors",
+        "serverless",
+        "storage"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { CloudWarning } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CloudWarning } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cloud-x",
+      "component": "CloudX",
+      "codepoint": 60054,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "backup",
+        "errors",
+        "serverless",
+        "storage"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { CloudX } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CloudX } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "clover",
+      "component": "Clover",
+      "codepoint": 60872,
+      "categories": [
+        "nature"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "*new*",
+        "four leaf clover",
+        "irish",
+        "luck",
+        "lucky",
+        "plants"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Clover } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Clover } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "club",
+      "component": "Club",
+      "codepoint": 57786,
+      "categories": [
+        "games"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "cards",
+        "casino",
+        "clubs",
+        "gambling",
+        "gaming",
+        "suits"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Club } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Club } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "coat-hanger",
+      "component": "CoatHanger",
+      "codepoint": 59390,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "closet",
+        "clothes",
+        "clothing"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { CoatHanger } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CoatHanger } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "coda-logo",
+      "component": "CodaLogo",
+      "codepoint": 59342,
+      "categories": [
+        "brands"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "documentation",
+        "logos",
+        "productivity",
+        "project management",
+        "wiki"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { CodaLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CodaLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "code",
+      "component": "Code",
+      "codepoint": 57788,
+      "categories": [
+        "editor",
+        "technology & development"
+      ],
+      "figmaCategory": "technology & development",
+      "tags": [
+        "angle braces",
+        "angle brackets",
+        "snippets"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Code } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Code } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "code-block",
+      "component": "CodeBlock",
+      "codepoint": 60158,
+      "categories": [
+        "editor",
+        "technology & development"
+      ],
+      "figmaCategory": "technology & development",
+      "tags": [
+        "angle braces",
+        "angle brackets",
+        "snippets"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { CodeBlock } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CodeBlock } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "code-simple",
+      "component": "CodeSimple",
+      "codepoint": 57790,
+      "categories": [
+        "editor",
+        "technology & development"
+      ],
+      "figmaCategory": "technology & development",
+      "tags": [
+        "angle braces",
+        "angle brackets",
+        "snippets"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { CodeSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CodeSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "codepen-logo",
+      "component": "CodepenLogo",
+      "codepoint": 59768,
+      "categories": [
+        "brands",
+        "technology & development"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "ide",
+        "logos"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { CodepenLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CodepenLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "codesandbox-logo",
+      "component": "CodesandboxLogo",
+      "codepoint": 59910,
+      "categories": [
+        "brands",
+        "technology & development"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "ide",
+        "logos"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { CodesandboxLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CodesandboxLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "coffee",
+      "component": "Coffee",
+      "codepoint": 57794,
+      "categories": [
+        "commerce",
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "bars",
+        "beverages",
+        "cafe",
+        "cappuccino",
+        "cup",
+        "dining",
+        "drinks",
+        "espresso",
+        "food",
+        "java",
+        "latte",
+        "locations",
+        "mug",
+        "places",
+        "restaurants",
+        "tea"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Coffee } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Coffee } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "coffee-bean",
+      "component": "CoffeeBean",
+      "codepoint": 57792,
+      "categories": [
+        "commerce",
+        "maps & travel",
+        "nature"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "bars",
+        "beverages",
+        "cafe",
+        "cappuccino",
