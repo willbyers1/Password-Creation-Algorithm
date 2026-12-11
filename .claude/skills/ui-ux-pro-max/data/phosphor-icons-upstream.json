@@ -11598,3 +11598,1363 @@
       "updatedIn": 2,
       "clientImport": "import { EscalatorUp } from \"@phosphor-icons/react\"",
       "ssrImport": "import { EscalatorUp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "exam",
+      "component": "Exam",
+      "codepoint": 59202,
+      "categories": [
+        "objects"
+      ],
+      "figmaCategory": "education",
+      "tags": [
+        "examination",
+        "grade",
+        "paper",
+        "school",
+        "text"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Exam } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Exam } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "exclamation-mark",
+      "component": "ExclamationMark",
+      "codepoint": 60996,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "!",
+        "*new*",
+        "alert",
+        "caution",
+        "interjection",
+        "punctuation",
+        "symbol",
+        "warning"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ExclamationMark } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ExclamationMark } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "exclude",
+      "component": "Exclude",
+      "codepoint": 59522,
+      "categories": [
+        "design",
+        "editor"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "difference",
+        "intersection",
+        "venn-diagram"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Exclude } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Exclude } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "exclude-square",
+      "component": "ExcludeSquare",
+      "codepoint": 59520,
+      "categories": [
+        "design",
+        "editor"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "difference",
+        "intersection",
+        "venn-diagram"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { ExcludeSquare } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ExcludeSquare } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "export",
+      "component": "Export",
+      "codepoint": 60144,
+      "categories": [
+        "communications",
+        "system"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "arrows",
+        "send to",
+        "share"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { Export } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Export } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "eye",
+      "component": "Eye",
+      "codepoint": 57888,
+      "categories": [
+        "design",
+        "editor"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "hidden",
+        "hide",
+        "show",
+        "view",
+        "visibility",
+        "visible"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Eye } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Eye } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "eye-closed",
+      "component": "EyeClosed",
+      "codepoint": 57890,
+      "categories": [
+        "design",
+        "editor"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "hidden",
+        "hide",
+        "invisible",
+        "private",
+        "show",
+        "view",
+        "visibility",
+        "visible"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { EyeClosed } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { EyeClosed } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "eye-slash",
+      "component": "EyeSlash",
+      "codepoint": 57892,
+      "categories": [
+        "design",
+        "editor"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "disabled",
+        "eyelashes",
+        "hidden",
+        "hide",
+        "invisible",
+        "private",
+        "show",
+        "view",
+        "visibility",
+        "visible"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { EyeSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { EyeSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "eyedropper",
+      "component": "Eyedropper",
+      "codepoint": 58728,
+      "categories": [
+        "design",
+        "editor",
+        "objects"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "arts",
+        "color picker",
+        "colors",
+        "sample"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { Eyedropper } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Eyedropper } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "eyedropper-sample",
+      "component": "EyedropperSample",
+      "codepoint": 60100,
+      "categories": [
+        "design",
+        "editor",
+        "objects"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "arts",
+        "color picker",
+        "colors"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { EyedropperSample } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { EyedropperSample } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "eyeglasses",
+      "component": "Eyeglasses",
+      "codepoint": 59322,
+      "categories": [
+        "health & wellness",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "spectacles",
+        "vision"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Eyeglasses } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Eyeglasses } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "eyes",
+      "component": "Eyes",
+      "codepoint": 61020,
+      "categories": [
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "*new*",
+        "glance",
+        "look"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Eyes } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Eyes } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "face-mask",
+      "component": "FaceMask",
+      "codepoint": 58730,
+      "categories": [
+        "health & wellness"
+      ],
+      "figmaCategory": "health & wellness",
+      "tags": [
+        "cold",
+        "coronavirus",
+        "covid-19",
+        "facemask",
+        "flu",
+        "ppe"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { FaceMask } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FaceMask } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "facebook-logo",
+      "component": "FacebookLogo",
+      "codepoint": 57894,
+      "categories": [
+        "brands",
+        "communications"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "logos",
+        "social media"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1.4,
+      "clientImport": "import { FacebookLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FacebookLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "factory",
+      "component": "Factory",
+      "codepoint": 59232,
+      "categories": [
+        "commerce",
+        "maps & travel"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "buildings",
+        "industry",
+        "locations",
+        "manufacture",
+        "places"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { Factory } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Factory } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "faders",
+      "component": "Faders",
+      "codepoint": 57896,
+      "categories": [
+        "media",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "audio",
+        "equalizer",
+        "filters",
+        "music",
+        "preferences",
+        "settings",
+        "sliders",
+        "volume"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Faders } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Faders } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "faders-horizontal",
+      "component": "FadersHorizontal",
+      "codepoint": 57898,
+      "categories": [
+        "media",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "audio",
+        "equalizer",
+        "filters",
+        "music",
+        "preferences",
+        "settings",
+        "sliders",
+        "volume"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { FadersHorizontal } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FadersHorizontal } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "fallout-shelter",
+      "component": "FalloutShelter",
+      "codepoint": 59870,
+      "categories": [
+        "health & wellness"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "*new*",
+        "bunker",
+        "caution",
+        "contamination",
+        "danger",
+        "nuclear",
+        "quarantine",
+        "radiation",
+        "radioactive",
+        "toxic"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { FalloutShelter } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FalloutShelter } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "fan",
+      "component": "Fan",
+      "codepoint": 59890,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "air conditioning",
+        "desk fan"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Fan } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Fan } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "farm",
+      "component": "Farm",
+      "codepoint": 60528,
+      "categories": [
+        "commerce",
+        "maps & travel",
+        "nature"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "agriculture",
+        "farmer",
+        "farming",
+        "field"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Farm } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Farm } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "fast-forward",
+      "component": "FastForward",
+      "codepoint": 59046,
+      "categories": [
+        "media",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "ahead",
+        "audio",
+        "music",
+        "scan",
+        "scrub",
+        "seek",
+        "skip"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { FastForward } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FastForward } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "fast-forward-circle",
+      "component": "FastForwardCircle",
+      "codepoint": 57900,
+      "categories": [
+        "media",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "ahead",
+        "audio",
+        "music",
+        "scan",
+        "scrub",
+        "seek",
+        "skip"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { FastForwardCircle } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FastForwardCircle } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "feather",
+      "component": "Feather",
+      "codepoint": 59840,
+      "categories": [
+        "nature",
+        "objects"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "bird"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Feather } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Feather } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "fediverse-logo",
+      "component": "FediverseLogo",
+      "codepoint": 60774,
+      "categories": [
+        "brands",
+        "communications"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "*new*",
+        "decentralized",
+        "social media"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { FediverseLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FediverseLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "figma-logo",
+      "component": "FigmaLogo",
+      "codepoint": 57902,
+      "categories": [
+        "brands",
+        "design"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "*updated*",
+        "art",
+        "drawing",
+        "illustration",
+        "interface",
+        "logos",
+        "prototype",
+        "prototyping",
+        "ui"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { FigmaLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FigmaLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file",
+      "component": "File",
+      "codepoint": 57904,
+      "categories": [
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "documents",
+        "files",
+        "page",
+        "save",
+        "write"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { File } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { File } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-archive",
+      "component": "FileArchive",
+      "codepoint": 60202,
+      "categories": [
+        "editor",
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "compression",
+        "documents",
+        "zip"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { FileArchive } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileArchive } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-arrow-down",
+      "component": "FileArrowDown",
+      "codepoint": 57906,
+      "categories": [
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "documents",
+        "download",
+        "files",
+        "pointer",
+        "pointing",
+        "save",
+        "write"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { FileArrowDown } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileArrowDown } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-arrow-up",
+      "component": "FileArrowUp",
+      "codepoint": 58910,
+      "categories": [
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "arrowhead",
+        "directional",
+        "documents",
+        "files",
+        "pointer",
+        "pointing",
+        "save",
+        "upload",
+        "write"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { FileArrowUp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileArrowUp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-audio",
+      "component": "FileAudio",
+      "codepoint": 59936,
+      "categories": [
+        "editor",
+        "media",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "documents",
+        "music",
+        "sound"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FileAudio } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileAudio } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-c",
+      "component": "FileC",
+      "codepoint": 60210,
+      "categories": [
+        "editor",
+        "office",
+        "technology & development"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "*new*",
+        "code",
+        "documents"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { FileC } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileC } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-c-sharp",
+      "component": "FileCSharp",
+      "codepoint": 60208,
+      "categories": [
+        "editor",
+        "office",
+        "technology & development"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "*new*",
+        "c#",
+        "code",
+        "documents"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { FileCSharp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileCSharp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-cloud",
+      "component": "FileCloud",
+      "codepoint": 59742,
+      "categories": [
+        "editor",
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "documents",
+        "sync"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FileCloud } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileCloud } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-code",
+      "component": "FileCode",
+      "codepoint": 59668,
+      "categories": [
+        "editor",
+        "office",
+        "technology & development"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "documents"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FileCode } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileCode } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-cpp",
+      "component": "FileCpp",
+      "codepoint": 60206,
+      "categories": [
+        "editor",
+        "office",
+        "technology & development"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "*new*",
+        "c++",
+        "code",
+        "documents"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { FileCpp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileCpp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-css",
+      "component": "FileCss",
+      "codepoint": 60212,
+      "categories": [
+        "editor",
+        "office",
+        "technology & development"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "code",
+        "documents"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FileCss } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileCss } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-csv",
+      "component": "FileCsv",
+      "codepoint": 60188,
+      "categories": [
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "data",
+        "documents"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FileCsv } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileCsv } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-dashed",
+      "component": "FileDashed",
+      "codepoint": 59140,
+      "categories": [
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "browse",
+        "documents",
+        "dotted",
+        "draft",
+        "files",
+        "open"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { FileDashed } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileDashed } from \"@phosphor-icons/react/ssr\"",
+      "alias": {
+        "name": "file-dotted",
+        "component": "FileDotted"
+      }
+    },
+    {
+      "name": "file-doc",
+      "component": "FileDoc",
+      "codepoint": 60190,
+      "categories": [
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "documents",
+        "microsoft",
+        "word"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FileDoc } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileDoc } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-html",
+      "component": "FileHtml",
+      "codepoint": 60216,
+      "categories": [
+        "editor",
+        "office",
+        "technology & development"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "*updated*",
+        "code",
+        "documents"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 2.1,
+      "clientImport": "import { FileHtml } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileHtml } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-image",
+      "component": "FileImage",
+      "codepoint": 59940,
+      "categories": [
+        "editor",
+        "media",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "documents",
+        "photograph",
+        "pictures"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FileImage } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileImage } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-ini",
+      "component": "FileIni",
+      "codepoint": 60210,
+      "categories": [
+        "editor",
+        "office",
+        "technology & development"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "*new*",
+        "documents"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { FileIni } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileIni } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-jpg",
+      "component": "FileJpg",
+      "codepoint": 60186,
+      "categories": [
+        "editor",
+        "media",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "documents",
+        "jpeg",
+        "photograph",
+        "pictures"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FileJpg } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileJpg } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-js",
+      "component": "FileJs",
+      "codepoint": 60196,
+      "categories": [
+        "editor",
+        "office",
+        "technology & development"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "code",
+        "documents",
+        "javascript"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FileJs } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileJs } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-jsx",
+      "component": "FileJsx",
+      "codepoint": 60218,
+      "categories": [
+        "editor",
+        "office",
+        "technology & development"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "code",
+        "documents",
+        "javascript"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FileJsx } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileJsx } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-lock",
+      "component": "FileLock",
+      "codepoint": 59740,
+      "categories": [
+        "editor",
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "documents",
+        "locked",
+        "private",
+        "secure"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FileLock } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileLock } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-magnifying-glass",
+      "component": "FileMagnifyingGlass",
+      "codepoint": 57912,
+      "categories": [
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "browse",
+        "documents",
+        "files",
+        "find",
+        "locate",
+        "missing",
+        "search"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { FileMagnifyingGlass } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileMagnifyingGlass } from \"@phosphor-icons/react/ssr\"",
+      "alias": {
+        "name": "file-search",
+        "component": "FileSearch"
+      }
+    },
+    {
+      "name": "file-md",
+      "component": "FileMd",
+      "codepoint": 60752,
+      "categories": [
+        "editor",
+        "office",
+        "technology & development"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "*new*",
+        "documents",
+        "markdown",
+        "notes"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { FileMd } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileMd } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-minus",
+      "component": "FileMinus",
+      "codepoint": 57908,
+      "categories": [
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "-",
+        "delete",
+        "documents",
+        "files",
+        "remove",
+        "write"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { FileMinus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileMinus } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-pdf",
+      "component": "FilePdf",
+      "codepoint": 59138,
+      "categories": [
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "acrobat",
+        "documents",
+        "files"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.4,
+      "clientImport": "import { FilePdf } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FilePdf } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-plus",
+      "component": "FilePlus",
+      "codepoint": 57910,
+      "categories": [
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "+",
+        "add",
+        "create",
+        "documents",
+        "files",
+        "new",
+        "save",
+        "write"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { FilePlus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FilePlus } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-png",
+      "component": "FilePng",
+      "codepoint": 60184,
+      "categories": [
+        "editor",
+        "media",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "documents",
+        "photograph",
+        "pictures"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FilePng } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FilePng } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-ppt",
+      "component": "FilePpt",
+      "codepoint": 60192,
+      "categories": [
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "documents",
+        "microsoft",
+        "powerpoint"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FilePpt } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FilePpt } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-py",
+      "component": "FilePy",
+      "codepoint": 60204,
+      "categories": [
+        "editor",
+        "office",
+        "technology & development"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "*new*",
+        "code",
+        "documents",
+        "python"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { FilePy } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FilePy } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-rs",
+      "component": "FileRs",
+      "codepoint": 60200,
+      "categories": [
+        "editor",
+        "office",
+        "technology & development"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "code",
+        "documents",
+        "rust"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FileRs } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileRs } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-sql",
+      "component": "FileSql",
+      "codepoint": 60750,
+      "categories": [
+        "system",
+        "technology & development"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "database",
+        "documents"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { FileSql } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileSql } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-svg",
+      "component": "FileSvg",
+      "codepoint": 60680,
+      "categories": [
+        "media",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "documents",
+        "images",
+        "vector"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { FileSvg } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileSvg } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-text",
+      "component": "FileText",
+      "codepoint": 57914,
+      "categories": [
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "documents",
+        "files",
+        "save",
+        "write"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { FileText } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileText } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-ts",
+      "component": "FileTs",
+      "codepoint": 60198,
+      "categories": [
+        "editor",
+        "office",
+        "technology & development"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "code",
+        "documents",
+        "typescript"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FileTs } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileTs } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-tsx",
+      "component": "FileTsx",
+      "codepoint": 60220,
+      "categories": [
+        "editor",
+        "office",
+        "technology & development"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "code",
+        "documents",
+        "typescript"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FileTsx } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileTsx } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-txt",
+      "component": "FileTxt",
+      "codepoint": 60210,
+      "categories": [
+        "editor",
+        "office",
+        "technology & development"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "*new*",
+        "documents"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { FileTxt } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileTxt } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-video",
+      "component": "FileVideo",
+      "codepoint": 59938,
+      "categories": [
+        "editor",
+        "media",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "documents",
+        "movie"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FileVideo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileVideo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-vue",
+      "component": "FileVue",
+      "codepoint": 60222,
+      "categories": [
+        "editor",
+        "office",
+        "technology & development"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "code",
+        "documents"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FileVue } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileVue } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-x",
+      "component": "FileX",
+      "codepoint": 57916,
+      "categories": [
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "cancelled",
+        "deleted",
+        "documents",
+        "errors",
+        "files",
+        "removed"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { FileX } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileX } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-xls",
+      "component": "FileXls",
+      "codepoint": 60194,
+      "categories": [
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "documents",
+        "excel",
+        "microsoft"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { FileXls } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { FileXls } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "file-zip",
+      "component": "FileZip",
+      "codepoint": 59736,
+      "categories": [
+        "editor",
+        "office",
+        "system"
+      ],
