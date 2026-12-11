@@ -8798,3 +8798,1363 @@
         "beverages",
         "cafe",
         "cappuccino",
+        "cup",
+        "dining",
+        "drinks",
+        "espresso",
+        "food",
+        "java",
+        "latte",
+        "locations",
+        "mug",
+        "places",
+        "restaurants",
+        "tea"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { CoffeeBean } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CoffeeBean } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "coin",
+      "component": "Coin",
+      "codepoint": 58894,
+      "categories": [
+        "commerce",
+        "finances"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "cents",
+        "change",
+        "coins",
+        "currency",
+        "money",
+        "paying",
+        "payment",
+        "price",
+        "purchase",
+        "sell"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { Coin } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Coin } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "coin-vertical",
+      "component": "CoinVertical",
+      "codepoint": 60232,
+      "categories": [
+        "commerce",
+        "finances"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "cents",
+        "change",
+        "currency",
+        "money",
+        "paying",
+        "payment",
+        "price",
+        "purchase",
+        "sell"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { CoinVertical } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CoinVertical } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "coins",
+      "component": "Coins",
+      "codepoint": 59278,
+      "categories": [
+        "commerce",
+        "finances"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "cents",
+        "change",
+        "currency",
+        "money",
+        "paying",
+        "payment",
+        "price",
+        "purchase",
+        "sell"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Coins } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Coins } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "columns",
+      "component": "Columns",
+      "codepoint": 58694,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "2",
+        "box",
+        "cards",
+        "list",
+        "polygons",
+        "shapes",
+        "stack",
+        "table"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { Columns } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Columns } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "columns-plus-left",
+      "component": "ColumnsPlusLeft",
+      "codepoint": 58692,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "*new*",
+        "2",
+        "box",
+        "cards",
+        "insert",
+        "list",
+        "polygons",
+        "prepend",
+        "shapes",
+        "stack",
+        "table"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ColumnsPlusLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ColumnsPlusLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "columns-plus-right",
+      "component": "ColumnsPlusRight",
+      "codepoint": 58690,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "*new*",
+        "2",
+        "append",
+        "box",
+        "cards",
+        "insert",
+        "list",
+        "polygons",
+        "shapes",
+        "stack",
+        "table"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ColumnsPlusRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ColumnsPlusRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "command",
+      "component": "Command",
+      "codepoint": 57796,
+      "categories": [
+        "editor",
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "apple",
+        "bowen knot",
+        "keyboard",
+        "looped square",
+        "modifier",
+        "saint john's arms",
+        "shortcut"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Command } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Command } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "compass",
+      "component": "Compass",
+      "codepoint": 57800,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "apple",
+        "directions",
+        "maps",
+        "navigation",
+        "safari"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Compass } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Compass } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "compass-rose",
+      "component": "CompassRose",
+      "codepoint": 57798,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "*new*",
+        "cardinal",
+        "cartography",
+        "directions",
+        "maps",
+        "navigation"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { CompassRose } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CompassRose } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "compass-tool",
+      "component": "CompassTool",
+      "codepoint": 59918,
+      "categories": [
+        "design",
+        "objects"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "arc",
+        "compass",
+        "degrees",
+        "drawing",
+        "geometry",
+        "measurement",
+        "protractor",
+        "radians",
+        "trigonometry"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { CompassTool } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CompassTool } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "computer-tower",
+      "component": "ComputerTower",
+      "codepoint": 58696,
+      "categories": [
+        "objects",
+        "technology & development"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "desktop",
+        "imac",
+        "pc"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { ComputerTower } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ComputerTower } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "confetti",
+      "component": "Confetti",
+      "codepoint": 59418,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "emoji",
+        "party",
+        "tada"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Confetti } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Confetti } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "contactless-payment",
+      "component": "ContactlessPayment",
+      "codepoint": 60738,
+      "categories": [
+        "commerce"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "credit card",
+        "nfc",
+        "purchase"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { ContactlessPayment } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ContactlessPayment } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "control",
+      "component": "Control",
+      "codepoint": 60582,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "caret",
+        "ctrl",
+        "key",
+        "keyboard",
+        "shortcut"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Control } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Control } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cookie",
+      "component": "Cookie",
+      "codepoint": 59082,
+      "categories": [
+        "maps & travel",
+        "objects",
+        "technology & development"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "dessert",
+        "dining",
+        "food",
+        "privacy"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { Cookie } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Cookie } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cooking-pot",
+      "component": "CookingPot",
+      "codepoint": 59236,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "dining",
+        "food",
+        "kitchen",
+        "restaurants",
+        "steaming",
+        "stew"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { CookingPot } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CookingPot } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "copy",
+      "component": "Copy",
+      "codepoint": 57802,
+      "categories": [
+        "editor",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "clipboard",
+        "copied",
+        "duplicated"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Copy } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Copy } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "copy-simple",
+      "component": "CopySimple",
+      "codepoint": 57804,
+      "categories": [
+        "editor",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "clipboard",
+        "copied",
+        "duplicated"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { CopySimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CopySimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "copyleft",
+      "component": "Copyleft",
+      "codepoint": 59498,
+      "categories": [
+        "commerce",
+        "media"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "copr.",
+        "intellectual property",
+        "symbol",
+        "🄯"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Copyleft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Copyleft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "copyright",
+      "component": "Copyright",
+      "codepoint": 58698,
+      "categories": [
+        "commerce",
+        "media"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "copr.",
+        "intellectual property",
+        "symbol",
+        "©"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { Copyright } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Copyright } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "corners-in",
+      "component": "CornersIn",
+      "codepoint": 57806,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "*updated*",
+        "collapse",
+        "minimized",
+        "windowed"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { CornersIn } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CornersIn } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "corners-out",
+      "component": "CornersOut",
+      "codepoint": 57808,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "*updated*",
+        "expand",
+        "fullscreen",
+        "maximized"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { CornersOut } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CornersOut } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "couch",
+      "component": "Couch",
+      "codepoint": 59382,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "furniture",
+        "seat"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Couch } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Couch } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "court-basketball",
+      "component": "CourtBasketball",
+      "codepoint": 60982,
+      "categories": [
+        "games",
+        "health & wellness",
+        "maps & travel"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "*new*",
+        "nba",
+        "sports"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { CourtBasketball } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CourtBasketball } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cow",
+      "component": "Cow",
+      "codepoint": 60094,
+      "categories": [
+        "commerce",
+        "nature"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "*new*",
+        "animals",
+        "beef",
+        "bull",
+        "dairy",
+        "livestock",
+        "milk"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Cow } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Cow } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cowboy-hat",
+      "component": "CowboyHat",
+      "codepoint": 60690,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "clothes",
+        "clothing",
+        "stetson"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { CowboyHat } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CowboyHat } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cpu",
+      "component": "Cpu",
+      "codepoint": 58896,
+      "categories": [
+        "technology & development"
+      ],
+      "figmaCategory": "technology & development",
+      "tags": [
+        "circuit",
+        "computer",
+        "microchip",
+        "processor"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { Cpu } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Cpu } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "crane",
+      "component": "Crane",
+      "codepoint": 60744,
+      "categories": [
+        "commerce",
+        "technology & development"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "construction",
+        "industry"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Crane } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Crane } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "crane-tower",
+      "component": "CraneTower",
+      "codepoint": 60744,
+      "categories": [
+        "commerce",
+        "technology & development"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "construction",
+        "industry"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { CraneTower } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CraneTower } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "credit-card",
+      "component": "CreditCard",
+      "codepoint": 57810,
+      "categories": [
+        "commerce",
+        "finances"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "debit",
+        "mastercard",
+        "money",
+        "paying",
+        "payment",
+        "purchase",
+        "swipe",
+        "visa"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { CreditCard } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CreditCard } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cricket",
+      "component": "Cricket",
+      "codepoint": 60946,
+      "categories": [
+        "games",
+        "health & wellness"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "*new*",
+        "ball",
+        "bat",
+        "sports"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Cricket } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Cricket } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "crop",
+      "component": "Crop",
+      "codepoint": 57812,
+      "categories": [
+        "design",
+        "editor"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "clip",
+        "photography",
+        "screenshots"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Crop } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Crop } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cross",
+      "component": "Cross",
+      "codepoint": 59552,
+      "categories": [
+        "communications",
+        "design"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "christ",
+        "christianity",
+        "crucifix",
+        "dagger",
+        "religion",
+        "symbol",
+        "worship"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Cross } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Cross } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "crosshair",
+      "component": "Crosshair",
+      "codepoint": 57814,
+      "categories": [
+        "maps & travel",
+        "system"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "aiming",
+        "geolocation",
+        "gps",
+        "targeting"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Crosshair } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Crosshair } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "crosshair-simple",
+      "component": "CrosshairSimple",
+      "codepoint": 57816,
+      "categories": [
+        "maps & travel",
+        "system"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "aiming",
+        "geolocation",
+        "gps",
+        "targeting"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { CrosshairSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CrosshairSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "crown",
+      "component": "Crown",
+      "codepoint": 58900,
+      "categories": [
+        "games",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "*updated*",
+        "chess",
+        "king",
+        "leader",
+        "monarch",
+        "queen",
+        "royalty",
+        "ruler"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 2.1,
+      "clientImport": "import { Crown } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Crown } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "crown-cross",
+      "component": "CrownCross",
+      "codepoint": 61022,
+      "categories": [
+        "games",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "*new*",
+        "chess",
+        "king",
+        "leader",
+        "monarch",
+        "queen",
+        "royalty",
+        "ruler"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { CrownCross } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CrownCross } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "crown-simple",
+      "component": "CrownSimple",
+      "codepoint": 58902,
+      "categories": [
+        "games",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "*updated*",
+        "chess",
+        "king",
+        "leader",
+        "monarch",
+        "queen",
+        "royalty",
+        "ruler"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 2.1,
+      "clientImport": "import { CrownSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CrownSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cube",
+      "component": "Cube",
+      "codepoint": 57818,
+      "categories": [
+        "design",
+        "games",
+        "objects"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "3d",
+        "blocks",
+        "box",
+        "square",
+        "volume"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Cube } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Cube } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cube-focus",
+      "component": "CubeFocus",
+      "codepoint": 60682,
+      "categories": [
+        "games",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "3d",
+        "ar",
+        "augmented reality",
+        "scan",
+        "virual reality",
+        "vr"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { CubeFocus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CubeFocus } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cube-transparent",
+      "component": "CubeTransparent",
+      "codepoint": 60540,
+      "categories": [
+        "design",
+        "games",
+        "objects"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "3d",
+        "blocks",
+        "box",
+        "necker",
+        "square",
+        "volume"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { CubeTransparent } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CubeTransparent } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "currency-btc",
+      "component": "CurrencyBtc",
+      "codepoint": 58904,
+      "categories": [
+        "commerce",
+        "finances"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "bitcoin",
+        "btc",
+        "crypto",
+        "cryptocurrency",
+        "money",
+        "paying",
+        "payment",
+        "purchase"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { CurrencyBtc } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CurrencyBtc } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "currency-circle-dollar",
+      "component": "CurrencyCircleDollar",
+      "codepoint": 58700,
+      "categories": [
+        "commerce",
+        "finances"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "money",
+        "paying",
+        "payment",
+        "purchase",
+        "usd"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { CurrencyCircleDollar } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CurrencyCircleDollar } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "currency-cny",
+      "component": "CurrencyCny",
+      "codepoint": 58702,
+      "categories": [
+        "commerce",
+        "finances"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "money",
+        "paying",
+        "payment",
+        "purchase",
+        "yuan"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { CurrencyCny } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CurrencyCny } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "currency-dollar",
+      "component": "CurrencyDollar",
+      "codepoint": 58704,
+      "categories": [
+        "commerce",
+        "finances"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "money",
+        "paying",
+        "payment",
+        "purchase",
+        "usd"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { CurrencyDollar } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CurrencyDollar } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "currency-dollar-simple",
+      "component": "CurrencyDollarSimple",
+      "codepoint": 58706,
+      "categories": [
+        "commerce",
+        "finances"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "money",
+        "paying",
+        "payment",
+        "purchase",
+        "usd"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { CurrencyDollarSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CurrencyDollarSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "currency-eth",
+      "component": "CurrencyEth",
+      "codepoint": 60122,
+      "categories": [
+        "commerce",
+        "finances"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "crypto",
+        "cryptocurrency",
+        "ethereum",
+        "money",
+        "paying",
+        "payment",
+        "purchase"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { CurrencyEth } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CurrencyEth } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "currency-eur",
+      "component": "CurrencyEur",
+      "codepoint": 58708,
+      "categories": [
+        "commerce",
+        "finances"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "euros",
+        "money",
+        "paying",
+        "payment",
+        "purchase"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { CurrencyEur } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CurrencyEur } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "currency-gbp",
+      "component": "CurrencyGbp",
+      "codepoint": 58710,
+      "categories": [
+        "commerce",
+        "finances"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "money",
+        "paying",
+        "payment",
+        "pounds sterling",
+        "purchase"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { CurrencyGbp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CurrencyGbp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "currency-inr",
+      "component": "CurrencyInr",
+      "codepoint": 58712,
+      "categories": [
+        "commerce",
+        "finances"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "money",
+        "paying",
+        "payment",
+        "purchase",
+        "rupees"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { CurrencyInr } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CurrencyInr } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "currency-jpy",
+      "component": "CurrencyJpy",
+      "codepoint": 58714,
+      "categories": [
+        "commerce",
+        "finances"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "money",
+        "paying",
+        "payment",
+        "purchase",
+        "yen"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { CurrencyJpy } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CurrencyJpy } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "currency-krw",
+      "component": "CurrencyKrw",
+      "codepoint": 58716,
+      "categories": [
+        "commerce",
+        "finances"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "money",
+        "paying",
+        "payment",
+        "purchase",
+        "won"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { CurrencyKrw } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CurrencyKrw } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "currency-kzt",
+      "component": "CurrencyKzt",
+      "codepoint": 60492,
+      "categories": [
+        "commerce",
+        "finances"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "kazakhstan",
+        "money",
+        "paying",
+        "payment",
+        "purchase",
+        "tenge"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { CurrencyKzt } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CurrencyKzt } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "currency-ngn",
+      "component": "CurrencyNgn",
+      "codepoint": 60242,
+      "categories": [
+        "commerce",
+        "finances"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "money",
+        "naira",
+        "nigeria",
+        "paying",
+        "payment",
+        "purchase"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { CurrencyNgn } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CurrencyNgn } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "currency-rub",
+      "component": "CurrencyRub",
+      "codepoint": 58718,
+      "categories": [
+        "commerce",
+        "finances"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "money",
+        "paying",
+        "payment",
+        "purchase",
+        "rubles"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { CurrencyRub } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CurrencyRub } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cursor",
+      "component": "Cursor",
+      "codepoint": 57820,
+      "categories": [
+        "design",
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "arrowhead",
+        "click",
+        "mouse",
+        "pointer"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2,
+      "clientImport": "import { Cursor } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Cursor } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cursor-click",
+      "component": "CursorClick",
+      "codepoint": 59336,
+      "categories": [
+        "design",
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "arrowhead",
+        "mouse",
+        "pointer"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { CursorClick } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CursorClick } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cursor-text",
+      "component": "CursorText",
+      "codepoint": 59352,
+      "categories": [
+        "editor",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "i-beam",
+        "input",
+        "select"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { CursorText } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CursorText } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cylinder",
+      "component": "Cylinder",
+      "codepoint": 59644,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "shapes",
+        "tube"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Cylinder } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Cylinder } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "database",
+      "component": "Database",
+      "codepoint": 57822,
+      "categories": [
+        "system",
+        "technology & development"
+      ],
+      "figmaCategory": "technology & development",
+      "tags": [
+        "archival",
+        "archived",
+        "archiving",
+        "databases",
+        "hard disk",
+        "hdd",
+        "saved",
+        "saving",
+        "servers",
+        "storage"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Database } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Database } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "desk",
+      "component": "Desk",
+      "codepoint": 60694,
+      "categories": [
+        "commerce",
+        "objects",
+        "office"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "furniture",
+        "table",
+        "workspace"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Desk } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Desk } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "desktop",
+      "component": "Desktop",
+      "codepoint": 58720,
+      "categories": [
+        "objects",
+        "technology & development"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "computer",
+        "imac",
+        "pc",
+        "tower"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { Desktop } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Desktop } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "desktop-tower",
+      "component": "DesktopTower",
+      "codepoint": 58722,
+      "categories": [
+        "objects",
+        "technology & development"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "*updated*",
+        "computer",
+        "imac",
+        "pc"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { DesktopTower } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DesktopTower } from \"@phosphor-icons/react/ssr\""
+    },
