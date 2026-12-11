@@ -6078,3 +6078,1363 @@
       "ssrImport": "import { CaretCircleDoubleRight } from \"@phosphor-icons/react/ssr\""
     },
     {
+      "name": "caret-circle-double-up",
+      "component": "CaretCircleDoubleUp",
+      "codepoint": 57628,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "chevron",
+        "directional",
+        "pointer",
+        "pointing",
+        "triangle"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { CaretCircleDoubleUp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CaretCircleDoubleUp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "caret-circle-down",
+      "component": "CaretCircleDown",
+      "codepoint": 57630,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "chevron",
+        "directional",
+        "pointer",
+        "pointing",
+        "triangle"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { CaretCircleDown } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CaretCircleDown } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "caret-circle-left",
+      "component": "CaretCircleLeft",
+      "codepoint": 57632,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "chevron",
+        "directional",
+        "pointer",
+        "pointing",
+        "triangle"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { CaretCircleLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CaretCircleLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "caret-circle-right",
+      "component": "CaretCircleRight",
+      "codepoint": 57634,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "chevron",
+        "directional",
+        "pointer",
+        "pointing",
+        "triangle"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { CaretCircleRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CaretCircleRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "caret-circle-up",
+      "component": "CaretCircleUp",
+      "codepoint": 57636,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "chevron",
+        "directional",
+        "pointer",
+        "pointing",
+        "triangle"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { CaretCircleUp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CaretCircleUp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "caret-circle-up-down",
+      "component": "CaretCircleUpDown",
+      "codepoint": 57662,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "chevron",
+        "directional",
+        "pointer",
+        "pointing",
+        "triangle"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { CaretCircleUpDown } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CaretCircleUpDown } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "caret-double-down",
+      "component": "CaretDoubleDown",
+      "codepoint": 57638,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "chevron",
+        "directional",
+        "pointer",
+        "pointing",
+        "triangle"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { CaretDoubleDown } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CaretDoubleDown } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "caret-double-left",
+      "component": "CaretDoubleLeft",
+      "codepoint": 57640,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "chevron",
+        "directional",
+        "pointer",
+        "pointing",
+        "triangle"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { CaretDoubleLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CaretDoubleLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "caret-double-right",
+      "component": "CaretDoubleRight",
+      "codepoint": 57642,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "chevron",
+        "directional",
+        "pointer",
+        "pointing",
+        "triangle"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { CaretDoubleRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CaretDoubleRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "caret-double-up",
+      "component": "CaretDoubleUp",
+      "codepoint": 57644,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "chevron",
+        "directional",
+        "pointer",
+        "pointing",
+        "triangle"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { CaretDoubleUp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CaretDoubleUp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "caret-down",
+      "component": "CaretDown",
+      "codepoint": 57654,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "chevron",
+        "directional",
+        "pointer",
+        "pointing",
+        "triangle"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { CaretDown } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CaretDown } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "caret-left",
+      "component": "CaretLeft",
+      "codepoint": 57656,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "chevron",
+        "directional",
+        "pointer",
+        "pointing",
+        "triangle"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { CaretLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CaretLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "caret-line-down",
+      "component": "CaretLineDown",
+      "codepoint": 57652,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "*new*",
+        "arrowhead",
+        "chevron",
+        "directional",
+        "pointer",
+        "pointing",
+        "triangle"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { CaretLineDown } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CaretLineDown } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "caret-line-left",
+      "component": "CaretLineLeft",
+      "codepoint": 57650,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "*new*",
+        "arrowhead",
+        "chevron",
+        "directional",
+        "pointer",
+        "pointing",
+        "triangle"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { CaretLineLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CaretLineLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "caret-line-right",
+      "component": "CaretLineRight",
+      "codepoint": 57648,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "*new*",
+        "arrowhead",
+        "chevron",
+        "directional",
+        "pointer",
+        "pointing",
+        "triangle"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { CaretLineRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CaretLineRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "caret-line-up",
+      "component": "CaretLineUp",
+      "codepoint": 57646,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "*new*",
+        "arrowhead",
+        "chevron",
+        "directional",
+        "pointer",
+        "pointing",
+        "triangle"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { CaretLineUp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CaretLineUp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "caret-right",
+      "component": "CaretRight",
+      "codepoint": 57658,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "chevron",
+        "directional",
+        "pointer",
+        "pointing",
+        "triangle"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { CaretRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CaretRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "caret-up",
+      "component": "CaretUp",
+      "codepoint": 57660,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "chevron",
+        "directional",
+        "pointer",
+        "pointing",
+        "triangle"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { CaretUp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CaretUp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "caret-up-down",
+      "component": "CaretUpDown",
+      "codepoint": 57664,
+      "categories": [
+        "arrows"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "arrowhead",
+        "chevron",
+        "directional",
+        "pointer",
+        "pointing",
+        "triangle"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { CaretUpDown } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CaretUpDown } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "carrot",
+      "component": "Carrot",
+      "codepoint": 60728,
+      "categories": [
+        "commerce",
+        "nature"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "food",
+        "groceries",
+        "market",
+        "vegetable",
+        "veggie"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Carrot } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Carrot } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cash-register",
+      "component": "CashRegister",
+      "codepoint": 60800,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "point-of-sale",
+        "pos",
+        "retail",
+        "sales",
+        "till",
+        "transaction"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { CashRegister } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CashRegister } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cassette-tape",
+      "component": "CassetteTape",
+      "codepoint": 60718,
+      "categories": [
+        "media",
+        "objects"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "album",
+        "audio",
+        "music",
+        "recording"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { CassetteTape } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CassetteTape } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "castle-turret",
+      "component": "CastleTurret",
+      "codepoint": 59856,
+      "categories": [
+        "games",
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "*updated*",
+        "chess",
+        "rook"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2.1,
+      "clientImport": "import { CastleTurret } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CastleTurret } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cat",
+      "component": "Cat",
+      "codepoint": 59208,
+      "categories": [
+        "nature"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "animals",
+        "kitten",
+        "kitty",
+        "pets"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.4,
+      "clientImport": "import { Cat } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Cat } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cell-signal-full",
+      "component": "CellSignalFull",
+      "codepoint": 57666,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "cellular",
+        "connection",
+        "connectivity",
+        "mobile",
+        "network",
+        "phone",
+        "reception",
+        "service",
+        "wireless"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2,
+      "clientImport": "import { CellSignalFull } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CellSignalFull } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cell-signal-high",
+      "component": "CellSignalHigh",
+      "codepoint": 57668,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "cellular",
+        "connection",
+        "connectivity",
+        "mobile",
+        "network",
+        "phone",
+        "reception",
+        "service",
+        "wireless"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2,
+      "clientImport": "import { CellSignalHigh } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CellSignalHigh } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cell-signal-low",
+      "component": "CellSignalLow",
+      "codepoint": 57670,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "cellular",
+        "connection",
+        "connectivity",
+        "mobile",
+        "network",
+        "phone",
+        "reception",
+        "service",
+        "wireless"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2,
+      "clientImport": "import { CellSignalLow } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CellSignalLow } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cell-signal-medium",
+      "component": "CellSignalMedium",
+      "codepoint": 57672,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "cellular",
+        "connection",
+        "connectivity",
+        "mobile",
+        "network",
+        "phone",
+        "reception",
+        "service",
+        "wireless"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2,
+      "clientImport": "import { CellSignalMedium } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CellSignalMedium } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cell-signal-none",
+      "component": "CellSignalNone",
+      "codepoint": 57674,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "cellular",
+        "connection",
+        "connectivity",
+        "mobile",
+        "network",
+        "phone",
+        "reception",
+        "service",
+        "wireless"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2,
+      "clientImport": "import { CellSignalNone } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CellSignalNone } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cell-signal-slash",
+      "component": "CellSignalSlash",
+      "codepoint": 57676,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "cellular",
+        "connection",
+        "connectivity",
+        "disabled",
+        "disconnected",
+        "mobile",
+        "network",
+        "phone",
+        "reception",
+        "service",
+        "wireless"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2,
+      "clientImport": "import { CellSignalSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CellSignalSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cell-signal-x",
+      "component": "CellSignalX",
+      "codepoint": 57678,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "cellular",
+        "connection",
+        "connectivity",
+        "disconnected",
+        "errors",
+        "mobile",
+        "network",
+        "phone",
+        "reception",
+        "service",
+        "wireless"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2,
+      "clientImport": "import { CellSignalX } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CellSignalX } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "cell-tower",
+      "component": "CellTower",
+      "codepoint": 60330,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "*new*",
+        "broadcast",
+        "cellular",
+        "connection",
+        "connectivity",
+        "mobile",
+        "network",
+        "phone",
+        "wireless"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { CellTower } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { CellTower } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "certificate",
+      "component": "Certificate",
+      "codepoint": 59238,
+      "categories": [
+        "objects"
+      ],
+      "figmaCategory": "education",
+      "tags": [
+        "*updated*",
+        "awards",
+        "certification",
+        "degree",
+        "diploma"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2.1,
+      "clientImport": "import { Certificate } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Certificate } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chair",
+      "component": "Chair",
+      "codepoint": 59728,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "furniture",
+        "seat"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Chair } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Chair } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chalkboard",
+      "component": "Chalkboard",
+      "codepoint": 58876,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "education",
+      "tags": [
+        "blackboard",
+        "classroom",
+        "college",
+        "education",
+        "school",
+        "teacher",
+        "university",
+        "whiteboard"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { Chalkboard } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Chalkboard } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chalkboard-simple",
+      "component": "ChalkboardSimple",
+      "codepoint": 58878,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "education",
+      "tags": [
+        "*updated*",
+        "blackboard",
+        "classroom",
+        "college",
+        "education",
+        "school",
+        "teacher",
+        "university",
+        "whiteboard"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 2.1,
+      "clientImport": "import { ChalkboardSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChalkboardSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chalkboard-teacher",
+      "component": "ChalkboardTeacher",
+      "codepoint": 58880,
+      "categories": [
+        "maps & travel",
+        "objects",
+        "people"
+      ],
+      "figmaCategory": "education",
+      "tags": [
+        "blackboard",
+        "classroom",
+        "college",
+        "education",
+        "school",
+        "university",
+        "whiteboard"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { ChalkboardTeacher } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChalkboardTeacher } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "champagne",
+      "component": "Champagne",
+      "codepoint": 60106,
+      "categories": [
+        "commerce",
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "bars",
+        "beverages",
+        "dining",
+        "drinks",
+        "food",
+        "glass",
+        "locations",
+        "places",
+        "restaurants",
+        "wine"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Champagne } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Champagne } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "charging-station",
+      "component": "ChargingStation",
+      "codepoint": 59600,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "charge",
+        "ev",
+        "fuel",
+        "pump"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { ChargingStation } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChargingStation } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chart-bar",
+      "component": "ChartBar",
+      "codepoint": 57680,
+      "categories": [
+        "finances",
+        "office"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "analysis",
+        "analyze",
+        "charts",
+        "graphing",
+        "graphs",
+        "histogram",
+        "statistics"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ChartBar } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChartBar } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chart-bar-horizontal",
+      "component": "ChartBarHorizontal",
+      "codepoint": 57682,
+      "categories": [
+        "finances",
+        "office"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "analysis",
+        "analyze",
+        "charts",
+        "graphing",
+        "graphs",
+        "histogram",
+        "statistics"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ChartBarHorizontal } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChartBarHorizontal } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chart-donut",
+      "component": "ChartDonut",
+      "codepoint": 60070,
+      "categories": [
+        "finances",
+        "office"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "analysis",
+        "analyze",
+        "charts",
+        "circle",
+        "graphing",
+        "graphs",
+        "statistics"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { ChartDonut } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChartDonut } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chart-line",
+      "component": "ChartLine",
+      "codepoint": 57684,
+      "categories": [
+        "finances",
+        "office"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "analysis",
+        "analyze",
+        "charts",
+        "graphing",
+        "graphs",
+        "statistics",
+        "stocks"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ChartLine } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChartLine } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chart-line-down",
+      "component": "ChartLineDown",
+      "codepoint": 59574,
+      "categories": [
+        "finances",
+        "office"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "*updated*",
+        "analysis",
+        "analyze",
+        "charts",
+        "graphing",
+        "graphs",
+        "statistics",
+        "stocks"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2.1,
+      "clientImport": "import { ChartLineDown } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChartLineDown } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chart-line-up",
+      "component": "ChartLineUp",
+      "codepoint": 57686,
+      "categories": [
+        "finances",
+        "office"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "*updated*",
+        "analysis",
+        "analyze",
+        "charts",
+        "graphing",
+        "graphs",
+        "statistics",
+        "stocks"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ChartLineUp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChartLineUp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chart-pie",
+      "component": "ChartPie",
+      "codepoint": 57688,
+      "categories": [
+        "finances",
+        "office"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "analysis",
+        "analyze",
+        "charts",
+        "circle",
+        "graphing",
+        "graphs",
+        "statistics"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ChartPie } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChartPie } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chart-pie-slice",
+      "component": "ChartPieSlice",
+      "codepoint": 57690,
+      "categories": [
+        "finances",
+        "office"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "*updated*",
+        "analysis",
+        "analyze",
+        "charts",
+        "circle",
+        "graphing",
+        "graphs",
+        "statistics"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ChartPieSlice } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChartPieSlice } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chart-polar",
+      "component": "ChartPolar",
+      "codepoint": 60072,
+      "categories": [
+        "finances",
+        "office"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "analysis",
+        "analyze",
+        "charts",
+        "circle",
+        "graphing",
+        "graphs",
+        "statistics"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { ChartPolar } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChartPolar } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chart-scatter",
+      "component": "ChartScatter",
+      "codepoint": 60076,
+      "categories": [
+        "finances",
+        "office"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "analysis",
+        "analyze",
+        "charts",
+        "graphing",
+        "graphs",
+        "statistics"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { ChartScatter } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChartScatter } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chat",
+      "component": "Chat",
+      "codepoint": 57692,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "bubble",
+        "comment",
+        "messages",
+        "messaging",
+        "send",
+        "sent",
+        "sms",
+        "square",
+        "texting"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Chat } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Chat } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chat-centered",
+      "component": "ChatCentered",
+      "codepoint": 57696,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "bubble",
+        "comment",
+        "messages",
+        "messaging",
+        "send",
+        "sent",
+        "sms",
+        "square",
+        "texting"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ChatCentered } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChatCentered } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chat-centered-dots",
+      "component": "ChatCenteredDots",
+      "codepoint": 57700,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "bubble",
+        "comment",
+        "messages",
+        "messaging",
+        "send",
+        "sent",
+        "sms",
+        "square",
+        "texting"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ChatCenteredDots } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChatCenteredDots } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chat-centered-slash",
+      "component": "ChatCenteredSlash",
+      "codepoint": 57698,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "*new*",
+        "bubble",
+        "comment",
+        "messages",
+        "messaging",
+        "sms",
+        "square",
+        "texting"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ChatCenteredSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChatCenteredSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chat-centered-text",
+      "component": "ChatCenteredText",
+      "codepoint": 57702,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "bubble",
+        "comment",
+        "messages",
+        "messaging",
+        "send",
+        "sent",
+        "sms",
+        "square",
+        "texting"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ChatCenteredText } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChatCenteredText } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chat-circle",
+      "component": "ChatCircle",
+      "codepoint": 57704,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "bubble",
+        "comment",
+        "messages",
+        "messaging",
+        "round",
+        "send",
+        "sent",
+        "sms",
+        "texting"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ChatCircle } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChatCircle } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chat-circle-dots",
+      "component": "ChatCircleDots",
+      "codepoint": 57708,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "bubble",
+        "comment",
+        "messages",
+        "messaging",
+        "round",
+        "send",
+        "sent",
+        "sms",
+        "texting"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ChatCircleDots } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChatCircleDots } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chat-circle-slash",
+      "component": "ChatCircleSlash",
+      "codepoint": 57706,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "*new*",
+        "bubble",
+        "comment",
+        "messages",
+        "messaging",
+        "round",
+        "sms",
+        "texting"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ChatCircleSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChatCircleSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chat-circle-text",
+      "component": "ChatCircleText",
+      "codepoint": 57710,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "bubble",
+        "comment",
+        "messages",
+        "messaging",
+        "round",
+        "send",
+        "sent",
+        "sms",
+        "texting"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ChatCircleText } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChatCircleText } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chat-dots",
+      "component": "ChatDots",
+      "codepoint": 57712,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "bubble",
+        "comment",
+        "messages",
+        "messaging",
+        "send",
+        "sent",
+        "sms",
+        "square",
+        "texting"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ChatDots } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChatDots } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chat-slash",
+      "component": "ChatSlash",
+      "codepoint": 57694,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "*new*",
+        "bubble",
+        "comment",
+        "messages",
+        "messaging",
+        "sms",
+        "square",
+        "texting"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ChatSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ChatSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "chat-teardrop",
+      "component": "ChatTeardrop",
+      "codepoint": 57714,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "communication",
