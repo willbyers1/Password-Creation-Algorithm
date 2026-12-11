@@ -10158,3 +10158,1443 @@
       "clientImport": "import { DesktopTower } from \"@phosphor-icons/react\"",
       "ssrImport": "import { DesktopTower } from \"@phosphor-icons/react/ssr\""
     },
+    {
+      "name": "detective",
+      "component": "Detective",
+      "codepoint": 59454,
+      "categories": [
+        "people",
+        "system"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "incognito",
+        "law enforcement",
+        "police",
+        "secret",
+        "spy"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Detective } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Detective } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "dev-to-logo",
+      "component": "DevToLogo",
+      "codepoint": 60686,
+      "categories": [
+        "brands",
+        "technology & development"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "logos",
+        "reading",
+        "social media",
+        "writing"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { DevToLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DevToLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "device-mobile",
+      "component": "DeviceMobile",
+      "codepoint": 57824,
+      "categories": [
+        "objects"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "cellphone",
+        "cellular"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { DeviceMobile } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DeviceMobile } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "device-mobile-camera",
+      "component": "DeviceMobileCamera",
+      "codepoint": 57826,
+      "categories": [
+        "objects"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "cellphone",
+        "cellular"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { DeviceMobileCamera } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DeviceMobileCamera } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "device-mobile-slash",
+      "component": "DeviceMobileSlash",
+      "codepoint": 60998,
+      "categories": [
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "*new*",
+        "cellphone",
+        "cellular"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { DeviceMobileSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DeviceMobileSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "device-mobile-speaker",
+      "component": "DeviceMobileSpeaker",
+      "codepoint": 57828,
+      "categories": [
+        "objects"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "cellphone",
+        "cellular"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { DeviceMobileSpeaker } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DeviceMobileSpeaker } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "device-rotate",
+      "component": "DeviceRotate",
+      "codepoint": 60914,
+      "categories": [
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "*new*",
+        "flip",
+        "landscape",
+        "orientation",
+        "portrait",
+        "spin"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { DeviceRotate } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DeviceRotate } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "device-tablet",
+      "component": "DeviceTablet",
+      "codepoint": 57830,
+      "categories": [
+        "objects"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "cellphone",
+        "cellular",
+        "ipad",
+        "phablet"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { DeviceTablet } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DeviceTablet } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "device-tablet-camera",
+      "component": "DeviceTabletCamera",
+      "codepoint": 57832,
+      "categories": [
+        "objects"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "cellphone",
+        "cellular",
+        "ipad",
+        "phablet"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { DeviceTabletCamera } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DeviceTabletCamera } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "device-tablet-speaker",
+      "component": "DeviceTabletSpeaker",
+      "codepoint": 57834,
+      "categories": [
+        "objects"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "cellphone",
+        "cellular",
+        "ipad",
+        "phablet"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { DeviceTabletSpeaker } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DeviceTabletSpeaker } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "devices",
+      "component": "Devices",
+      "codepoint": 60324,
+      "categories": [
+        "objects"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "cellphone",
+        "cellular",
+        "destop",
+        "responsive",
+        "tablet"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Devices } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Devices } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "diamond",
+      "component": "Diamond",
+      "codepoint": 57836,
+      "categories": [
+        "design",
+        "games"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "cards",
+        "casino",
+        "diamonds",
+        "gambling",
+        "gaming",
+        "polygons",
+        "rectangle",
+        "shapes",
+        "suits"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Diamond } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Diamond } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "diamonds-four",
+      "component": "DiamondsFour",
+      "codepoint": 59636,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "component",
+        "grid",
+        "shapes"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { DiamondsFour } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DiamondsFour } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "dice-five",
+      "component": "DiceFive",
+      "codepoint": 57838,
+      "categories": [
+        "games",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "5",
+        "casino",
+        "die",
+        "gamble",
+        "gambling",
+        "gaming",
+        "rolling"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { DiceFive } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DiceFive } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "dice-four",
+      "component": "DiceFour",
+      "codepoint": 57840,
+      "categories": [
+        "games",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "4",
+        "casino",
+        "die",
+        "gamble",
+        "gambling",
+        "gaming",
+        "rolling"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { DiceFour } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DiceFour } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "dice-one",
+      "component": "DiceOne",
+      "codepoint": 57842,
+      "categories": [
+        "games",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "1",
+        "casino",
+        "die",
+        "gamble",
+        "gambling",
+        "gaming",
+        "rolling"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { DiceOne } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DiceOne } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "dice-six",
+      "component": "DiceSix",
+      "codepoint": 57844,
+      "categories": [
+        "games",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "6",
+        "casino",
+        "die",
+        "gamble",
+        "gambling",
+        "gaming",
+        "rolling"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { DiceSix } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DiceSix } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "dice-three",
+      "component": "DiceThree",
+      "codepoint": 57846,
+      "categories": [
+        "games",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "3",
+        "casino",
+        "die",
+        "gamble",
+        "gambling",
+        "gaming",
+        "rolling"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { DiceThree } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DiceThree } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "dice-two",
+      "component": "DiceTwo",
+      "codepoint": 57848,
+      "categories": [
+        "games",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "2",
+        "casino",
+        "die",
+        "gamble",
+        "gambling",
+        "gaming",
+        "rolling"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { DiceTwo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DiceTwo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "disc",
+      "component": "Disc",
+      "codepoint": 58724,
+      "categories": [
+        "media",
+        "objects",
+        "technology & development"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "album",
+        "cd-rom",
+        "compact disk",
+        "record"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { Disc } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Disc } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "disco-ball",
+      "component": "DiscoBall",
+      "codepoint": 60824,
+      "categories": [
+        "games",
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "*new*",
+        "70s",
+        "club",
+        "danging"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { DiscoBall } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DiscoBall } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "discord-logo",
+      "component": "DiscordLogo",
+      "codepoint": 58906,
+      "categories": [
+        "brands",
+        "communications"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "chat",
+        "logos",
+        "messages",
+        "messaging"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { DiscordLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DiscordLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "divide",
+      "component": "Divide",
+      "codepoint": 57850,
+      "categories": [
+        "finances",
+        "technology & development"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "arithmetic",
+        "calculator",
+        "dividend",
+        "division",
+        "divisor",
+        "mathematics",
+        "quotient"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Divide } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Divide } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "dna",
+      "component": "Dna",
+      "codepoint": 59684,
+      "categories": [
+        "health & wellness",
+        "nature"
+      ],
+      "figmaCategory": "health & wellness",
+      "tags": [
+        "double helix",
+        "gene",
+        "genetics"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Dna } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Dna } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "dog",
+      "component": "Dog",
+      "codepoint": 59210,
+      "categories": [
+        "nature"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "animals",
+        "pets",
+        "puppy"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { Dog } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Dog } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "door",
+      "component": "Door",
+      "codepoint": 58908,
+      "categories": [
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "entrance",
+        "exit"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { Door } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Door } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "door-open",
+      "component": "DoorOpen",
+      "codepoint": 59366,
+      "categories": [
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "entrance",
+        "exit"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { DoorOpen } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DoorOpen } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "dot",
+      "component": "Dot",
+      "codepoint": 60638,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "circles",
+        "dots",
+        "polygons",
+        "shapes"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Dot } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Dot } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "dot-outline",
+      "component": "DotOutline",
+      "codepoint": 60640,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "circles",
+        "dots",
+        "polygons",
+        "shapes"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { DotOutline } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DotOutline } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "dots-nine",
+      "component": "DotsNine",
+      "codepoint": 57852,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "9",
+        "circles",
+        "grid",
+        "polygons",
+        "shapes"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { DotsNine } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DotsNine } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "dots-six",
+      "component": "DotsSix",
+      "codepoint": 59284,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "*updated*",
+        "6",
+        "circles",
+        "drag handle",
+        "knurling",
+        "polygons",
+        "shapes"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 2.1,
+      "clientImport": "import { DotsSix } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DotsSix } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "dots-six-vertical",
+      "component": "DotsSixVertical",
+      "codepoint": 60130,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "*updated*",
+        "6",
+        "circles",
+        "drag handle",
+        "knurling",
+        "polygons",
+        "shapes"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 2.1,
+      "clientImport": "import { DotsSixVertical } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DotsSixVertical } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "dots-three",
+      "component": "DotsThree",
+      "codepoint": 57854,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "3",
+        "circles",
+        "ellipses",
+        "ellipsis",
+        "menu",
+        "more",
+        "overflow",
+        "polygons",
+        "shapes"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { DotsThree } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DotsThree } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "dots-three-circle",
+      "component": "DotsThreeCircle",
+      "codepoint": 57856,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "3",
+        "circles",
+        "ellipses",
+        "ellipsis",
+        "menu",
+        "more",
+        "overflow",
+        "polygons",
+        "shapes"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { DotsThreeCircle } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DotsThreeCircle } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "dots-three-circle-vertical",
+      "component": "DotsThreeCircleVertical",
+      "codepoint": 57858,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "3",
+        "circles",
+        "ellipses",
+        "ellipsis",
+        "menu",
+        "more",
+        "overflow",
+        "polygons",
+        "shapes"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { DotsThreeCircleVertical } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DotsThreeCircleVertical } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "dots-three-outline",
+      "component": "DotsThreeOutline",
+      "codepoint": 57860,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "3",
+        "circles",
+        "ellipses",
+        "ellipsis",
+        "menu",
+        "more",
+        "overflow",
+        "polygons",
+        "shapes"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { DotsThreeOutline } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DotsThreeOutline } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "dots-three-outline-vertical",
+      "component": "DotsThreeOutlineVertical",
+      "codepoint": 57862,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "3",
+        "circles",
+        "ellipses",
+        "ellipsis",
+        "menu",
+        "more",
+        "overflow",
+        "polygons",
+        "shapes"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { DotsThreeOutlineVertical } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DotsThreeOutlineVertical } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "dots-three-vertical",
+      "component": "DotsThreeVertical",
+      "codepoint": 57864,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "3",
+        "circles",
+        "ellipses",
+        "ellipsis",
+        "menu",
+        "more",
+        "overflow",
+        "polygons",
+        "shapes"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { DotsThreeVertical } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DotsThreeVertical } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "download",
+      "component": "Download",
+      "codepoint": 57866,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "archival",
+        "archived",
+        "archiving",
+        "disk",
+        "downloaded",
+        "downloading",
+        "hard drive",
+        "saved",
+        "saving"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1.4,
+      "clientImport": "import { Download } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Download } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "download-simple",
+      "component": "DownloadSimple",
+      "codepoint": 57868,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "*updated*",
+        "archival",
+        "archived",
+        "archiving",
+        "disk",
+        "downloaded",
+        "downloading",
+        "hard drive",
+        "import",
+        "saved",
+        "saving"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { DownloadSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DownloadSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "dress",
+      "component": "Dress",
+      "codepoint": 60030,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "clothes",
+        "clothing"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Dress } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Dress } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "dresser",
+      "component": "Dresser",
+      "codepoint": 59726,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "bedroom",
+        "drawers",
+        "furniture",
+        "storage",
+        "wardrobe"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Dresser } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Dresser } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "dribbble-logo",
+      "component": "DribbbleLogo",
+      "codepoint": 57870,
+      "categories": [
+        "brands",
+        "design"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "basketball",
+        "design",
+        "logos",
+        "round",
+        "sports"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1.4,
+      "clientImport": "import { DribbbleLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DribbbleLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "drone",
+      "component": "Drone",
+      "codepoint": 60788,
+      "categories": [
+        "games",
+        "objects",
+        "technology & development"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "*new*",
+        "aerial",
+        "photography",
+        "remote",
+        "uav"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Drone } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Drone } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "drop",
+      "component": "Drop",
+      "codepoint": 57872,
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "blur",
+        "droplet",
+        "meteorology",
+        "raindrop",
+        "raining",
+        "teardrop",
+        "water"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Drop } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Drop } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "drop-half",
+      "component": "DropHalf",
+      "codepoint": 58726,
+      "categories": [
+        "design",
+        "editor",
+        "nature",
+        "weather"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "brightness",
+        "contrast",
+        "droplet",
+        "humidity",
+        "raindrop",
+        "teardrop",
+        "water"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.4,
+      "clientImport": "import { DropHalf } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DropHalf } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "drop-half-bottom",
+      "component": "DropHalfBottom",
+      "codepoint": 60224,
+      "categories": [
+        "design",
+        "editor",
+        "nature",
+        "weather"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "brightness",
+        "contrast",
+        "droplet",
+        "humidity",
+        "raindrop",
+        "teardrop",
+        "water"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { DropHalfBottom } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DropHalfBottom } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "drop-simple",
+      "component": "DropSimple",
+      "codepoint": 60978,
+      "categories": [
+        "design",
+        "editor",
+        "nature",
+        "weather"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "*new*",
+        "blur",
+        "droplet",
+        "humidity",
+        "meteorology",
+        "raindrop",
+        "raining",
+        "teardrop",
+        "water"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { DropSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DropSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "drop-slash",
+      "component": "DropSlash",
+      "codepoint": 59732,
+      "categories": [
+        "design",
+        "editor",
+        "nature",
+        "weather"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "*new*",
+        "blur",
+        "disabled",
+        "droplet",
+        "humidity",
+        "meteorology",
+        "raindrop",
+        "raining",
+        "teardrop",
+        "water"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { DropSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DropSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "dropbox-logo",
+      "component": "DropboxLogo",
+      "codepoint": 59344,
+      "categories": [
+        "brands"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "backup",
+        "cloud",
+        "logos",
+        "storage"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { DropboxLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { DropboxLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "ear",
+      "component": "Ear",
+      "codepoint": 59148,
+      "categories": [
+        "media",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "audio",
+        "hearing",
+        "sound"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { Ear } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Ear } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "ear-slash",
+      "component": "EarSlash",
+      "codepoint": 59150,
+      "categories": [
+        "media",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "accessible",
+        "audio",
+        "hearing",
+        "mute",
+        "sound"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { EarSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { EarSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "egg",
+      "component": "Egg",
+      "codepoint": 59410,
+      "categories": [
+        "commerce",
+        "nature"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "baby",
+        "chicken",
+        "food",
+        "hatch",
+        "meal"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Egg } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Egg } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "egg-crack",
+      "component": "EggCrack",
+      "codepoint": 60260,
+      "categories": [
+        "commerce",
+        "nature"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "baby",
+        "break",
+        "chicken",
+        "food",
+        "hatch",
+        "meal"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { EggCrack } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { EggCrack } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "eject",
+      "component": "Eject",
+      "codepoint": 57874,
+      "categories": [
+        "media"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "disconnect"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Eject } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Eject } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "eject-simple",
+      "component": "EjectSimple",
+      "codepoint": 59054,
+      "categories": [
+        "media"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "disconnect"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { EjectSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { EjectSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "elevator",
+      "component": "Elevator",
+      "codepoint": 60608,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "lift"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Elevator } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Elevator } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "empty",
+      "component": "Empty",
+      "codepoint": 60860,
+      "categories": [
+        "finances",
+        "technology & development"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "*new*",
+        "arithmetic",
+        "calculator",
+        "empty set",
+        "mathematics",
+        "member",
+        "null",
+        "∅"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Empty } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Empty } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "engine",
+      "component": "Engine",
+      "codepoint": 60032,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "*updated*",
+        "automobile",
+        "motor",
+        "repair",
+        "vehicles"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2.1,
+      "clientImport": "import { Engine } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Engine } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "envelope",
+      "component": "Envelope",
+      "codepoint": 57876,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "email",
+        "letter",
+        "mail",
+        "message",
+        "post",
+        "send",
+        "sent"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Envelope } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Envelope } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "envelope-open",
+      "component": "EnvelopeOpen",
+      "codepoint": 57878,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "email",
+        "letter",
+        "mail",
+        "message",
+        "post",
+        "read",
+        "send",
+        "sent"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { EnvelopeOpen } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { EnvelopeOpen } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "envelope-simple",
+      "component": "EnvelopeSimple",
+      "codepoint": 57880,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "email",
+        "letter",
+        "mail",
+        "message",
+        "post",
+        "send",
+        "sent"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { EnvelopeSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { EnvelopeSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "envelope-simple-open",
+      "component": "EnvelopeSimpleOpen",
+      "codepoint": 57882,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "email",
+        "letter",
+        "mail",
+        "message",
+        "post",
+        "read",
+        "send",
+        "sent"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { EnvelopeSimpleOpen } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { EnvelopeSimpleOpen } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "equalizer",
+      "component": "Equalizer",
+      "codepoint": 60348,
+      "categories": [
+        "media",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "audio",
+        "deezer",
+        "eq",
+        "meter",
+        "music",
+        "spectrum",
+        "volume"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Equalizer } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Equalizer } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "equals",
+      "component": "Equals",
+      "codepoint": 57884,
+      "categories": [
+        "finances",
+        "technology & development"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "=",
+        "arithmetic",
+        "calculator",
+        "equality",
+        "equivalence",
+        "equivalent",
+        "mathematics"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Equals } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Equals } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "eraser",
+      "component": "Eraser",
+      "codepoint": 57886,
+      "categories": [
+        "design",
+        "editor"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "deleted",
+        "editing",
+        "undo",
+        "write",
+        "writing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Eraser } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Eraser } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "escalator-down",
+      "component": "EscalatorDown",
+      "codepoint": 60602,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "stairs"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { EscalatorDown } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { EscalatorDown } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "escalator-up",
+      "component": "EscalatorUp",
+      "codepoint": 60604,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "stairs"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { EscalatorUp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { EscalatorUp } from \"@phosphor-icons/react/ssr\""
