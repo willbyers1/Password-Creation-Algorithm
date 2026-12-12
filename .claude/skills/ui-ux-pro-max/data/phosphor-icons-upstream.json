@@ -21358,3 +21358,1443 @@
         "screws",
         "tools"
       ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Nut } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Nut } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "ny-times-logo",
+      "component": "NyTimesLogo",
+      "codepoint": 58950,
+      "categories": [
+        "brands"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "logos",
+        "new york times",
+        "news",
+        "newspaper",
+        "nyt",
+        "reading",
+        "writing"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { NyTimesLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NyTimesLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "octagon",
+      "component": "Octagon",
+      "codepoint": 58254,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "8",
+        "polygons",
+        "shapes"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Octagon } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Octagon } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "office-chair",
+      "component": "OfficeChair",
+      "codepoint": 59974,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "furniture",
+        "seat"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { OfficeChair } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { OfficeChair } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "onigiri",
+      "component": "Onigiri",
+      "codepoint": 60972,
+      "categories": [
+        "commerce",
+        "maps & travel"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "food",
+        "japanese",
+        "restaurant",
+        "rice ball"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Onigiri } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Onigiri } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "open-ai-logo",
+      "component": "OpenAiLogo",
+      "codepoint": 59346,
+      "categories": [
+        "brands",
+        "technology & development"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "*new*",
+        "ai",
+        "artificial intelligence",
+        "chatgpt",
+        "llm",
+        "logos"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { OpenAiLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { OpenAiLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "option",
+      "component": "Option",
+      "codepoint": 59560,
+      "categories": [
+        "editor",
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "keyboard",
+        "modifier",
+        "shortcut"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Option } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Option } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "orange",
+      "component": "Orange",
+      "codepoint": 60992,
+      "categories": [
+        "commerce",
+        "nature"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "citrus",
+        "food",
+        "fruit",
+        "groceries",
+        "juice",
+        "market"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Orange } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Orange } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "orange-slice",
+      "component": "OrangeSlice",
+      "codepoint": 60726,
+      "categories": [
+        "commerce",
+        "maps & travel",
+        "nature"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "citrus",
+        "food",
+        "fruit",
+        "groceries",
+        "juice",
+        "market"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { OrangeSlice } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { OrangeSlice } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "oven",
+      "component": "Oven",
+      "codepoint": 60812,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "cooking",
+        "cuisine",
+        "food",
+        "kitchen",
+        "stove",
+        "stovetop"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Oven } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Oven } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "package",
+      "component": "Package",
+      "codepoint": 58256,
+      "categories": [
+        "objects",
+        "technology & development"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "boxes",
+        "bundles",
+        "delivery",
+        "libraries",
+        "library",
+        "mail",
+        "packages",
+        "postal service",
+        "shipping"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Package } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Package } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "paint-brush",
+      "component": "PaintBrush",
+      "codepoint": 59120,
+      "categories": [
+        "design",
+        "editor",
+        "objects"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "arts",
+        "color picker",
+        "colors"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { PaintBrush } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PaintBrush } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "paint-brush-broad",
+      "component": "PaintBrushBroad",
+      "codepoint": 58768,
+      "categories": [
+        "design",
+        "editor",
+        "objects"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "arts",
+        "color picker",
+        "colors",
+        "fill"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { PaintBrushBroad } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PaintBrushBroad } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "paint-brush-household",
+      "component": "PaintBrushHousehold",
+      "codepoint": 59122,
+      "categories": [
+        "design",
+        "editor",
+        "objects"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "arts",
+        "color picker",
+        "colors"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { PaintBrushHousehold } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PaintBrushHousehold } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "paint-bucket",
+      "component": "PaintBucket",
+      "codepoint": 58258,
+      "categories": [
+        "design",
+        "editor",
+        "objects"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "*updated*",
+        "arts",
+        "color picker",
+        "colors",
+        "fill",
+        "paintbucket"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { PaintBucket } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PaintBucket } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "paint-roller",
+      "component": "PaintRoller",
+      "codepoint": 59124,
+      "categories": [
+        "design",
+        "editor",
+        "objects"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "arts",
+        "color picker",
+        "colors",
+        "fill",
+        "theme"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { PaintRoller } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PaintRoller } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "palette",
+      "component": "Palette",
+      "codepoint": 59080,
+      "categories": [
+        "design",
+        "editor",
+        "objects"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "arts",
+        "color picker",
+        "colors",
+        "paint"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { Palette } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Palette } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "panorama",
+      "component": "Panorama",
+      "codepoint": 60066,
+      "categories": [
+        "media"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "*new*",
+        "360",
+        "image",
+        "landscape",
+        "photography",
+        "picture"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Panorama } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Panorama } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "pants",
+      "component": "Pants",
+      "codepoint": 60552,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "clothes",
+        "clothing",
+        "jeans"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Pants } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Pants } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "paper-plane",
+      "component": "PaperPlane",
+      "codepoint": 58260,
+      "categories": [
+        "communications",
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "email",
+        "games",
+        "mail",
+        "messages",
+        "messaging",
+        "send",
+        "sent",
+        "toys"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1.4,
+      "clientImport": "import { PaperPlane } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PaperPlane } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "paper-plane-right",
+      "component": "PaperPlaneRight",
+      "codepoint": 58262,
+      "categories": [
+        "communications",
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "email",
+        "games",
+        "mail",
+        "messages",
+        "messaging",
+        "send",
+        "sent",
+        "toys"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1.4,
+      "clientImport": "import { PaperPlaneRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PaperPlaneRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "paper-plane-tilt",
+      "component": "PaperPlaneTilt",
+      "codepoint": 58264,
+      "categories": [
+        "communications",
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "email",
+        "games",
+        "mail",
+        "messages",
+        "messaging",
+        "send",
+        "sent",
+        "toys"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1.4,
+      "clientImport": "import { PaperPlaneTilt } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PaperPlaneTilt } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "paperclip",
+      "component": "Paperclip",
+      "codepoint": 58266,
+      "categories": [
+        "communications",
+        "editor",
+        "objects",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "attachments",
+        "email",
+        "mail",
+        "office"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Paperclip } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Paperclip } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "paperclip-horizontal",
+      "component": "PaperclipHorizontal",
+      "codepoint": 58770,
+      "categories": [
+        "communications",
+        "editor",
+        "objects",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "attachments",
+        "email",
+        "mail",
+        "office"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { PaperclipHorizontal } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PaperclipHorizontal } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "parachute",
+      "component": "Parachute",
+      "codepoint": 60028,
+      "categories": [
+        "objects",
+        "technology & development"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "safety",
+        "skydiving"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Parachute } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Parachute } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "paragraph",
+      "component": "Paragraph",
+      "codepoint": 59744,
+      "categories": [
+        "editor"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "pilcrow"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Paragraph } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Paragraph } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "parallelogram",
+      "component": "Parallelogram",
+      "codepoint": 60614,
+      "categories": [
+        "brands",
+        "design",
+        "media"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "bandcamp",
+        "logos",
+        "shapes"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Parallelogram } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Parallelogram } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "park",
+      "component": "Park",
+      "codepoint": 60594,
+      "categories": [
+        "maps & travel",
+        "nature"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "bench",
+        "outdoors"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Park } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Park } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "password",
+      "component": "Password",
+      "codepoint": 59218,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "authenticated",
+        "authentication",
+        "encrypted",
+        "encryption",
+        "locked",
+        "login",
+        "secured",
+        "security"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Password } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Password } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "path",
+      "component": "Path",
+      "codepoint": 58268,
+      "categories": [
+        "design",
+        "maps & travel"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "destination",
+        "gps",
+        "navigation",
+        "route",
+        "trail",
+        "transit",
+        "travel",
+        "vector"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Path } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Path } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "patreon-logo",
+      "component": "PatreonLogo",
+      "codepoint": 59786,
+      "categories": [
+        "brands"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "*updated*",
+        "crowdfunding",
+        "logos"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2.1,
+      "clientImport": "import { PatreonLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PatreonLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "pause",
+      "component": "Pause",
+      "codepoint": 58270,
+      "categories": [
+        "media",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "audio",
+        "music",
+        "resume",
+        "start",
+        "stop"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Pause } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Pause } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "pause-circle",
+      "component": "PauseCircle",
+      "codepoint": 58272,
+      "categories": [
+        "media",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "audio",
+        "music",
+        "resume",
+        "round",
+        "start",
+        "stop"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { PauseCircle } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PauseCircle } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "paw-print",
+      "component": "PawPrint",
+      "codepoint": 58952,
+      "categories": [
+        "commerce",
+        "health & wellness",
+        "nature"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "animals",
+        "cat",
+        "dog",
+        "pet shop",
+        "pet store",
+        "pets",
+        "veterinarian"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { PawPrint } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PawPrint } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "paypal-logo",
+      "component": "PaypalLogo",
+      "codepoint": 59788,
+      "categories": [
+        "brands",
+        "commerce",
+        "finances"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "logos",
+        "paying",
+        "payments",
+        "purchase"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { PaypalLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PaypalLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "peace",
+      "component": "Peace",
+      "codepoint": 58274,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "hippies",
+        "love",
+        "peace sign",
+        "symbols"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Peace } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Peace } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "pen",
+      "component": "Pen",
+      "codepoint": 58282,
+      "categories": [
+        "design",
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "editing",
+        "ink",
+        "sign",
+        "signature",
+        "write",
+        "writing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Pen } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Pen } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "pen-nib",
+      "component": "PenNib",
+      "codepoint": 58284,
+      "categories": [
+        "design",
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "editing",
+        "fountain pen",
+        "illustrator",
+        "ink",
+        "sign",
+        "signature",
+        "write",
+        "writing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { PenNib } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PenNib } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "pen-nib-straight",
+      "component": "PenNibStraight",
+      "codepoint": 58954,
+      "categories": [
+        "design",
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "editing",
+        "fountain pen",
+        "illustrator",
+        "ink",
+        "sign",
+        "signature",
+        "write",
+        "writing"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { PenNibStraight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PenNibStraight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "pencil",
+      "component": "Pencil",
+      "codepoint": 58286,
+      "categories": [
+        "design",
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "editing",
+        "sign",
+        "signature",
+        "write",
+        "writing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1.4,
+      "clientImport": "import { Pencil } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Pencil } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "pencil-circle",
+      "component": "PencilCircle",
+      "codepoint": 58288,
+      "categories": [
+        "design",
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "editing",
+        "sign",
+        "signature",
+        "write",
+        "writing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1.4,
+      "clientImport": "import { PencilCircle } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PencilCircle } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "pencil-line",
+      "component": "PencilLine",
+      "codepoint": 58290,
+      "categories": [
+        "design",
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "editing",
+        "sign",
+        "signature",
+        "write",
+        "writing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1.4,
+      "clientImport": "import { PencilLine } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PencilLine } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "pencil-ruler",
+      "component": "PencilRuler",
+      "codepoint": 59654,
+      "categories": [
+        "design",
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "*new*",
+        "construction",
+        "drafting",
+        "drawing",
+        "tools"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { PencilRuler } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PencilRuler } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "pencil-simple",
+      "component": "PencilSimple",
+      "codepoint": 58292,
+      "categories": [
+        "design",
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "editing",
+        "sign",
+        "signature",
+        "write",
+        "writing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { PencilSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PencilSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "pencil-simple-line",
+      "component": "PencilSimpleLine",
+      "codepoint": 60358,
+      "categories": [
+        "design",
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "editing",
+        "sign",
+        "signature",
+        "write",
+        "writing"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { PencilSimpleLine } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PencilSimpleLine } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "pencil-simple-slash",
+      "component": "PencilSimpleSlash",
+      "codepoint": 60662,
+      "categories": [
+        "design",
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "editing",
+        "read-only",
+        "write",
+        "writing"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { PencilSimpleSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PencilSimpleSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "pencil-slash",
+      "component": "PencilSlash",
+      "codepoint": 60664,
+      "categories": [
+        "design",
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "editing",
+        "read-only",
+        "write",
+        "writing"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { PencilSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PencilSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "pentagon",
+      "component": "Pentagon",
+      "codepoint": 60542,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "*new*",
+        "5",
+        "polygons",
+        "shapes"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Pentagon } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Pentagon } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "pentagram",
+      "component": "Pentagram",
+      "codepoint": 60508,
+      "categories": [
+        "design",
+        "games"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "evil",
+        "magic",
+        "religion",
+        "satan",
+        "satanism",
+        "spirituality",
+        "star",
+        "wicca"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Pentagram } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Pentagram } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "pepper",
+      "component": "Pepper",
+      "codepoint": 59722,
+      "categories": [
+        "commerce",
+        "nature"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "chile",
+        "food",
+        "spicy",
+        "vegetable"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Pepper } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Pepper } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "percent",
+      "component": "Percent",
+      "codepoint": 58294,
+      "categories": [
+        "finances",
+        "technology & development"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "%",
+        "arithmetic",
+        "calculator",
+        "delta",
+        "mathematics",
+        "percentage",
+        "percentile",
+        "ratio"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Percent } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Percent } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "person",
+      "component": "Person",
+      "codepoint": 58280,
+      "categories": [
+        "maps & travel",
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "body",
+        "commuter",
+        "human",
+        "man",
+        "transit",
+        "transportation",
+        "travel",
+        "user",
+        "walking",
+        "woman"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Person } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Person } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "person-arms-spread",
+      "component": "PersonArmsSpread",
+      "codepoint": 60670,
+      "categories": [
+        "health & wellness",
+        "maps & travel",
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "accessibility",
+        "sports",
+        "stretch",
+        "vitruvian"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { PersonArmsSpread } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PersonArmsSpread } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "person-simple",
+      "component": "PersonSimple",
+      "codepoint": 59182,
+      "categories": [
+        "health & wellness",
+        "maps & travel",
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "body",
+        "commuter",
+        "exercise",
+        "human",
+        "man",
+        "pedestrian",
+        "transit",
+        "transportation",
+        "travel",
+        "user",
+        "walking",
+        "woman"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { PersonSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PersonSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "person-simple-bike",
+      "component": "PersonSimpleBike",
+      "codepoint": 59188,
+      "categories": [
+        "health & wellness",
+        "maps & travel",
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "bicycle",
+        "biking",
+        "body",
+        "exercise",
+        "human",
+        "man",
+        "pedestrian",
+        "sports",
+        "woman"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { PersonSimpleBike } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PersonSimpleBike } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "person-simple-circle",
+      "component": "PersonSimpleCircle",
+      "codepoint": 61016,
+      "categories": [
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "*new*",
+        "a11y",
+        "accessibility",
+        "human",
+        "vitruvian",
+        "vitruvius"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { PersonSimpleCircle } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PersonSimpleCircle } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "person-simple-hike",
+      "component": "PersonSimpleHike",
+      "codepoint": 60756,
+      "categories": [
+        "health & wellness",
+        "maps & travel",
+        "nature",
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "*new*",
+        "bouldering",
+        "climbing",
+        "mountaineering",
+        "pedestrian"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { PersonSimpleHike } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PersonSimpleHike } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "person-simple-run",
+      "component": "PersonSimpleRun",
+      "codepoint": 59184,
+      "categories": [
+        "health & wellness",
+        "maps & travel",
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "body",
+        "commuter",
+        "exercise",
+        "human",
+        "man",
+        "pedestrian",
+        "running",
+        "transit",
+        "transportation",
+        "travel",
+        "user",
+        "woman"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { PersonSimpleRun } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PersonSimpleRun } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "person-simple-ski",
+      "component": "PersonSimpleSki",
+      "codepoint": 59164,
+      "categories": [
+        "games",
+        "health & wellness"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "*new*",
+        "mountain",
+        "skiing",
+        "sports",
+        "winter"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { PersonSimpleSki } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PersonSimpleSki } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "person-simple-snowboard",
+      "component": "PersonSimpleSnowboard",
+      "codepoint": 59166,
+      "categories": [
+        "games",
+        "health & wellness"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "*new*",
+        "mountain",
+        "snowboarding",
+        "sports",
+        "winter"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { PersonSimpleSnowboard } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PersonSimpleSnowboard } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "person-simple-swim",
+      "component": "PersonSimpleSwim",
+      "codepoint": 59190,
+      "categories": [
+        "health & wellness",
+        "maps & travel",
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "*new*",
+        "body",
+        "exercise",
+        "human",
+        "man",
+        "pedestrian",
+        "sports",
+        "swimming",
+        "woman"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { PersonSimpleSwim } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PersonSimpleSwim } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "person-simple-tai-chi",
+      "component": "PersonSimpleTaiChi",
+      "codepoint": 60764,
+      "categories": [
+        "health & wellness",
+        "maps & travel",
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "*new*",
+        "exercise",
+        "martial arts",
+        "meditation",
+        "mindfulness",
+        "sports",
+        "yoga"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { PersonSimpleTaiChi } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PersonSimpleTaiChi } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "person-simple-throw",
+      "component": "PersonSimpleThrow",
+      "codepoint": 59186,
+      "categories": [
+        "health & wellness",
+        "maps & travel",
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "body",
+        "exercise",
+        "human",
+        "man",
+        "pedestrian",
+        "sports",
+        "tennis",
+        "woman"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { PersonSimpleThrow } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PersonSimpleThrow } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "person-simple-walk",
+      "component": "PersonSimpleWalk",
+      "codepoint": 59194,
+      "categories": [
+        "health & wellness",
+        "maps & travel",
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "body",
+        "commuter",
+        "exercise",
+        "human",
+        "man",
+        "pedestrian",
+        "transit",
+        "transportation",
+        "travel",
+        "user",
+        "walking",
+        "woman"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { PersonSimpleWalk } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PersonSimpleWalk } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "perspective",
+      "component": "Perspective",
+      "codepoint": 60390,
+      "categories": [
+        "design",
+        "editor"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "3d",
+        "skew",
+        "trapezoid",
+        "warp"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Perspective } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Perspective } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "phone",
+      "component": "Phone",
+      "codepoint": 58296,
+      "categories": [
+        "communications",
+        "system"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "calls",
+        "landline",
+        "talk",
+        "telephone"
+      ],
+      "publishedIn": 1,
