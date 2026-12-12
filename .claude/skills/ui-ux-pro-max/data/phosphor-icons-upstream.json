@@ -22798,3 +22798,1363 @@
         "telephone"
       ],
       "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Phone } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Phone } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "phone-call",
+      "component": "PhoneCall",
+      "codepoint": 58298,
+      "categories": [
+        "communications",
+        "system"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "calling",
+        "calls",
+        "landline",
+        "ringing",
+        "talk",
+        "telephone"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { PhoneCall } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PhoneCall } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "phone-disconnect",
+      "component": "PhoneDisconnect",
+      "codepoint": 58300,
+      "categories": [
+        "communications",
+        "system"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "calls",
+        "disconnected",
+        "hang up",
+        "landline",
+        "talk",
+        "telephone"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { PhoneDisconnect } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PhoneDisconnect } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "phone-incoming",
+      "component": "PhoneIncoming",
+      "codepoint": 58302,
+      "categories": [
+        "communications",
+        "system"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "calling",
+        "calls",
+        "landline",
+        "talk",
+        "telephone"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { PhoneIncoming } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PhoneIncoming } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "phone-list",
+      "component": "PhoneList",
+      "codepoint": 58316,
+      "categories": [
+        "communications",
+        "system"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "*new*",
+        "call-center",
+        "calls",
+        "landline",
+        "talk",
+        "telephone"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { PhoneList } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PhoneList } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "phone-outgoing",
+      "component": "PhoneOutgoing",
+      "codepoint": 58304,
+      "categories": [
+        "communications",
+        "system"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "calling",
+        "calls",
+        "landline",
+        "talk",
+        "telephone"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { PhoneOutgoing } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PhoneOutgoing } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "phone-pause",
+      "component": "PhonePause",
+      "codepoint": 58314,
+      "categories": [
+        "communications",
+        "system"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "*new*",
+        "call-center",
+        "calls",
+        "hold",
+        "landline",
+        "talk",
+        "telephone"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { PhonePause } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PhonePause } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "phone-plus",
+      "component": "PhonePlus",
+      "codepoint": 60502,
+      "categories": [
+        "communications",
+        "system"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "add",
+        "calls",
+        "conference",
+        "landline",
+        "talk",
+        "telephone"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { PhonePlus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PhonePlus } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "phone-slash",
+      "component": "PhoneSlash",
+      "codepoint": 58306,
+      "categories": [
+        "communications",
+        "system"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "calls",
+        "disabled",
+        "disconnected",
+        "landline",
+        "talk",
+        "telephone"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { PhoneSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PhoneSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "phone-transfer",
+      "component": "PhoneTransfer",
+      "codepoint": 58310,
+      "categories": [
+        "communications",
+        "system"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "*new*",
+        "call-center",
+        "calls",
+        "landline",
+        "talk",
+        "telephone"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { PhoneTransfer } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PhoneTransfer } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "phone-x",
+      "component": "PhoneX",
+      "codepoint": 58308,
+      "categories": [
+        "communications",
+        "system"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "calls",
+        "errors",
+        "landline",
+        "missed",
+        "talk",
+        "telephone"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { PhoneX } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PhoneX } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "phosphor-logo",
+      "component": "PhosphorLogo",
+      "codepoint": 58318,
+      "categories": [
+        "brands"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "logos"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { PhosphorLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PhosphorLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "pi",
+      "component": "Pi",
+      "codepoint": 60544,
+      "categories": [
+        "finances",
+        "technology & development"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "circle",
+        "mathematics",
+        "symbol",
+        "π"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Pi } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Pi } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "piano-keys",
+      "component": "PianoKeys",
+      "codepoint": 59848,
+      "categories": [
+        "media",
+        "objects"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "instrument",
+        "keyboard",
+        "music"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { PianoKeys } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PianoKeys } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "picnic-table",
+      "component": "PicnicTable",
+      "codepoint": 60966,
+      "categories": [
+        "maps & travel",
+        "nature"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "bench",
+        "outdoors",
+        "park"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { PicnicTable } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PicnicTable } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "picture-in-picture",
+      "component": "PictureInPicture",
+      "codepoint": 58956,
+      "categories": [
+        "media",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "maximize",
+        "minimize",
+        "pip",
+        "pop-out"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { PictureInPicture } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PictureInPicture } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "piggy-bank",
+      "component": "PiggyBank",
+      "codepoint": 59908,
+      "categories": [
+        "finances",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "coins",
+        "deposit",
+        "money",
+        "savings"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { PiggyBank } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PiggyBank } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "pill",
+      "component": "Pill",
+      "codepoint": 59136,
+      "categories": [
+        "health & wellness"
+      ],
+      "figmaCategory": "health & wellness",
+      "tags": [
+        "capsule",
+        "drugs",
+        "medicine",
+        "pharmaceuticals",
+        "pharmacist",
+        "pharmacy",
+        "prescription",
+        "rx"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { Pill } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Pill } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "ping-pong",
+      "component": "PingPong",
+      "codepoint": 59970,
+      "categories": [
+        "games",
+        "health & wellness",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "*new*",
+        "paddle",
+        "sports"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { PingPong } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PingPong } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "pint-glass",
+      "component": "PintGlass",
+      "codepoint": 60880,
+      "categories": [
+        "commerce",
+        "health & wellness",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "beverage",
+        "beverages",
+        "dining",
+        "drinks",
+        "food",
+        "water"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { PintGlass } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PintGlass } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "pinterest-logo",
+      "component": "PinterestLogo",
+      "codepoint": 58958,
+      "categories": [
+        "brands",
+        "communications"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "logos",
+        "mood board",
+        "social media",
+        "vision board"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.4,
+      "clientImport": "import { PinterestLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PinterestLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "pinwheel",
+      "component": "Pinwheel",
+      "codepoint": 60316,
+      "categories": [
+        "games",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "toys",
+        "whirligig"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Pinwheel } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Pinwheel } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "pipe",
+      "component": "Pipe",
+      "codepoint": 60806,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "construction",
+        "plumber",
+        "plumbing",
+        "tube"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Pipe } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Pipe } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "pipe-wrench",
+      "component": "PipeWrench",
+      "codepoint": 60808,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "construction",
+        "plumber",
+        "plumbing",
+        "tools"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { PipeWrench } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PipeWrench } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "pix-logo",
+      "component": "PixLogo",
+      "codepoint": 60610,
+      "categories": [
+        "commerce",
+        "finances"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "logos",
+        "paying",
+        "payments",
+        "purchase"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { PixLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PixLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "pizza",
+      "component": "Pizza",
+      "codepoint": 59286,
+      "categories": [
+        "commerce",
+        "maps & travel"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "dining",
+        "fast food",
+        "food",
+        "locations",
+        "party",
+        "places",
+        "restaurants"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { Pizza } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Pizza } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "placeholder",
+      "component": "Placeholder",
+      "codepoint": 58960,
+      "categories": [
+        "design",
+        "editor"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "empty",
+        "missing",
+        "notdef",
+        "rectangle slash",
+        "tofu"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { Placeholder } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Placeholder } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "planet",
+      "component": "Planet",
+      "codepoint": 58962,
+      "categories": [
+        "nature"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "astronomy",
+        "globe",
+        "saturn",
+        "space",
+        "world"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { Planet } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Planet } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "plant",
+      "component": "Plant",
+      "codepoint": 60334,
+      "categories": [
+        "commerce",
+        "nature"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "farm",
+        "farming",
+        "garden",
+        "gardening",
+        "sprout",
+        "vegan"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Plant } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Plant } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "play",
+      "component": "Play",
+      "codepoint": 58320,
+      "categories": [
+        "media",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "audio",
+        "music",
+        "resume",
+        "start"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Play } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Play } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "play-circle",
+      "component": "PlayCircle",
+      "codepoint": 58322,
+      "categories": [
+        "media",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "audio",
+        "music",
+        "resume",
+        "round",
+        "start"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { PlayCircle } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PlayCircle } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "play-pause",
+      "component": "PlayPause",
+      "codepoint": 59582,
+      "categories": [
+        "media",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "audio",
+        "music",
+        "resume",
+        "start",
+        "stop"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { PlayPause } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PlayPause } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "playlist",
+      "component": "Playlist",
+      "codepoint": 59050,
+      "categories": [
+        "media",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "*updated*",
+        "audio",
+        "music",
+        "queue"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 2.1,
+      "clientImport": "import { Playlist } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Playlist } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "plug",
+      "component": "Plug",
+      "codepoint": 59718,
+      "categories": [
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "integration",
+        "outlet",
+        "plugin",
+        "socket"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Plug } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Plug } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "plug-charging",
+      "component": "PlugCharging",
+      "codepoint": 60252,
+      "categories": [
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "charge",
+        "charging",
+        "integration",
+        "outlet",
+        "plugin",
+        "socket"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { PlugCharging } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PlugCharging } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "plugs",
+      "component": "Plugs",
+      "codepoint": 60246,
+      "categories": [
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "disconnected",
+        "integration",
+        "outlet",
+        "plugin",
+        "socket"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Plugs } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Plugs } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "plugs-connected",
+      "component": "PlugsConnected",
+      "codepoint": 60250,
+      "categories": [
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "*updated*",
+        "integration",
+        "outlet",
+        "plugin",
+        "socket"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 2.1,
+      "clientImport": "import { PlugsConnected } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PlugsConnected } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "plus",
+      "component": "Plus",
+      "codepoint": 58324,
+      "categories": [
+        "finances",
+        "system",
+        "technology & development"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "+",
+        "addition",
+        "arithmetic",
+        "calculator",
+        "mathematics",
+        "sum"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Plus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Plus } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "plus-circle",
+      "component": "PlusCircle",
+      "codepoint": 58326,
+      "categories": [
+        "finances",
+        "system",
+        "technology & development"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "+",
+        "addition",
+        "arithmetic",
+        "calculator",
+        "mathematics",
+        "round",
+        "sum"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { PlusCircle } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PlusCircle } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "plus-minus",
+      "component": "PlusMinus",
+      "codepoint": 58328,
+      "categories": [
+        "finances",
+        "technology & development"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "+",
+        "-",
+        "add/subtract",
+        "addition",
+        "arithmetic",
+        "calculator",
+        "difference",
+        "mathematics",
+        "plus or minus",
+        "plus/minus",
+        "subtraction",
+        "sum",
+        "±"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { PlusMinus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PlusMinus } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "plus-square",
+      "component": "PlusSquare",
+      "codepoint": 60746,
+      "categories": [
+        "finances",
+        "system",
+        "technology & development"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "+",
+        "addition",
+        "arithmetic",
+        "calculator",
+        "mathematics",
+        "sum"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { PlusSquare } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PlusSquare } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "poker-chip",
+      "component": "PokerChip",
+      "codepoint": 58772,
+      "categories": [
+        "games"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "cards",
+        "casino",
+        "chips",
+        "gambling",
+        "tokens"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { PokerChip } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PokerChip } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "police-car",
+      "component": "PoliceCar",
+      "codepoint": 60490,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "*updated*",
+        "automobiles",
+        "cars",
+        "law enforcement",
+        "vehicles"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 2.1,
+      "clientImport": "import { PoliceCar } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PoliceCar } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "polygon",
+      "component": "Polygon",
+      "codepoint": 59088,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "drawing",
+        "shapes"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { Polygon } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Polygon } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "popcorn",
+      "component": "Popcorn",
+      "codepoint": 60238,
+      "categories": [
+        "commerce",
+        "maps & travel"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "food",
+        "movies",
+        "theater"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Popcorn } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Popcorn } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "popsicle",
+      "component": "Popsicle",
+      "codepoint": 60350,
+      "categories": [
+        "commerce",
+        "maps & travel"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "dessert",
+        "food",
+        "ice cream",
+        "summer"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Popsicle } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Popsicle } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "potted-plant",
+      "component": "PottedPlant",
+      "codepoint": 60450,
+      "categories": [
+        "commerce",
+        "nature"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "garden",
+        "gardening",
+        "sprout",
+        "vegan"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { PottedPlant } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PottedPlant } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "power",
+      "component": "Power",
+      "codepoint": 58330,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "charged",
+        "charger",
+        "charging",
+        "off",
+        "on",
+        "on/off",
+        "power switch",
+        "switch"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Power } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Power } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "prescription",
+      "component": "Prescription",
+      "codepoint": 59298,
+      "categories": [
+        "health & wellness"
+      ],
+      "figmaCategory": "health & wellness",
+      "tags": [
+        "doctor",
+        "drugs",
+        "medicine",
+        "pharmaceuticals",
+        "pharmacist",
+        "pharmacy",
+        "rx"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { Prescription } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Prescription } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "presentation",
+      "component": "Presentation",
+      "codepoint": 58964,
+      "categories": [
+        "finances",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "analysis",
+        "analyze",
+        "charts",
+        "flipchart",
+        "meeting",
+        "statistics",
+        "whiteboard"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { Presentation } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Presentation } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "presentation-chart",
+      "component": "PresentationChart",
+      "codepoint": 58966,
+      "categories": [
+        "finances",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "analysis",
+        "analyze",
+        "charts",
+        "flipchart",
+        "graphing",
+        "graphs",
+        "meeting",
+        "statistics",
+        "whiteboard"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { PresentationChart } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PresentationChart } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "printer",
+      "component": "Printer",
+      "codepoint": 58332,
+      "categories": [
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "printing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Printer } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Printer } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "prohibit",
+      "component": "Prohibit",
+      "codepoint": 58334,
+      "categories": [
+        "maps & travel",
+        "system"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "cancelled",
+        "do not enter",
+        "forbidden",
+        "prevent",
+        "prohibited",
+        "stop"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Prohibit } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Prohibit } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "prohibit-inset",
+      "component": "ProhibitInset",
+      "codepoint": 58336,
+      "categories": [
+        "maps & travel",
+        "system"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "cancelled",
+        "do not enter",
+        "forbidden",
+        "prevent",
+        "prohibited",
+        "stop"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ProhibitInset } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ProhibitInset } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "projector-screen",
+      "component": "ProjectorScreen",
+      "codepoint": 58968,
+      "categories": [
+        "finances",
+        "media",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "analysis",
+        "analyze",
+        "charts",
+        "movies",
+        "presentation",
+        "projection",
+        "slideshow",
+        "statistics"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { ProjectorScreen } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ProjectorScreen } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "projector-screen-chart",
+      "component": "ProjectorScreenChart",
+      "codepoint": 58970,
+      "categories": [
+        "finances",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "analysis",
+        "analyze",
+        "charts",
+        "graphing",
+        "graphs",
+        "presentation",
+        "projection",
+        "slideshow",
+        "statistics"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { ProjectorScreenChart } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ProjectorScreenChart } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "pulse",
+      "component": "Pulse",
+      "codepoint": 57344,
+      "categories": [
+        "health & wellness"
+      ],
+      "figmaCategory": "health & wellness",
+      "tags": [
+        "activity",
+        "ecg",
+        "ekg",
+        "heartbeat",
+        "medical",
+        "medicine",
+        "monitor",
+        "vitals"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Pulse } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Pulse } from \"@phosphor-icons/react/ssr\"",
+      "alias": {
+        "name": "activity",
+        "component": "Activity"
+      }
+    },
+    {
+      "name": "push-pin",
+      "component": "PushPin",
+      "codepoint": 58338,
+      "categories": [
+        "maps & travel",
+        "objects",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "favorited",
+        "favorites",
+        "pushpin"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { PushPin } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PushPin } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "push-pin-simple",
+      "component": "PushPinSimple",
+      "codepoint": 58972,
+      "categories": [
+        "maps & travel",
+        "objects",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "favorited",
+        "favorites",
+        "pushpin"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { PushPinSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PushPinSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "push-pin-simple-slash",
+      "component": "PushPinSimpleSlash",
+      "codepoint": 58974,
+      "categories": [
+        "maps & travel",
+        "objects",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "disabled",
+        "favorited",
+        "favorites",
+        "pushpin"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { PushPinSimpleSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PushPinSimpleSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "push-pin-slash",
+      "component": "PushPinSlash",
+      "codepoint": 58340,
+      "categories": [
+        "maps & travel",
+        "objects",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "disabled",
+        "favorited",
+        "favorites",
+        "pushpin"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { PushPinSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PushPinSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "puzzle-piece",
+      "component": "PuzzlePiece",
+      "codepoint": 58774,
+      "categories": [
+        "games",
+        "technology & development"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "board game",
+        "component",
+        "element",
+        "extension",
+        "plugin"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { PuzzlePiece } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { PuzzlePiece } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "qr-code",
+      "component": "QrCode",
+      "codepoint": 58342,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "barcode",
+        "products",
+        "scanner",
+        "shopping",
+        "upc"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { QrCode } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { QrCode } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "question",
+      "component": "Question",
+      "codepoint": 58344,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "help",
+        "information",
+        "questions",
+        "support"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Question } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Question } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "question-mark",
+      "component": "QuestionMark",
+      "codepoint": 58344,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "*new*",
+        "?",
+        "help",
