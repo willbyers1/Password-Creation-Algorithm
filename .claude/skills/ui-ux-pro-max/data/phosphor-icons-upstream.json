@@ -29758,3 +29758,1443 @@
       "name": "tipi",
       "component": "Tipi",
       "codepoint": 60720,
+      "categories": [
+        "maps & travel",
+        "nature",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "camping",
+        "lodge",
+        "outdoors",
+        "tarp",
+        "teepee",
+        "tent"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Tipi } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Tipi } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "tire",
+      "component": "Tire",
+      "codepoint": 60882,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "transportation",
+        "vehicles",
+        "wheel"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Tire } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Tire } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "toggle-left",
+      "component": "ToggleLeft",
+      "codepoint": 58996,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "controls",
+        "preferences",
+        "settings",
+        "switch"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { ToggleLeft } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ToggleLeft } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "toggle-right",
+      "component": "ToggleRight",
+      "codepoint": 58998,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "controls",
+        "preferences",
+        "settings",
+        "switch"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { ToggleRight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ToggleRight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "toilet",
+      "component": "Toilet",
+      "codepoint": 59290,
+      "categories": [
+        "health & wellness",
+        "objects"
+      ],
+      "figmaCategory": "health & wellness",
+      "tags": [
+        "bathroom",
+        "lavatory",
+        "restroom",
+        "water closet"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Toilet } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Toilet } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "toilet-paper",
+      "component": "ToiletPaper",
+      "codepoint": 59292,
+      "categories": [
+        "health & wellness",
+        "objects"
+      ],
+      "figmaCategory": "health & wellness",
+      "tags": [
+        "bathroom",
+        "lavatory",
+        "restroom",
+        "water closet"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { ToiletPaper } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ToiletPaper } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "toolbox",
+      "component": "Toolbox",
+      "codepoint": 60576,
+      "categories": [
+        "commerce",
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "carpentry",
+        "construction",
+        "tools"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Toolbox } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Toolbox } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "tooth",
+      "component": "Tooth",
+      "codepoint": 59852,
+      "categories": [
+        "health & wellness"
+      ],
+      "figmaCategory": "health & wellness",
+      "tags": [
+        "cavity",
+        "dentistry",
+        "doctor",
+        "medical",
+        "medicine",
+        "teeth"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Tooth } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Tooth } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "tornado",
+      "component": "Tornado",
+      "codepoint": 59532,
+      "categories": [
+        "weather"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "*new*",
+        "disaster",
+        "meteorology",
+        "storm",
+        "twister",
+        "wind"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Tornado } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Tornado } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "tote",
+      "component": "Tote",
+      "codepoint": 58516,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "baggage",
+        "portfolios",
+        "suitcases",
+        "tote-bag",
+        "valises"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Tote } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Tote } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "tote-simple",
+      "component": "ToteSimple",
+      "codepoint": 59000,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "baggage",
+        "portfolios",
+        "suitcases",
+        "tote-bag",
+        "valises"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { ToteSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ToteSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "towel",
+      "component": "Towel",
+      "codepoint": 60902,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "bath",
+        "beach",
+        "clothing",
+        "hotel",
+        "linen",
+        "pool",
+        "shower",
+        "swimming"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Towel } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Towel } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "tractor",
+      "component": "Tractor",
+      "codepoint": 60526,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "agriculture",
+        "farmer",
+        "farming",
+        "field",
+        "vehicles"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Tractor } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Tractor } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "trademark",
+      "component": "Trademark",
+      "codepoint": 59888,
+      "categories": [
+        "commerce"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "intellectual property",
+        "tm",
+        "®",
+        "™"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Trademark } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Trademark } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "trademark-registered",
+      "component": "TrademarkRegistered",
+      "codepoint": 58356,
+      "categories": [
+        "commerce"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "intellectual property",
+        "®",
+        "™"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { TrademarkRegistered } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { TrademarkRegistered } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "traffic-cone",
+      "component": "TrafficCone",
+      "codepoint": 59816,
+      "categories": [
+        "maps & travel"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "pylon",
+        "safety",
+        "transit",
+        "transportation"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { TrafficCone } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { TrafficCone } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "traffic-sign",
+      "component": "TrafficSign",
+      "codepoint": 59002,
+      "categories": [
+        "maps & travel"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "road signs",
+        "transit",
+        "transportation"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { TrafficSign } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { TrafficSign } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "traffic-signal",
+      "component": "TrafficSignal",
+      "codepoint": 59818,
+      "categories": [
+        "maps & travel"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "safety",
+        "stop light",
+        "transit",
+        "transportation"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { TrafficSignal } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { TrafficSignal } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "train",
+      "component": "Train",
+      "codepoint": 58518,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "commuter",
+        "light rail",
+        "locations",
+        "places",
+        "public transit",
+        "subway",
+        "transportation",
+        "traveling",
+        "vehicles"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Train } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Train } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "train-regional",
+      "component": "TrainRegional",
+      "codepoint": 58526,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "commuter",
+        "freight",
+        "locations",
+        "places",
+        "public transit",
+        "railroad",
+        "shipping",
+        "subway",
+        "transportation",
+        "traveling",
+        "vehicles"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { TrainRegional } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { TrainRegional } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "train-simple",
+      "component": "TrainSimple",
+      "codepoint": 58528,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "commuter",
+        "light rail",
+        "locations",
+        "places",
+        "public transit",
+        "subway",
+        "transportation",
+        "traveling",
+        "vehicles"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { TrainSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { TrainSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "tram",
+      "component": "Tram",
+      "codepoint": 59884,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "commuter",
+        "light rail",
+        "locations",
+        "places",
+        "public transit",
+        "railroad",
+        "shipping",
+        "subway",
+        "transportation",
+        "traveling",
+        "vehicles"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Tram } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Tram } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "translate",
+      "component": "Translate",
+      "codepoint": 58530,
+      "categories": [
+        "communications",
+        "system"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "i18n",
+        "internationalization",
+        "languages",
+        "speech",
+        "translation"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Translate } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Translate } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "trash",
+      "component": "Trash",
+      "codepoint": 58534,
+      "categories": [
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "delete",
+        "destroy",
+        "garbage",
+        "recycle",
+        "recycling",
+        "remove"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Trash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Trash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "trash-simple",
+      "component": "TrashSimple",
+      "codepoint": 58536,
+      "categories": [
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "delete",
+        "destroy",
+        "garbage",
+        "recycle",
+        "recycling",
+        "remove"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { TrashSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { TrashSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "tray",
+      "component": "Tray",
+      "codepoint": 58538,
+      "categories": [
+        "communications",
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "bin",
+        "inbox",
+        "mailbox"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Tray } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Tray } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "tray-arrow-down",
+      "component": "TrayArrowDown",
+      "codepoint": 57360,
+      "categories": [
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "archival",
+        "archived",
+        "archiving",
+        "downloaded",
+        "downloading",
+        "inbox",
+        "saved",
+        "saving"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { TrayArrowDown } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { TrayArrowDown } from \"@phosphor-icons/react/ssr\"",
+      "alias": {
+        "name": "archive-tray",
+        "component": "ArchiveTray"
+      }
+    },
+    {
+      "name": "tray-arrow-up",
+      "component": "TrayArrowUp",
+      "codepoint": 61010,
+      "categories": [
+        "office",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "*new*",
+        "archival",
+        "outbox",
+        "unarchive",
+        "uploaded",
+        "uploading"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { TrayArrowUp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { TrayArrowUp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "treasure-chest",
+      "component": "TreasureChest",
+      "codepoint": 60898,
+      "categories": [
+        "games",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "*new*",
+        "gaming",
+        "inventory",
+        "loot",
+        "lootbox",
+        "pirate",
+        "rewards"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { TreasureChest } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { TreasureChest } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "tree",
+      "component": "Tree",
+      "codepoint": 59098,
+      "categories": [
+        "nature"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "branches",
+        "environmental",
+        "green",
+        "leaves",
+        "plants"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { Tree } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Tree } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "tree-evergreen",
+      "component": "TreeEvergreen",
+      "codepoint": 59100,
+      "categories": [
+        "nature"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "branches",
+        "conifer",
+        "environmental",
+        "green",
+        "leaves",
+        "pine",
+        "plants"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { TreeEvergreen } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { TreeEvergreen } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "tree-palm",
+      "component": "TreePalm",
+      "codepoint": 59674,
+      "categories": [
+        "nature"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "beach",
+        "branches",
+        "environmental",
+        "green",
+        "leaves",
+        "plants",
+        "tropical"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { TreePalm } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { TreePalm } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "tree-structure",
+      "component": "TreeStructure",
+      "codepoint": 59004,
+      "categories": [
+        "office",
+        "technology & development"
+      ],
+      "figmaCategory": "technology & development",
+      "tags": [
+        "charts",
+        "data structures",
+        "family tree",
+        "flowchart",
+        "genealogy",
+        "hierarchy",
+        "taxonomy"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { TreeStructure } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { TreeStructure } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "tree-view",
+      "component": "TreeView",
+      "codepoint": 61000,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "*new*",
+        "hierarchy"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { TreeView } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { TreeView } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "trend-down",
+      "component": "TrendDown",
+      "codepoint": 58540,
+      "categories": [
+        "finances",
+        "office"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "analysis",
+        "analyze",
+        "arrows",
+        "charts",
+        "decrease",
+        "graphing",
+        "graphs",
+        "statistics"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { TrendDown } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { TrendDown } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "trend-up",
+      "component": "TrendUp",
+      "codepoint": 58542,
+      "categories": [
+        "finances",
+        "office"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "analysis",
+        "analyze",
+        "arrows",
+        "charts",
+        "graphing",
+        "graphs",
+        "increase",
+        "statistics"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { TrendUp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { TrendUp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "triangle",
+      "component": "Triangle",
+      "codepoint": 58544,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "3",
+        "polygons",
+        "shapes"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Triangle } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Triangle } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "triangle-dashed",
+      "component": "TriangleDashed",
+      "codepoint": 58546,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "*new*",
+        "3",
+        "missing",
+        "polygons",
+        "shapes"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { TriangleDashed } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { TriangleDashed } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "trolley",
+      "component": "Trolley",
+      "codepoint": 58802,
+      "categories": [
+        "objects",
+        "office"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "*new*",
+        "airport",
+        "baggage",
+        "briefcase",
+        "valise"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Trolley } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Trolley } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "trolley-suitcase",
+      "component": "TrolleySuitcase",
+      "codepoint": 58804,
+      "categories": [
+        "objects",
+        "office"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "*new*",
+        "airport",
+        "baggage",
+        "briefcase",
+        "valise"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { TrolleySuitcase } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { TrolleySuitcase } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "trophy",
+      "component": "Trophy",
+      "codepoint": 59006,
+      "categories": [
+        "games",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "awards",
+        "medals",
+        "prize",
+        "ribbons",
+        "victory",
+        "winning"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { Trophy } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Trophy } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "truck",
+      "component": "Truck",
+      "codepoint": 58548,
+      "categories": [
+        "commerce",
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "automobile",
+        "cars",
+        "delivery",
+        "shipping",
+        "trucks",
+        "vehicles"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Truck } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Truck } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "truck-trailer",
+      "component": "TruckTrailer",
+      "codepoint": 58550,
+      "categories": [
+        "commerce",
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "automobile",
+        "semi",
+        "shipping",
+        "tractor",
+        "vehicles"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { TruckTrailer } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { TruckTrailer } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "tumblr-logo",
+      "component": "TumblrLogo",
+      "codepoint": 59604,
+      "categories": [
+        "brands",
+        "communications"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "*new*",
+        "logos",
+        "social media"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { TumblrLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { TumblrLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "twitch-logo",
+      "component": "TwitchLogo",
+      "codepoint": 58830,
+      "categories": [
+        "brands",
+        "communications",
+        "games"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "gaming",
+        "livestream",
+        "logos",
+        "social media",
+        "streaming",
+        "video games"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { TwitchLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { TwitchLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "twitter-logo",
+      "component": "TwitterLogo",
+      "codepoint": 58554,
+      "categories": [
+        "brands",
+        "communications"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "birds",
+        "logos",
+        "social media",
+        "tweets"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { TwitterLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { TwitterLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "umbrella",
+      "component": "Umbrella",
+      "codepoint": 59012,
+      "categories": [
+        "objects",
+        "weather"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "insurance",
+        "raining",
+        "rainy"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { Umbrella } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Umbrella } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "umbrella-simple",
+      "component": "UmbrellaSimple",
+      "codepoint": 59014,
+      "categories": [
+        "objects",
+        "weather"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "insurance",
+        "raining",
+        "rainy"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { UmbrellaSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { UmbrellaSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "union",
+      "component": "Union",
+      "codepoint": 60862,
+      "categories": [
+        "finances",
+        "technology & development"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "*new*",
+        "arithmetic",
+        "calculator",
+        "mathematics",
+        "member",
+        "set",
+        "union",
+        "∪"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Union } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Union } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "unite",
+      "component": "Unite",
+      "codepoint": 59518,
+      "categories": [
+        "design",
+        "editor"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "*updated*",
+        "combine",
+        "intersecting",
+        "intersection",
+        "join",
+        "merge",
+        "round",
+        "union"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2.1,
+      "clientImport": "import { Unite } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Unite } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "unite-square",
+      "component": "UniteSquare",
+      "codepoint": 59512,
+      "categories": [
+        "design",
+        "editor"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "combine",
+        "intersecting",
+        "intersection",
+        "join",
+        "merge",
+        "union"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { UniteSquare } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { UniteSquare } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "upload",
+      "component": "Upload",
+      "codepoint": 58558,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "archival",
+        "archived",
+        "archiving",
+        "disk",
+        "hard drive",
+        "saved",
+        "saving",
+        "uploaded",
+        "uploading"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1.4,
+      "clientImport": "import { Upload } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Upload } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "upload-simple",
+      "component": "UploadSimple",
+      "codepoint": 58560,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "*updated*",
+        "archival",
+        "archived",
+        "archiving",
+        "disk",
+        "hard drive",
+        "saved",
+        "saving",
+        "uploaded",
+        "uploading"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { UploadSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { UploadSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "usb",
+      "component": "Usb",
+      "codepoint": 59734,
+      "categories": [
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "device",
+        "peripheral",
+        "plug",
+        "port",
+        "serial"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Usb } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Usb } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "user",
+      "component": "User",
+      "codepoint": 58562,
+      "categories": [
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "account",
+        "contact",
+        "login",
+        "person",
+        "profile",
+        "users"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { User } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { User } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "user-check",
+      "component": "UserCheck",
+      "codepoint": 60154,
+      "categories": [
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "*new*",
+        "account",
+        "contact",
+        "login",
+        "person",
+        "profile",
+        "users",
+        "verified"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { UserCheck } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { UserCheck } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "user-circle",
+      "component": "UserCircle",
+      "codepoint": 58564,
+      "categories": [
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "account",
+        "contact",
+        "login",
+        "person",
+        "profile",
+        "users"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { UserCircle } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { UserCircle } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "user-circle-check",
+      "component": "UserCircleCheck",
+      "codepoint": 60472,
+      "categories": [
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "*new*",
+        "account",
+        "contact",
+        "login",
+        "person",
+        "profile",
+        "users",
+        "verified"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { UserCircleCheck } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { UserCircleCheck } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "user-circle-dashed",
+      "component": "UserCircleDashed",
+      "codepoint": 60470,
+      "categories": [
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "*new*",
+        "account",
+        "contact",
+        "login",
+        "missing",
+        "pending",
+        "person",
+        "profile",
+        "removed",
+        "users"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { UserCircleDashed } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { UserCircleDashed } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "user-circle-gear",
+      "component": "UserCircleGear",
+      "codepoint": 58566,
+      "categories": [
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "account",
+        "contact",
+        "person",
+        "preferences",
+        "profile",
+        "settings",
+        "users"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { UserCircleGear } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { UserCircleGear } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "user-circle-minus",
+      "component": "UserCircleMinus",
+      "codepoint": 58568,
+      "categories": [
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "-",
+        "account",
+        "contact",
+        "delete",
+        "person",
+        "profile",
+        "remove",
+        "users"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { UserCircleMinus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { UserCircleMinus } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "user-circle-plus",
+      "component": "UserCirclePlus",
+      "codepoint": 58570,
+      "categories": [
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "+",
+        "account",
+        "add",
+        "contact",
+        "create",
+        "person",
+        "profile",
+        "users"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { UserCirclePlus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { UserCirclePlus } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "user-focus",
+      "component": "UserFocus",
+      "codepoint": 59132,
+      "categories": [
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "account",
+        "autofocus",
+        "biometrics",
+        "facial recognition",
+        "identification",
+        "person",
+        "profile"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { UserFocus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { UserFocus } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "user-gear",
+      "component": "UserGear",
+      "codepoint": 58572,
+      "categories": [
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "account",
+        "contact",
+        "person",
+        "preferences",
+        "profile",
+        "settings",
+        "users"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { UserGear } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { UserGear } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "user-list",
+      "component": "UserList",
+      "codepoint": 59196,
+      "categories": [
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "accounts",
+        "address book",
+        "members",
+        "person",
+        "profiles",
+        "users"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { UserList } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { UserList } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "user-minus",
+      "component": "UserMinus",
+      "codepoint": 58574,
+      "categories": [
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "-",
+        "account",
+        "contact",
+        "delete",
+        "person",
+        "profile",
+        "remove",
+        "users"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { UserMinus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { UserMinus } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "user-plus",
+      "component": "UserPlus",
+      "codepoint": 58576,
+      "categories": [
+        "people"
+      ],
+      "figmaCategory": "people",
