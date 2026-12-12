@@ -24158,3 +24158,1443 @@
         "*new*",
         "?",
         "help",
+        "information",
+        "punctuation",
+        "questions",
+        "support",
+        "symbol"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { QuestionMark } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { QuestionMark } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "queue",
+      "component": "Queue",
+      "codepoint": 59052,
+      "categories": [
+        "media",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "*updated*",
+        "audio",
+        "music",
+        "playlist"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 2.1,
+      "clientImport": "import { Queue } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Queue } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "quotes",
+      "component": "Quotes",
+      "codepoint": 58976,
+      "categories": [
+        "communications",
+        "editor",
+        "media"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "books",
+        "double-quotes",
+        "quoations",
+        "quotation marks",
+        "writing"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { Quotes } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Quotes } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "rabbit",
+      "component": "Rabbit",
+      "codepoint": 60098,
+      "categories": [
+        "nature"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "*new*",
+        "animal",
+        "fast",
+        "hare"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Rabbit } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Rabbit } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "racquet",
+      "component": "Racquet",
+      "codepoint": 60930,
+      "categories": [
+        "games",
+        "health & wellness",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "*new*",
+        "pickleball",
+        "sports",
+        "squash",
+        "tennis"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Racquet } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Racquet } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "radical",
+      "component": "Radical",
+      "codepoint": 58346,
+      "categories": [
+        "finances",
+        "technology & development"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "arithmetic",
+        "calculator",
+        "mathematics",
+        "radicand",
+        "radix",
+        "square root",
+        "squareroot",
+        "√"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Radical } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Radical } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "radio",
+      "component": "Radio",
+      "codepoint": 59262,
+      "categories": [
+        "communications",
+        "media",
+        "objects"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "am",
+        "broadcast",
+        "fm",
+        "receiver",
+        "transmitter",
+        "xm"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { Radio } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Radio } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "radio-button",
+      "component": "RadioButton",
+      "codepoint": 60168,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "checkbox",
+        "checked",
+        "input"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { RadioButton } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { RadioButton } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "radioactive",
+      "component": "Radioactive",
+      "codepoint": 59868,
+      "categories": [
+        "health & wellness",
+        "nature"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "atomic",
+        "danger",
+        "nuclear",
+        "radiation",
+        "warning"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Radioactive } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Radioactive } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "rainbow",
+      "component": "Rainbow",
+      "codepoint": 58776,
+      "categories": [
+        "weather"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "arc",
+        "leprechaun",
+        "lgbtq+",
+        "meteorology",
+        "pride",
+        "rainstorm"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { Rainbow } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Rainbow } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "rainbow-cloud",
+      "component": "RainbowCloud",
+      "codepoint": 58778,
+      "categories": [
+        "weather"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "cloudy",
+        "leprechaun",
+        "lgbtq+",
+        "meteorology",
+        "partly cloudy",
+        "partly sunny",
+        "pride",
+        "rainstorm"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { RainbowCloud } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { RainbowCloud } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "ranking",
+      "component": "Ranking",
+      "codepoint": 60770,
+      "categories": [
+        "games",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "*new*",
+        "leaderboard",
+        "medal",
+        "rank",
+        "sports",
+        "winner"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Ranking } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Ranking } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "read-cv-logo",
+      "component": "ReadCvLogo",
+      "codepoint": 60684,
+      "categories": [
+        "brands"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "jobs",
+        "logos",
+        "resume"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { ReadCvLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ReadCvLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "receipt",
+      "component": "Receipt",
+      "codepoint": 58348,
+      "categories": [
+        "commerce",
+        "finances"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "clipping",
+        "expense",
+        "money",
+        "purchase"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Receipt } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Receipt } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "receipt-x",
+      "component": "ReceiptX",
+      "codepoint": 60736,
+      "categories": [
+        "commerce",
+        "finances"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "cancel",
+        "clipping",
+        "expense",
+        "money",
+        "purchase"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { ReceiptX } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ReceiptX } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "record",
+      "component": "Record",
+      "codepoint": 58350,
+      "categories": [
+        "media",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "audio",
+        "music",
+        "recorder",
+        "recording",
+        "voice memo"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Record } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Record } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "rectangle",
+      "component": "Rectangle",
+      "codepoint": 58352,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "4",
+        "box",
+        "polygons",
+        "shapes"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Rectangle } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Rectangle } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "rectangle-dashed",
+      "component": "RectangleDashed",
+      "codepoint": 58354,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "*new*",
+        "4",
+        "box",
+        "missing",
+        "polygons",
+        "shapes"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { RectangleDashed } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { RectangleDashed } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "recycle",
+      "component": "Recycle",
+      "codepoint": 59226,
+      "categories": [
+        "arrows",
+        "nature"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "environmental",
+        "green",
+        "recycling",
+        "trash"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { Recycle } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Recycle } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "reddit-logo",
+      "component": "RedditLogo",
+      "codepoint": 58780,
+      "categories": [
+        "brands",
+        "communications"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "logos",
+        "snoo",
+        "social media",
+        "subreddit"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { RedditLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { RedditLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "repeat",
+      "component": "Repeat",
+      "codepoint": 58358,
+      "categories": [
+        "media",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "audio",
+        "music",
+        "recycle"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Repeat } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Repeat } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "repeat-once",
+      "component": "RepeatOnce",
+      "codepoint": 58360,
+      "categories": [
+        "media",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "audio",
+        "music",
+        "recycle"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { RepeatOnce } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { RepeatOnce } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "replit-logo",
+      "component": "ReplitLogo",
+      "codepoint": 60298,
+      "categories": [
+        "brands",
+        "technology & development"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "*new*",
+        "coding",
+        "editor",
+        "ide",
+        "logos"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ReplitLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ReplitLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "resize",
+      "component": "Resize",
+      "codepoint": 60782,
+      "categories": [
+        "design",
+        "editor"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "*new*",
+        "expand",
+        "grow",
+        "maximize"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Resize } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Resize } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "rewind",
+      "component": "Rewind",
+      "codepoint": 59048,
+      "categories": [
+        "media",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "audio",
+        "back",
+        "backwards",
+        "music",
+        "reverse",
+        "scan",
+        "scrub",
+        "seek",
+        "skip"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { Rewind } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Rewind } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "rewind-circle",
+      "component": "RewindCircle",
+      "codepoint": 58362,
+      "categories": [
+        "media",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "audio",
+        "back",
+        "backwards",
+        "music",
+        "reverse",
+        "scan",
+        "scrub",
+        "seek",
+        "skip"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { RewindCircle } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { RewindCircle } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "road-horizon",
+      "component": "RoadHorizon",
+      "codepoint": 59448,
+      "categories": [
+        "maps & travel"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "drive",
+        "highway",
+        "road",
+        "transportation",
+        "travel",
+        "trip"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { RoadHorizon } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { RoadHorizon } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "robot",
+      "component": "Robot",
+      "codepoint": 59234,
+      "categories": [
+        "objects",
+        "technology & development"
+      ],
+      "figmaCategory": "technology & development",
+      "tags": [
+        "ai",
+        "artificial intelligence",
+        "automaton"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { Robot } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Robot } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "rocket",
+      "component": "Rocket",
+      "codepoint": 58364,
+      "categories": [
+        "maps & travel",
+        "objects",
+        "technology & development"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "deployment",
+        "launch",
+        "rocketship",
+        "spaceship"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Rocket } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Rocket } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "rocket-launch",
+      "component": "RocketLaunch",
+      "codepoint": 58366,
+      "categories": [
+        "maps & travel",
+        "objects",
+        "technology & development"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "*updated*",
+        "blastoff",
+        "deployment",
+        "flying",
+        "rocketship",
+        "spaceship"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { RocketLaunch } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { RocketLaunch } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "rows",
+      "component": "Rows",
+      "codepoint": 58786,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "2",
+        "box",
+        "cards",
+        "list",
+        "polygons",
+        "shapes",
+        "stack",
+        "table"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { Rows } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Rows } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "rows-plus-bottom",
+      "component": "RowsPlusBottom",
+      "codepoint": 58782,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "*new*",
+        "2",
+        "box",
+        "cards",
+        "insert",
+        "list",
+        "polygons",
+        "prepend",
+        "shapes",
+        "stack",
+        "table"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { RowsPlusBottom } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { RowsPlusBottom } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "rows-plus-top",
+      "component": "RowsPlusTop",
+      "codepoint": 58784,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "*new*",
+        "2",
+        "box",
+        "cards",
+        "insert",
+        "list",
+        "polygons",
+        "prepend",
+        "shapes",
+        "stack",
+        "table"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { RowsPlusTop } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { RowsPlusTop } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "rss",
+      "component": "Rss",
+      "codepoint": 58368,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "aggregator",
+        "broadcast",
+        "news",
+        "radio",
+        "web feed"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Rss } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Rss } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "rss-simple",
+      "component": "RssSimple",
+      "codepoint": 58370,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "aggregator",
+        "broadcast",
+        "news",
+        "radio",
+        "web feed"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { RssSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { RssSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "rug",
+      "component": "Rug",
+      "codepoint": 59930,
+      "categories": [
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*updated*",
+        "carpet",
+        "tapestry"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 2.1,
+      "clientImport": "import { Rug } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Rug } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "ruler",
+      "component": "Ruler",
+      "codepoint": 59064,
+      "categories": [
+        "design",
+        "editor",
+        "objects"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "distance",
+        "measure",
+        "scale"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.4,
+      "clientImport": "import { Ruler } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Ruler } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "sailboat",
+      "component": "Sailboat",
+      "codepoint": 59274,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "*new*",
+        "locations",
+        "places",
+        "sailing",
+        "ship",
+        "sports",
+        "transportation",
+        "vehicles"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Sailboat } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Sailboat } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "scales",
+      "component": "Scales",
+      "codepoint": 59216,
+      "categories": [
+        "commerce",
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "balance",
+        "government",
+        "justice",
+        "law",
+        "measure"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { Scales } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Scales } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "scan",
+      "component": "Scan",
+      "codepoint": 60342,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "barcode",
+        "products",
+        "scanner",
+        "shopping",
+        "upc"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Scan } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Scan } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "scan-smiley",
+      "component": "ScanSmiley",
+      "codepoint": 60340,
+      "categories": [
+        "people",
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "*new*",
+        "face unlock",
+        "facial recognition",
+        "scanner"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ScanSmiley } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ScanSmiley } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "scissors",
+      "component": "Scissors",
+      "codepoint": 60128,
+      "categories": [
+        "design",
+        "editor",
+        "office",
+        "system"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "*updated*",
+        "clipboard",
+        "cut",
+        "snip"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Scissors } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Scissors } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "scooter",
+      "component": "Scooter",
+      "codepoint": 59424,
+      "categories": [
+        "health & wellness",
+        "maps & travel"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "transit",
+        "transportation",
+        "travel",
+        "vehicles"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Scooter } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Scooter } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "screencast",
+      "component": "Screencast",
+      "codepoint": 58372,
+      "categories": [
+        "media",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "airplay",
+        "apple",
+        "screen share",
+        "screencasting",
+        "television",
+        "tv"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Screencast } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Screencast } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "screwdriver",
+      "component": "Screwdriver",
+      "codepoint": 59502,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "construction",
+        "drill",
+        "flathead",
+        "tools"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Screwdriver } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Screwdriver } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "scribble",
+      "component": "Scribble",
+      "codepoint": 59398,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "*new*",
+        "doodles",
+        "drawing",
+        "sign",
+        "signature",
+        "squiggle"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Scribble } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Scribble } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "scribble-loop",
+      "component": "ScribbleLoop",
+      "codepoint": 58978,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "doodles",
+        "drawing",
+        "sign",
+        "signature"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { ScribbleLoop } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ScribbleLoop } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "scroll",
+      "component": "Scroll",
+      "codepoint": 60282,
+      "categories": [
+        "games",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "*updated*",
+        "fantasy",
+        "paper",
+        "parchment",
+        "script",
+        "spell"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 2.1,
+      "clientImport": "import { Scroll } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Scroll } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "seal",
+      "component": "Seal",
+      "codepoint": 58884,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "badge",
+        "circle-wavy",
+        "polygons",
+        "shapes",
+        "verification",
+        "verified"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { Seal } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Seal } from \"@phosphor-icons/react/ssr\"",
+      "alias": {
+        "name": "circle-wavy",
+        "component": "CircleWavy"
+      }
+    },
+    {
+      "name": "seal-check",
+      "component": "SealCheck",
+      "codepoint": 58886,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "badge",
+        "circle-wavy",
+        "polygons",
+        "shapes",
+        "verification",
+        "verified"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { SealCheck } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { SealCheck } from \"@phosphor-icons/react/ssr\"",
+      "alias": {
+        "name": "circle-wavy-check",
+        "component": "CircleWavyCheck"
+      }
+    },
+    {
+      "name": "seal-percent",
+      "component": "SealPercent",
+      "codepoint": 58890,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "*new*",
+        "badge",
+        "circle-wavy",
+        "discount",
+        "polygons",
+        "sale",
+        "shapes"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { SealPercent } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { SealPercent } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "seal-question",
+      "component": "SealQuestion",
+      "codepoint": 58888,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "badge",
+        "circle-wavy",
+        "polygons",
+        "shapes",
+        "unverified",
+        "verification"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { SealQuestion } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { SealQuestion } from \"@phosphor-icons/react/ssr\"",
+      "alias": {
+        "name": "circle-wavy-question",
+        "component": "CircleWavyQuestion"
+      }
+    },
+    {
+      "name": "seal-warning",
+      "component": "SealWarning",
+      "codepoint": 58892,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "badge",
+        "circle-wavy",
+        "errors",
+        "polygons",
+        "shapes",
+        "unverified",
+        "verification"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { SealWarning } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { SealWarning } from \"@phosphor-icons/react/ssr\"",
+      "alias": {
+        "name": "circle-wavy-warning",
+        "component": "CircleWavyWarning"
+      }
+    },
+    {
+      "name": "seat",
+      "component": "Seat",
+      "codepoint": 60302,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "*new*",
+        "airplane seat",
+        "car seat",
+        "chair",
+        "transit",
+        "transportation",
+        "traveling"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Seat } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Seat } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "seatbelt",
+      "component": "Seatbelt",
+      "codepoint": 60926,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "safety",
+        "vehicles"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Seatbelt } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Seatbelt } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "security-camera",
+      "component": "SecurityCamera",
+      "codepoint": 60580,
+      "categories": [
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "*new*",
+        "cctv",
+        "monitor",
+        "motion detector",
+        "safety",
+        "surveillance",
+        "video"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { SecurityCamera } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { SecurityCamera } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "selection",
+      "component": "Selection",
+      "codepoint": 59034,
+      "categories": [
+        "design",
+        "editor"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "marquis",
+        "select",
+        "square dashed"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { Selection } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Selection } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "selection-all",
+      "component": "SelectionAll",
+      "codepoint": 59206,
+      "categories": [
+        "design",
+        "editor"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "marquis",
+        "select all"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { SelectionAll } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { SelectionAll } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "selection-background",
+      "component": "SelectionBackground",
+      "codepoint": 60152,
+      "categories": [
+        "design",
+        "editor"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "marquis"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { SelectionBackground } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { SelectionBackground } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "selection-foreground",
+      "component": "SelectionForeground",
+      "codepoint": 60150,
+      "categories": [
+        "design",
+        "editor"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "marquis"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { SelectionForeground } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { SelectionForeground } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "selection-inverse",
+      "component": "SelectionInverse",
+      "codepoint": 59204,
+      "categories": [
+        "design",
+        "editor"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "invert",
+        "marquis"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { SelectionInverse } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { SelectionInverse } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "selection-plus",
+      "component": "SelectionPlus",
+      "codepoint": 59036,
+      "categories": [
+        "design",
+        "editor"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "add",
+        "marquis"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { SelectionPlus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { SelectionPlus } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "selection-slash",
+      "component": "SelectionSlash",
+      "codepoint": 59038,
+      "categories": [
+        "design",
+        "editor"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "marquis",
+        "unselect"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { SelectionSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { SelectionSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "shapes",
+      "component": "Shapes",
+      "codepoint": 60510,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "circle",
+        "geometry",
+        "square",
+        "triangle"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Shapes } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Shapes } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "share",
+      "component": "Share",
+      "codepoint": 58374,
+      "categories": [
+        "communications",
+        "system"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "arrows",
+        "export",
+        "send to"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Share } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Share } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "share-fat",
+      "component": "ShareFat",
+      "codepoint": 60754,
+      "categories": [
+        "arrows",
+        "communications",
+        "system"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "export",
+        "send to"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { ShareFat } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ShareFat } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "share-network",
+      "component": "ShareNetwork",
+      "codepoint": 58376,
+      "categories": [
+        "communications",
+        "system"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "export",
+        "send to"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { ShareNetwork } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ShareNetwork } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "shield",
+      "component": "Shield",
+      "codepoint": 58378,
+      "categories": [
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "authenticated",
+        "authentication",
+        "badge",
+        "defended",
+        "defense",
+        "encrypted",
+        "encryption",
+        "guarded",
+        "locked",
+        "secured",
+        "security"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Shield } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Shield } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "shield-check",
+      "component": "ShieldCheck",
+      "codepoint": 58380,
+      "categories": [
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "authenticated",
+        "authentication",
+        "badge",
+        "defense",
+        "encrypted",
+        "encryption",
+        "guarded",
+        "locked",
+        "security"
+      ],
