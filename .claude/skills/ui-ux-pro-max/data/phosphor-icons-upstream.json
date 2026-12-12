@@ -18558,3 +18558,1443 @@
       "ssrImport": "import { LockKeyOpen } from \"@phosphor-icons/react/ssr\""
     },
     {
+      "name": "lock-laminated",
+      "component": "LockLaminated",
+      "codepoint": 58114,
+      "categories": [
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "authenticated",
+        "authentication",
+        "encrypted",
+        "encryption",
+        "locked",
+        "login",
+        "padlock",
+        "privacy",
+        "private",
+        "secured",
+        "security"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { LockLaminated } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { LockLaminated } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "lock-laminated-open",
+      "component": "LockLaminatedOpen",
+      "codepoint": 58116,
+      "categories": [
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "authentication",
+        "encryption",
+        "login",
+        "padlock",
+        "privacy",
+        "private",
+        "security",
+        "unauthenticated",
+        "unencrypted",
+        "unlocked",
+        "unsecured"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { LockLaminatedOpen } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { LockLaminatedOpen } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "lock-open",
+      "component": "LockOpen",
+      "codepoint": 58118,
+      "categories": [
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "authentication",
+        "encryption",
+        "login",
+        "padlock",
+        "privacy",
+        "security",
+        "unauthenticated",
+        "unencrypted",
+        "unlocked",
+        "unsecured"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { LockOpen } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { LockOpen } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "lock-simple",
+      "component": "LockSimple",
+      "codepoint": 58120,
+      "categories": [
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "authenticated",
+        "authentication",
+        "encrypted",
+        "encryption",
+        "locked",
+        "login",
+        "padlock",
+        "privacy",
+        "private",
+        "secured",
+        "security"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { LockSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { LockSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "lock-simple-open",
+      "component": "LockSimpleOpen",
+      "codepoint": 58122,
+      "categories": [
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "authentication",
+        "encryption",
+        "login",
+        "padlock",
+        "privacy",
+        "private",
+        "security",
+        "unauthenticated",
+        "unencrypted",
+        "unlocked",
+        "unsecured"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { LockSimpleOpen } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { LockSimpleOpen } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "lockers",
+      "component": "Lockers",
+      "codepoint": 60600,
+      "categories": [
+        "maps & travel"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "gym",
+        "locker room",
+        "storage"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Lockers } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Lockers } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "log",
+      "component": "Log",
+      "codepoint": 60802,
+      "categories": [
+        "nature"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "*new*",
+        "branch",
+        "stick",
+        "stump",
+        "tree"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Log } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Log } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "magic-wand",
+      "component": "MagicWand",
+      "codepoint": 59062,
+      "categories": [
+        "design",
+        "games",
+        "objects"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "games",
+        "selection",
+        "wizard"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { MagicWand } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MagicWand } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "magnet",
+      "component": "Magnet",
+      "codepoint": 59008,
+      "categories": [
+        "objects",
+        "technology & development"
+      ],
+      "figmaCategory": "technology & development",
+      "tags": [
+        "magnetism",
+        "physics",
+        "science"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { Magnet } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Magnet } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "magnet-straight",
+      "component": "MagnetStraight",
+      "codepoint": 59010,
+      "categories": [
+        "objects",
+        "technology & development"
+      ],
+      "figmaCategory": "technology & development",
+      "tags": [
+        "magnetism",
+        "physics",
+        "science"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { MagnetStraight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MagnetStraight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "magnifying-glass",
+      "component": "MagnifyingGlass",
+      "codepoint": 58124,
+      "categories": [
+        "editor",
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "find",
+        "inspect",
+        "locate",
+        "query",
+        "search"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { MagnifyingGlass } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MagnifyingGlass } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "magnifying-glass-minus",
+      "component": "MagnifyingGlassMinus",
+      "codepoint": 58126,
+      "categories": [
+        "editor",
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "-",
+        "find",
+        "inspect",
+        "locate",
+        "query",
+        "search",
+        "zoom out"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { MagnifyingGlassMinus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MagnifyingGlassMinus } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "magnifying-glass-plus",
+      "component": "MagnifyingGlassPlus",
+      "codepoint": 58128,
+      "categories": [
+        "editor",
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "+",
+        "find",
+        "inspect",
+        "locate",
+        "query",
+        "search",
+        "zoom in"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { MagnifyingGlassPlus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MagnifyingGlassPlus } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "mailbox",
+      "component": "Mailbox",
+      "codepoint": 60446,
+      "categories": [
+        "communications",
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "*new*",
+        "email",
+        "letters",
+        "messaging",
+        "post"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Mailbox } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Mailbox } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "map-pin",
+      "component": "MapPin",
+      "codepoint": 58134,
+      "categories": [
+        "maps & travel"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "locations",
+        "maps",
+        "markers",
+        "pins",
+        "places",
+        "poi",
+        "point of interest"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { MapPin } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MapPin } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "map-pin-area",
+      "component": "MapPinArea",
+      "codepoint": 60986,
+      "categories": [
+        "maps & travel"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "*new*",
+        "locations",
+        "maps",
+        "markers",
+        "pins",
+        "places",
+        "poi",
+        "point of interest"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { MapPinArea } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MapPinArea } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "map-pin-line",
+      "component": "MapPinLine",
+      "codepoint": 58136,
+      "categories": [
+        "maps & travel"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "locations",
+        "maps",
+        "markers",
+        "pins",
+        "places",
+        "poi",
+        "point of interest"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { MapPinLine } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MapPinLine } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "map-pin-plus",
+      "component": "MapPinPlus",
+      "codepoint": 58132,
+      "categories": [
+        "maps & travel"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "*new*",
+        "add",
+        "locations",
+        "maps",
+        "markers",
+        "pins",
+        "places",
+        "point of interest"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { MapPinPlus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MapPinPlus } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "map-pin-simple",
+      "component": "MapPinSimple",
+      "codepoint": 60990,
+      "categories": [
+        "maps & travel"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "*new*",
+        "locations",
+        "maps",
+        "markers",
+        "pins",
+        "places",
+        "poi",
+        "point of interest"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { MapPinSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MapPinSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "map-pin-simple-area",
+      "component": "MapPinSimpleArea",
+      "codepoint": 60988,
+      "categories": [
+        "maps & travel"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "*new*",
+        "locations",
+        "maps",
+        "markers",
+        "pins",
+        "places",
+        "poi",
+        "point of interest"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { MapPinSimpleArea } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MapPinSimpleArea } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "map-pin-simple-line",
+      "component": "MapPinSimpleLine",
+      "codepoint": 60984,
+      "categories": [
+        "maps & travel"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "*new*",
+        "locations",
+        "maps",
+        "markers",
+        "pins",
+        "places",
+        "poi",
+        "point of interest"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { MapPinSimpleLine } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MapPinSimpleLine } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "map-trifold",
+      "component": "MapTrifold",
+      "codepoint": 58138,
+      "categories": [
+        "maps & travel"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "cartography",
+        "geography",
+        "locations",
+        "maps",
+        "places"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2,
+      "clientImport": "import { MapTrifold } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MapTrifold } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "markdown-logo",
+      "component": "MarkdownLogo",
+      "codepoint": 58632,
+      "categories": [
+        "brands",
+        "media",
+        "office",
+        "technology & development"
+      ],
+      "figmaCategory": "technology & development",
+      "tags": [
+        "*new*",
+        ".md",
+        "editor",
+        "markup"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { MarkdownLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MarkdownLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "marker-circle",
+      "component": "MarkerCircle",
+      "codepoint": 58944,
+      "categories": [
+        "design",
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "drawing",
+        "editing",
+        "write",
+        "writing"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { MarkerCircle } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MarkerCircle } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "martini",
+      "component": "Martini",
+      "codepoint": 58140,
+      "categories": [
+        "commerce",
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "bars",
+        "beverages",
+        "cocktails",
+        "dining",
+        "drinks",
+        "food",
+        "glass",
+        "locations",
+        "places",
+        "restaurants"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Martini } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Martini } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "mask-happy",
+      "component": "MaskHappy",
+      "codepoint": 59892,
+      "categories": [
+        "communications",
+        "games"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "costume",
+        "smile",
+        "smiling",
+        "thalia",
+        "theater"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { MaskHappy } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MaskHappy } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "mask-sad",
+      "component": "MaskSad",
+      "codepoint": 60318,
+      "categories": [
+        "communications",
+        "games"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "costume",
+        "cry",
+        "crying",
+        "melpomene",
+        "theater"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { MaskSad } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MaskSad } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "mastodon-logo",
+      "component": "MastodonLogo",
+      "codepoint": 60776,
+      "categories": [
+        "brands",
+        "communications"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "*new*",
+        "decentralized",
+        "fediverse",
+        "social media"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { MastodonLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MastodonLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "math-operations",
+      "component": "MathOperations",
+      "codepoint": 58142,
+      "categories": [
+        "finances",
+        "technology & development"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "+",
+        "-",
+        "=",
+        "addition",
+        "arithmetic",
+        "calculator",
+        "difference",
+        "divide",
+        "dividend",
+        "division",
+        "divisor",
+        "equality",
+        "equals",
+        "mathematics",
+        "multiplication",
+        "multiply",
+        "product",
+        "quotient",
+        "subtraction",
+        "sum",
+        "±",
+        "×",
+        "÷"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { MathOperations } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MathOperations } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "matrix-logo",
+      "component": "MatrixLogo",
+      "codepoint": 60772,
+      "categories": [
+        "brands",
+        "communications"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "*new*",
+        "brands",
+        "logos",
+        "matrix protocol"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { MatrixLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MatrixLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "medal",
+      "component": "Medal",
+      "codepoint": 58144,
+      "categories": [
+        "games",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "awards",
+        "ribbons",
+        "rosette",
+        "victory",
+        "winning"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Medal } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Medal } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "medal-military",
+      "component": "MedalMilitary",
+      "codepoint": 60668,
+      "categories": [
+        "games",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "awards",
+        "military",
+        "ribbons",
+        "victory",
+        "winning"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { MedalMilitary } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MedalMilitary } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "medium-logo",
+      "component": "MediumLogo",
+      "codepoint": 58146,
+      "categories": [
+        "brands"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "logos",
+        "news",
+        "reading",
+        "social media",
+        "writing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { MediumLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MediumLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "megaphone",
+      "component": "Megaphone",
+      "codepoint": 58148,
+      "categories": [
+        "communications",
+        "objects"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "announcements",
+        "broadcast",
+        "bullhorn",
+        "loudspeaker"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Megaphone } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Megaphone } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "megaphone-simple",
+      "component": "MegaphoneSimple",
+      "codepoint": 58946,
+      "categories": [
+        "communications",
+        "objects"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "announcements",
+        "broadcast",
+        "bullhorn",
+        "loudspeaker"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { MegaphoneSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MegaphoneSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "member-of",
+      "component": "MemberOf",
+      "codepoint": 60866,
+      "categories": [
+        "finances",
+        "technology & development"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "*new*",
+        "arithmetic",
+        "calculator",
+        "is element of",
+        "mathematics",
+        "member",
+        "set",
+        "∈"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { MemberOf } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MemberOf } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "memory",
+      "component": "Memory",
+      "codepoint": 59844,
+      "categories": [
+        "technology & development"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "*new*",
+        "circuit",
+        "computer",
+        "electronics",
+        "microchip",
+        "ram"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Memory } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Memory } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "messenger-logo",
+      "component": "MessengerLogo",
+      "codepoint": 59096,
+      "categories": [
+        "brands",
+        "communications"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "facebook",
+        "logos",
+        "social media"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { MessengerLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MessengerLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "meta-logo",
+      "component": "MetaLogo",
+      "codepoint": 60674,
+      "categories": [
+        "brands"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "*updated*",
+        "facebook",
+        "logos",
+        "social media"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2.1,
+      "clientImport": "import { MetaLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MetaLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "meteor",
+      "component": "Meteor",
+      "codepoint": 59834,
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "*new*",
+        "asteroid",
+        "astronomy",
+        "fireball"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Meteor } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Meteor } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "metronome",
+      "component": "Metronome",
+      "codepoint": 60558,
+      "categories": [
+        "media",
+        "objects"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "beat",
+        "bpm",
+        "music",
+        "tempo"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Metronome } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Metronome } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "microphone",
+      "component": "Microphone",
+      "codepoint": 58150,
+      "categories": [
+        "communications",
+        "media",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "audio",
+        "music",
+        "podcast",
+        "recording",
+        "sound",
+        "studio"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Microphone } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Microphone } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "microphone-slash",
+      "component": "MicrophoneSlash",
+      "codepoint": 58152,
+      "categories": [
+        "communications",
+        "media",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "audio",
+        "disabled",
+        "music",
+        "muted",
+        "podcast",
+        "recording",
+        "sound",
+        "studio"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { MicrophoneSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MicrophoneSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "microphone-stage",
+      "component": "MicrophoneStage",
+      "codepoint": 59228,
+      "categories": [
+        "communications",
+        "media",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "audio",
+        "concert",
+        "music",
+        "performance",
+        "recording",
+        "sound"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { MicrophoneStage } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MicrophoneStage } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "microscope",
+      "component": "Microscope",
+      "codepoint": 60538,
+      "categories": [
+        "health & wellness",
+        "nature",
+        "objects",
+        "technology & development"
+      ],
+      "figmaCategory": "health & wellness",
+      "tags": [
+        "*new*",
+        "biology",
+        "experiment",
+        "magnify",
+        "science"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Microscope } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Microscope } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "microsoft-excel-logo",
+      "component": "MicrosoftExcelLogo",
+      "codepoint": 60268,
+      "categories": [
+        "brands",
+        "office"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "spreadsheets",
+        "tables",
+        "tabular"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { MicrosoftExcelLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MicrosoftExcelLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "microsoft-outlook-logo",
+      "component": "MicrosoftOutlookLogo",
+      "codepoint": 60272,
+      "categories": [
+        "brands",
+        "communications",
+        "office"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "email",
+        "logos"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { MicrosoftOutlookLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MicrosoftOutlookLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "microsoft-powerpoint-logo",
+      "component": "MicrosoftPowerpointLogo",
+      "codepoint": 60110,
+      "categories": [
+        "brands",
+        "office"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "presentation",
+        "slides",
+        "slideshow"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { MicrosoftPowerpointLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MicrosoftPowerpointLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "microsoft-teams-logo",
+      "component": "MicrosoftTeamsLogo",
+      "codepoint": 60262,
+      "categories": [
+        "brands",
+        "communications"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "chat",
+        "video conference"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { MicrosoftTeamsLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MicrosoftTeamsLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "microsoft-word-logo",
+      "component": "MicrosoftWordLogo",
+      "codepoint": 60266,
+      "categories": [
+        "brands",
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "doc",
+        "documents",
+        "docx",
+        "word processor"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { MicrosoftWordLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MicrosoftWordLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "minus",
+      "component": "Minus",
+      "codepoint": 58154,
+      "categories": [
+        "finances",
+        "system",
+        "technology & development"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "-",
+        "arithmetic",
+        "calculator",
+        "difference",
+        "divider",
+        "horizontal",
+        "line",
+        "mathematics",
+        "subtraction"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Minus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Minus } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "minus-circle",
+      "component": "MinusCircle",
+      "codepoint": 58156,
+      "categories": [
+        "finances",
+        "system",
+        "technology & development"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "-",
+        "arithmetic",
+        "calculator",
+        "difference",
+        "mathematics",
+        "round",
+        "subtraction"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { MinusCircle } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MinusCircle } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "minus-square",
+      "component": "MinusSquare",
+      "codepoint": 60748,
+      "categories": [
+        "finances",
+        "system"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "-",
+        "arithmetic",
+        "calculator",
+        "difference",
+        "mathematics",
+        "subtraction"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { MinusSquare } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MinusSquare } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "money",
+      "component": "Money",
+      "codepoint": 58760,
+      "categories": [
+        "commerce",
+        "finances"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "cash",
+        "dollars",
+        "paper bills",
+        "paying",
+        "payment",
+        "purchase"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 2,
+      "clientImport": "import { Money } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Money } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "money-wavy",
+      "component": "MoneyWavy",
+      "codepoint": 61032,
+      "categories": [
+        "commerce",
+        "finances"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "cash",
+        "dollars",
+        "paper bills",
+        "paying",
+        "payment",
+        "purchase"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { MoneyWavy } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MoneyWavy } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "monitor",
+      "component": "Monitor",
+      "codepoint": 58158,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "displays",
+        "screen",
+        "television",
+        "tv"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Monitor } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Monitor } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "monitor-arrow-up",
+      "component": "MonitorArrowUp",
+      "codepoint": 58762,
+      "categories": [
+        "media",
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "*new*",
+        "movie",
+        "screen",
+        "screencast",
+        "screenshare",
+        "upload",
+        "video"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { MonitorArrowUp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MonitorArrowUp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "monitor-play",
+      "component": "MonitorPlay",
+      "codepoint": 58764,
+      "categories": [
+        "media",
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "displays",
+        "movie",
+        "screen",
+        "screencast",
+        "television",
+        "tv",
+        "video"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { MonitorPlay } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MonitorPlay } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "moon",
+      "component": "Moon",
+      "codepoint": 58160,
+      "categories": [
+        "nature",
+        "system",
+        "weather"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "astronomy",
+        "clear",
+        "dark mode",
+        "evening",
+        "night",
+        "night mode",
+        "sleep",
+        "snooze",
+        "stargazing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Moon } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Moon } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "moon-stars",
+      "component": "MoonStars",
+      "codepoint": 58766,
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "astronomy",
+        "clear",
+        "constellation",
+        "dark mode",
+        "evening",
+        "night",
+        "night mode",
+        "sleep",
+        "snooze",
+        "stargazing"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { MoonStars } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MoonStars } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "moped",
+      "component": "Moped",
+      "codepoint": 59428,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "scooter",
+        "transportation",
+        "travel",
+        "vehicles",
+        "vespa"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Moped } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Moped } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "moped-front",
+      "component": "MopedFront",
+      "codepoint": 59426,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "scooter",
+        "transportation",
+        "travel",
+        "vehicles",
+        "vespa"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { MopedFront } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MopedFront } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "mosque",
+      "component": "Mosque",
+      "codepoint": 60654,
+      "categories": [
+        "maps & travel"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "islam",
+        "muslim",
+        "religion",
+        "worship"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Mosque } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Mosque } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "motorcycle",
+      "component": "Motorcycle",
+      "codepoint": 59402,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "motorbike",
+        "transportation",
+        "travel",
+        "vehicles"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Motorcycle } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Motorcycle } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "mountains",
+      "component": "Mountains",
+      "codepoint": 59310,
+      "categories": [
+        "maps & travel",
+        "nature"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "*updated*",
+        "adventure",
+        "geology",
+        "hills",
+        "outdoors",
+        "terrain"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 2.1,
+      "clientImport": "import { Mountains } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Mountains } from \"@phosphor-icons/react/ssr\""
+    },
