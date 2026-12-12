@@ -17198,3 +17198,1363 @@
       "name": "intersect-three",
       "component": "IntersectThree",
       "codepoint": 60612,
+      "categories": [
+        "design",
+        "editor",
+        "people"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "gender",
+        "intersection",
+        "join",
+        "pronouns",
+        "venn-diagram"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { IntersectThree } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { IntersectThree } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "intersection",
+      "component": "Intersection",
+      "codepoint": 60858,
+      "categories": [
+        "finances",
+        "technology & development"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "*new*",
+        "arithmetic",
+        "calculator",
+        "intersection",
+        "mathematics",
+        "member",
+        "set",
+        "∩"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Intersection } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Intersection } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "invoice",
+      "component": "Invoice",
+      "codepoint": 60994,
+      "categories": [
+        "commerce",
+        "finances",
+        "office"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "bill",
+        "expense",
+        "receipt"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Invoice } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Invoice } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "island",
+      "component": "Island",
+      "codepoint": 60934,
+      "categories": [
+        "maps & travel",
+        "nature"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "*new*",
+        "beach",
+        "geography",
+        "locations",
+        "ocean",
+        "palm",
+        "places",
+        "trip",
+        "tropical",
+        "vacation"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Island } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Island } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "jar",
+      "component": "Jar",
+      "codepoint": 59360,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "canning",
+        "condiments",
+        "food",
+        "kitchen",
+        "mason jar",
+        "pantry",
+        "preserves"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Jar } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Jar } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "jar-label",
+      "component": "JarLabel",
+      "codepoint": 59360,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "canning",
+        "condiments",
+        "food",
+        "kitchen",
+        "mason jar",
+        "pantry",
+        "preserves"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { JarLabel } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { JarLabel } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "jeep",
+      "component": "Jeep",
+      "codepoint": 58068,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "*updated*",
+        "automobile",
+        "cars",
+        "off-road",
+        "suv",
+        "transit",
+        "transportation",
+        "traveling",
+        "trucks",
+        "vehicles",
+        "wrangler"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Jeep } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Jeep } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "joystick",
+      "component": "Joystick",
+      "codepoint": 59998,
+      "categories": [
+        "games",
+        "media",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "*new*",
+        "arcade game",
+        "atari",
+        "game controller",
+        "gaming",
+        "video games"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Joystick } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Joystick } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "kanban",
+      "component": "Kanban",
+      "codepoint": 60244,
+      "categories": [
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "agile",
+        "lean",
+        "process",
+        "project management",
+        "scheduling",
+        "tasks"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Kanban } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Kanban } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "key",
+      "component": "Key",
+      "codepoint": 58070,
+      "categories": [
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "authenticated",
+        "authentication",
+        "encrypted",
+        "encryption",
+        "locked",
+        "login",
+        "padlock",
+        "secured",
+        "security"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Key } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Key } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "key-return",
+      "component": "KeyReturn",
+      "codepoint": 59266,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "enter",
+        "keyboard"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { KeyReturn } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { KeyReturn } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "keyboard",
+      "component": "Keyboard",
+      "codepoint": 58072,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "input",
+        "keys",
+        "type",
+        "typing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Keyboard } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Keyboard } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "keyhole",
+      "component": "Keyhole",
+      "codepoint": 60024,
+      "categories": [
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "authenticated",
+        "authentication",
+        "encrypted",
+        "encryption",
+        "lock",
+        "locked",
+        "login",
+        "privacy",
+        "private",
+        "secured",
+        "security"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Keyhole } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Keyhole } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "knife",
+      "component": "Knife",
+      "codepoint": 58934,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "dining",
+        "eating",
+        "food",
+        "meal",
+        "restaurants",
+        "tools",
+        "utensils"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { Knife } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Knife } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "ladder",
+      "component": "Ladder",
+      "codepoint": 59876,
+      "categories": [
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "climbing",
+        "stairs",
+        "steps"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Ladder } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Ladder } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "ladder-simple",
+      "component": "LadderSimple",
+      "codepoint": 60454,
+      "categories": [
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "climbing",
+        "stairs",
+        "steps"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { LadderSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { LadderSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "lamp",
+      "component": "Lamp",
+      "codepoint": 58936,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "appliances",
+        "furniture",
+        "light"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { Lamp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Lamp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "lamp-pendant",
+      "component": "LampPendant",
+      "codepoint": 60974,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "appliances",
+        "furniture",
+        "light"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { LampPendant } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { LampPendant } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "laptop",
+      "component": "Laptop",
+      "codepoint": 58758,
+      "categories": [
+        "objects",
+        "technology & development"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "computer",
+        "macbook",
+        "notebook",
+        "pc"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { Laptop } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Laptop } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "lasso",
+      "component": "Lasso",
+      "codepoint": 60870,
+      "categories": [
+        "design",
+        "objects"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "*new*",
+        "cowboy",
+        "loop",
+        "rope",
+        "select",
+        "selection"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Lasso } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Lasso } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "lastfm-logo",
+      "component": "LastfmLogo",
+      "codepoint": 59458,
+      "categories": [
+        "brands",
+        "media"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "*new*",
+        "music",
+        "scrobble",
+        "social media"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { LastfmLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { LastfmLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "layout",
+      "component": "Layout",
+      "codepoint": 59094,
+      "categories": [
+        "design",
+        "editor"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "interface",
+        "sidebar",
+        "ui",
+        "wireframe"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { Layout } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Layout } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "leaf",
+      "component": "Leaf",
+      "codepoint": 58074,
+      "categories": [
+        "nature"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "branches",
+        "environmental",
+        "green",
+        "leaves",
+        "nodes",
+        "plants",
+        "trees"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2,
+      "clientImport": "import { Leaf } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Leaf } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "lectern",
+      "component": "Lectern",
+      "codepoint": 59738,
+      "categories": [
+        "finances",
+        "objects",
+        "office"
+      ],
+      "figmaCategory": "education",
+      "tags": [
+        "*new*",
+        "keynote",
+        "lecture",
+        "podium",
+        "presentation",
+        "pulpit",
+        "speech",
+        "stand"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Lectern } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Lectern } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "lego",
+      "component": "Lego",
+      "codepoint": 59590,
+      "categories": [
+        "games"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "*new*",
+        "blocks",
+        "bricks",
+        "toys"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Lego } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Lego } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "lego-smiley",
+      "component": "LegoSmiley",
+      "codepoint": 59590,
+      "categories": [
+        "communications",
+        "games",
+        "people"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "*new*",
+        "blocks",
+        "bricks",
+        "emoji",
+        "face",
+        "toys"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { LegoSmiley } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { LegoSmiley } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "less-than",
+      "component": "LessThan",
+      "codepoint": 60844,
+      "categories": [
+        "finances",
+        "technology & development"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "*new*",
+        "<",
+        "arithmetic",
+        "calculator",
+        "comparison",
+        "less than",
+        "lt",
+        "mathematics"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { LessThan } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { LessThan } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "less-than-or-equal",
+      "component": "LessThanOrEqual",
+      "codepoint": 60836,
+      "categories": [
+        "finances",
+        "technology & development"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "*new*",
+        "arithmetic",
+        "calculator",
+        "comparison",
+        "less than or equal",
+        "lte",
+        "mathematics",
+        "≤"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { LessThanOrEqual } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { LessThanOrEqual } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "letter-circle-h",
+      "component": "LetterCircleH",
+      "codepoint": 60408,
+      "categories": [
+        "design",
+        "editor",
+        "maps & travel"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "*new*",
+        "character",
+        "glyph",
+        "hospital",
+        "letter"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { LetterCircleH } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { LetterCircleH } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "letter-circle-p",
+      "component": "LetterCircleP",
+      "codepoint": 60424,
+      "categories": [
+        "design",
+        "editor",
+        "maps & travel"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "*new*",
+        "character",
+        "glyph",
+        "letter",
+        "parking lot",
+        "valet",
+        "vehicles"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { LetterCircleP } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { LetterCircleP } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "letter-circle-v",
+      "component": "LetterCircleV",
+      "codepoint": 60436,
+      "categories": [
+        "commerce",
+        "design",
+        "editor"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "*new*",
+        "character",
+        "glyph",
+        "letter",
+        "vegan"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { LetterCircleV } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { LetterCircleV } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "lifebuoy",
+      "component": "Lifebuoy",
+      "codepoint": 58938,
+      "categories": [
+        "health & wellness",
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "health & wellness",
+      "tags": [
+        "boats",
+        "help",
+        "lifebelt",
+        "lifesaver",
+        "nautical",
+        "safety",
+        "ships",
+        "support"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { Lifebuoy } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Lifebuoy } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "lightbulb",
+      "component": "Lightbulb",
+      "codepoint": 58076,
+      "categories": [
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "bulbs",
+        "energy",
+        "flashlight",
+        "idea",
+        "led",
+        "lighting"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Lightbulb } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Lightbulb } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "lightbulb-filament",
+      "component": "LightbulbFilament",
+      "codepoint": 58940,
+      "categories": [
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "bulbs",
+        "energy",
+        "flashlight",
+        "idea",
+        "led",
+        "lighting"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { LightbulbFilament } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { LightbulbFilament } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "lighthouse",
+      "component": "Lighthouse",
+      "codepoint": 59894,
+      "categories": [
+        "maps & travel"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "boats",
+        "buildings",
+        "nautical",
+        "navigation",
+        "safety",
+        "ships"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Lighthouse } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Lighthouse } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "lightning",
+      "component": "Lightning",
+      "codepoint": 58078,
+      "categories": [
+        "system",
+        "weather"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "charged",
+        "charger",
+        "charging",
+        "electricity",
+        "flash",
+        "meteorology",
+        "power",
+        "stormy",
+        "thunderbolt",
+        "thunderstorm"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Lightning } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Lightning } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "lightning-a",
+      "component": "LightningA",
+      "codepoint": 60036,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "auto",
+        "flash"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { LightningA } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { LightningA } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "lightning-slash",
+      "component": "LightningSlash",
+      "codepoint": 58080,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "charged",
+        "charger",
+        "charging",
+        "disabled",
+        "electricity",
+        "flash",
+        "power",
+        "thunderbolt"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { LightningSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { LightningSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "line-segment",
+      "component": "LineSegment",
+      "codepoint": 59090,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "drawing",
+        "path",
+        "pen",
+        "shapes",
+        "vector"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { LineSegment } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { LineSegment } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "line-segments",
+      "component": "LineSegments",
+      "codepoint": 59092,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "drawing",
+        "path",
+        "pen",
+        "shapes",
+        "vector"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { LineSegments } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { LineSegments } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "line-vertical",
+      "component": "LineVertical",
+      "codepoint": 60784,
+      "categories": [
+        "design",
+        "technology & development"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "*new*",
+        "bar",
+        "divider. symbol",
+        "pipe",
+        "|"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { LineVertical } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { LineVertical } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "link",
+      "component": "Link",
+      "codepoint": 58082,
+      "categories": [
+        "communications",
+        "objects"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "*updated*",
+        "anchor",
+        "chained",
+        "chains",
+        "hyperlink",
+        "hypertext"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Link } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Link } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "link-break",
+      "component": "LinkBreak",
+      "codepoint": 58084,
+      "categories": [
+        "communications",
+        "objects"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "anchor",
+        "broken",
+        "chained",
+        "chains",
+        "errors",
+        "hyperlink",
+        "hypertext"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { LinkBreak } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { LinkBreak } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "link-simple",
+      "component": "LinkSimple",
+      "codepoint": 58086,
+      "categories": [
+        "communications",
+        "objects"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "anchor",
+        "chained",
+        "chains",
+        "hyperlink",
+        "hypertext"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { LinkSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { LinkSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "link-simple-break",
+      "component": "LinkSimpleBreak",
+      "codepoint": 58088,
+      "categories": [
+        "communications",
+        "objects"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "anchor",
+        "broken",
+        "chained",
+        "chains",
+        "errors",
+        "hyperlink",
+        "hypertext"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { LinkSimpleBreak } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { LinkSimpleBreak } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "link-simple-horizontal",
+      "component": "LinkSimpleHorizontal",
+      "codepoint": 58090,
+      "categories": [
+        "communications",
+        "objects"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "anchor",
+        "chained",
+        "chains",
+        "hyperlink",
+        "hypertext"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { LinkSimpleHorizontal } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { LinkSimpleHorizontal } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "link-simple-horizontal-break",
+      "component": "LinkSimpleHorizontalBreak",
+      "codepoint": 58092,
+      "categories": [
+        "communications",
+        "objects"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "anchor",
+        "broken",
+        "chained",
+        "chains",
+        "errors",
+        "hyperlink",
+        "hypertext"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { LinkSimpleHorizontalBreak } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { LinkSimpleHorizontalBreak } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "linkedin-logo",
+      "component": "LinkedinLogo",
+      "codepoint": 58094,
+      "categories": [
+        "brands",
+        "communications"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "employment",
+        "jobs",
+        "logos",
+        "social media"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { LinkedinLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { LinkedinLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "linktree-logo",
+      "component": "LinktreeLogo",
+      "codepoint": 60910,
+      "categories": [
+        "brands",
+        "communications"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "*new*",
+        "links",
+        "social media"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { LinktreeLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { LinktreeLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "linux-logo",
+      "component": "LinuxLogo",
+      "codepoint": 60162,
+      "categories": [
+        "brands",
+        "technology & development"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "animals",
+        "computer",
+        "penguin"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { LinuxLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { LinuxLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "list",
+      "component": "List",
+      "codepoint": 58096,
+      "categories": [
+        "editor",
+        "system"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "*updated*",
+        "3",
+        "checklist",
+        "hamburger menu",
+        "lines",
+        "ol",
+        "ordered list",
+        "overflow menu",
+        "sidebar",
+        "ul",
+        "unordered list"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { List } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { List } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "list-bullets",
+      "component": "ListBullets",
+      "codepoint": 58098,
+      "categories": [
+        "editor"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "*updated*",
+        "bulleted list",
+        "checklist",
+        "ul",
+        "unordered list"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ListBullets } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ListBullets } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "list-checks",
+      "component": "ListChecks",
+      "codepoint": 60124,
+      "categories": [
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "*updated*",
+        "checklist",
+        "todo"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 2.1,
+      "clientImport": "import { ListChecks } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ListChecks } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "list-dashes",
+      "component": "ListDashes",
+      "codepoint": 58100,
+      "categories": [
+        "editor"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "*updated*",
+        "checklist",
+        "dashed list",
+        "ul",
+        "unordered list"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ListDashes } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ListDashes } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "list-heart",
+      "component": "ListHeart",
+      "codepoint": 60382,
+      "categories": [
+        "editor",
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "*new*",
+        "favorites",
+        "liked",
+        "wishlist"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ListHeart } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ListHeart } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "list-magnifying-glass",
+      "component": "ListMagnifyingGlass",
+      "codepoint": 60384,
+      "categories": [
+        "editor",
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "find",
+        "inspect",
+        "locate",
+        "query",
+        "search"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { ListMagnifyingGlass } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ListMagnifyingGlass } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "list-numbers",
+      "component": "ListNumbers",
+      "codepoint": 58102,
+      "categories": [
+        "editor"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "*updated*",
+        "checklist",
+        "numbered list",
+        "ol",
+        "ordered list"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ListNumbers } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ListNumbers } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "list-plus",
+      "component": "ListPlus",
+      "codepoint": 58104,
+      "categories": [
+        "editor"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "*updated*",
+        "+",
+        "add",
+        "checklist",
+        "ol",
+        "ordered list",
+        "ul",
+        "unordered list"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ListPlus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ListPlus } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "list-star",
+      "component": "ListStar",
+      "codepoint": 60380,
+      "categories": [
+        "editor",
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "*new*",
+        "favorites",
+        "liked",
+        "wishlist"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { ListStar } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { ListStar } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "lock",
+      "component": "Lock",
+      "codepoint": 58106,
+      "categories": [
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "authenticated",
+        "authentication",
+        "encrypted",
+        "encryption",
+        "locked",
+        "login",
+        "padlock",
+        "privacy",
+        "private",
+        "secured",
+        "security"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Lock } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Lock } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "lock-key",
+      "component": "LockKey",
+      "codepoint": 58110,
+      "categories": [
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "authenticated",
+        "authentication",
+        "encrypted",
+        "encryption",
+        "locked",
+        "login",
+        "padlock",
+        "privacy",
+        "private",
+        "secured",
+        "security"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { LockKey } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { LockKey } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "lock-key-open",
+      "component": "LockKeyOpen",
+      "codepoint": 58112,
+      "categories": [
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "authentication",
+        "encryption",
+        "login",
+        "padlock",
+        "privacy",
+        "security",
+        "unauthenticated",
+        "unencrypted",
+        "unlocked",
+        "unsecured"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { LockKeyOpen } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { LockKeyOpen } from \"@phosphor-icons/react/ssr\""
+    },
+    {
