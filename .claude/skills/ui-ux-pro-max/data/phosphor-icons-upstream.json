@@ -14398,3 +14398,1363 @@
       "codepoint": 58920,
       "categories": [
         "objects",
+        "system",
+        "technology & development"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "dashboard",
+        "meter",
+        "odometer",
+        "performance",
+        "speed",
+        "speedometer"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.4,
+      "clientImport": "import { Gauge } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Gauge } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "gavel",
+      "component": "Gavel",
+      "codepoint": 59954,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "court",
+        "government",
+        "hammer",
+        "judge",
+        "justice",
+        "law",
+        "legal"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Gavel } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Gavel } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "gear",
+      "component": "Gear",
+      "codepoint": 57968,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "8",
+        "cogs",
+        "gears",
+        "machinery",
+        "mechanical",
+        "preferences",
+        "settings",
+        "setup"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Gear } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Gear } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "gear-fine",
+      "component": "GearFine",
+      "codepoint": 59516,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "cogs",
+        "gears",
+        "machinery",
+        "mechanical",
+        "preferences",
+        "setup"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { GearFine } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GearFine } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "gear-six",
+      "component": "GearSix",
+      "codepoint": 57970,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "6",
+        "cogs",
+        "gears",
+        "machinery",
+        "mechanical",
+        "preferences",
+        "settings",
+        "setup"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { GearSix } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GearSix } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "gender-female",
+      "component": "GenderFemale",
+      "codepoint": 59104,
+      "categories": [
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "feminine",
+        "venus",
+        "woman"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { GenderFemale } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GenderFemale } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "gender-intersex",
+      "component": "GenderIntersex",
+      "codepoint": 59110,
+      "categories": [
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "non-binary",
+        "transgender"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { GenderIntersex } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GenderIntersex } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "gender-male",
+      "component": "GenderMale",
+      "codepoint": 59106,
+      "categories": [
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "man",
+        "mars",
+        "masculine"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { GenderMale } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GenderMale } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "gender-neuter",
+      "component": "GenderNeuter",
+      "codepoint": 59114,
+      "categories": [
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "agender",
+        "asexual",
+        "non-binary"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { GenderNeuter } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GenderNeuter } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "gender-nonbinary",
+      "component": "GenderNonbinary",
+      "codepoint": 59108,
+      "categories": [
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "intersex",
+        "non-binary"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { GenderNonbinary } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GenderNonbinary } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "gender-transgender",
+      "component": "GenderTransgender",
+      "codepoint": 59112,
+      "categories": [
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "intersex",
+        "non-binary"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { GenderTransgender } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GenderTransgender } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "ghost",
+      "component": "Ghost",
+      "codepoint": 58922,
+      "categories": [
+        "games",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "halloween",
+        "pac-man",
+        "scary",
+        "spirit"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { Ghost } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Ghost } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "gif",
+      "component": "Gif",
+      "codepoint": 57972,
+      "categories": [
+        "media"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        ".gif",
+        "gifs",
+        "giphy"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Gif } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Gif } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "gift",
+      "component": "Gift",
+      "codepoint": 57974,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "birthday",
+        "holiday",
+        "presents"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Gift } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Gift } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "git-branch",
+      "component": "GitBranch",
+      "codepoint": 57976,
+      "categories": [
+        "technology & development"
+      ],
+      "figmaCategory": "technology & development",
+      "tags": [
+        "*updated*",
+        "branches",
+        "github",
+        "source control",
+        "vcs",
+        "version control",
+        "versioning"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { GitBranch } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GitBranch } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "git-commit",
+      "component": "GitCommit",
+      "codepoint": 57978,
+      "categories": [
+        "technology & development"
+      ],
+      "figmaCategory": "technology & development",
+      "tags": [
+        "commits",
+        "github",
+        "source control",
+        "vcs",
+        "version control",
+        "versioning"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { GitCommit } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GitCommit } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "git-diff",
+      "component": "GitDiff",
+      "codepoint": 57980,
+      "categories": [
+        "technology & development"
+      ],
+      "figmaCategory": "technology & development",
+      "tags": [
+        "*updated*",
+        "compare",
+        "difference",
+        "github",
+        "source control",
+        "vcs",
+        "version control",
+        "versioning"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { GitDiff } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GitDiff } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "git-fork",
+      "component": "GitFork",
+      "codepoint": 57982,
+      "categories": [
+        "technology & development"
+      ],
+      "figmaCategory": "technology & development",
+      "tags": [
+        "*updated*",
+        "github",
+        "source control",
+        "split",
+        "vcs",
+        "version control",
+        "versioning"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { GitFork } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GitFork } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "git-merge",
+      "component": "GitMerge",
+      "codepoint": 57984,
+      "categories": [
+        "technology & development"
+      ],
+      "figmaCategory": "technology & development",
+      "tags": [
+        "*updated*",
+        "github",
+        "source control",
+        "split",
+        "vcs",
+        "version control",
+        "versioning"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { GitMerge } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GitMerge } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "git-pull-request",
+      "component": "GitPullRequest",
+      "codepoint": 57986,
+      "categories": [
+        "technology & development"
+      ],
+      "figmaCategory": "technology & development",
+      "tags": [
+        "*updated*",
+        "github",
+        "merge request",
+        "source control",
+        "vcs",
+        "version control",
+        "versioning"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { GitPullRequest } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GitPullRequest } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "github-logo",
+      "component": "GithubLogo",
+      "codepoint": 58742,
+      "categories": [
+        "brands",
+        "technology & development"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "branches",
+        "octocat",
+        "source control",
+        "vcs",
+        "version control",
+        "versioning"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 2,
+      "clientImport": "import { GithubLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GithubLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "gitlab-logo",
+      "component": "GitlabLogo",
+      "codepoint": 59028,
+      "categories": [
+        "brands",
+        "technology & development"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "branches",
+        "source control",
+        "vcs",
+        "version control",
+        "versioning"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 2,
+      "clientImport": "import { GitlabLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GitlabLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "gitlab-logo-simple",
+      "component": "GitlabLogoSimple",
+      "codepoint": 59030,
+      "categories": [
+        "brands",
+        "technology & development"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "branches",
+        "source control",
+        "vcs",
+        "version control",
+        "versioning"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 2,
+      "clientImport": "import { GitlabLogoSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GitlabLogoSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "globe",
+      "component": "Globe",
+      "codepoint": 57992,
+      "categories": [
+        "maps & travel"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "circle",
+        "countries",
+        "country",
+        "earth",
+        "geography",
+        "global",
+        "i18n",
+        "internationalization",
+        "internet",
+        "languages",
+        "planet",
+        "round",
+        "world"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Globe } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Globe } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "globe-hemisphere-east",
+      "component": "GlobeHemisphereEast",
+      "codepoint": 57994,
+      "categories": [
+        "maps & travel"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "africa",
+        "asia",
+        "australia",
+        "circle",
+        "countries",
+        "country",
+        "earth",
+        "europe",
+        "geography",
+        "global",
+        "i18n",
+        "internationalization",
+        "languages",
+        "planet",
+        "round",
+        "world"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { GlobeHemisphereEast } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GlobeHemisphereEast } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "globe-hemisphere-west",
+      "component": "GlobeHemisphereWest",
+      "codepoint": 57996,
+      "categories": [
+        "maps & travel"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "circle",
+        "countries",
+        "country",
+        "earth",
+        "geography",
+        "global",
+        "i18n",
+        "internationalization",
+        "languages",
+        "north america",
+        "planet",
+        "round",
+        "south america",
+        "world"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { GlobeHemisphereWest } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GlobeHemisphereWest } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "globe-simple",
+      "component": "GlobeSimple",
+      "codepoint": 57998,
+      "categories": [
+        "maps & travel"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "circle",
+        "countries",
+        "country",
+        "earth",
+        "geography",
+        "global",
+        "i18n",
+        "internationalization",
+        "languages",
+        "planet",
+        "round",
+        "world"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { GlobeSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GlobeSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "globe-simple-x",
+      "component": "GlobeSimpleX",
+      "codepoint": 57988,
+      "categories": [
+        "maps & travel"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "*new*",
+        "circle",
+        "countries",
+        "country",
+        "earth",
+        "geography",
+        "global",
+        "i18n",
+        "internationalization",
+        "internet",
+        "languages",
+        "planet",
+        "round",
+        "world"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { GlobeSimpleX } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GlobeSimpleX } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "globe-stand",
+      "component": "GlobeStand",
+      "codepoint": 58000,
+      "categories": [
+        "maps & travel"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "circle",
+        "countries",
+        "country",
+        "geography",
+        "global",
+        "i18n",
+        "internationalization",
+        "languages",
+        "planet",
+        "round",
+        "world"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { GlobeStand } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GlobeStand } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "globe-x",
+      "component": "GlobeX",
+      "codepoint": 57990,
+      "categories": [
+        "maps & travel"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "*new*",
+        "circle",
+        "countries",
+        "country",
+        "earth",
+        "geography",
+        "global",
+        "i18n",
+        "internationalization",
+        "internet",
+        "languages",
+        "planet",
+        "round",
+        "world"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { GlobeX } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GlobeX } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "goggles",
+      "component": "Goggles",
+      "codepoint": 60596,
+      "categories": [
+        "health & wellness",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "aquatics",
+        "exercise",
+        "olympics",
+        "sports",
+        "swim",
+        "swimming"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Goggles } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Goggles } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "golf",
+      "component": "Golf",
+      "codepoint": 59966,
+      "categories": [
+        "games",
+        "health & wellness",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "*new*",
+        "ball",
+        "pga",
+        "sports",
+        "tee"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Golf } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Golf } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "goodreads-logo",
+      "component": "GoodreadsLogo",
+      "codepoint": 60688,
+      "categories": [
+        "brands"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "*updated*",
+        "books",
+        "logos",
+        "reading",
+        "social media"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2.1,
+      "clientImport": "import { GoodreadsLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GoodreadsLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "google-cardboard-logo",
+      "component": "GoogleCardboardLogo",
+      "codepoint": 59318,
+      "categories": [
+        "brands"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "logos",
+        "virtual reality",
+        "vr"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { GoogleCardboardLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GoogleCardboardLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "google-chrome-logo",
+      "component": "GoogleChromeLogo",
+      "codepoint": 59766,
+      "categories": [
+        "brands"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "internet",
+        "web browsers"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { GoogleChromeLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GoogleChromeLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "google-drive-logo",
+      "component": "GoogleDriveLogo",
+      "codepoint": 59638,
+      "categories": [
+        "brands"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "backup",
+        "cloud",
+        "logos",
+        "storage"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { GoogleDriveLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GoogleDriveLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "google-logo",
+      "component": "GoogleLogo",
+      "codepoint": 58002,
+      "categories": [
+        "brands"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "android",
+        "logos",
+        "mobile",
+        "phone",
+        "search engine"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { GoogleLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GoogleLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "google-photos-logo",
+      "component": "GooglePhotosLogo",
+      "codepoint": 60306,
+      "categories": [
+        "brands",
+        "media"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "album",
+        "photography",
+        "pictures"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { GooglePhotosLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GooglePhotosLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "google-play-logo",
+      "component": "GooglePlayLogo",
+      "codepoint": 58004,
+      "categories": [
+        "brands",
+        "media",
+        "system"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "android",
+        "app store",
+        "applications",
+        "apps",
+        "games",
+        "logos",
+        "mobile",
+        "phone",
+        "play store"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { GooglePlayLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GooglePlayLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "google-podcasts-logo",
+      "component": "GooglePodcastsLogo",
+      "codepoint": 60308,
+      "categories": [
+        "brands",
+        "media"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "audio"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { GooglePodcastsLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GooglePodcastsLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "gps",
+      "component": "Gps",
+      "codepoint": 60888,
+      "categories": [
+        "maps & travel",
+        "system"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "*new*",
+        "geolocation",
+        "location",
+        "navigation"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Gps } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Gps } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "gps-fix",
+      "component": "GpsFix",
+      "codepoint": 60886,
+      "categories": [
+        "maps & travel",
+        "system"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "*new*",
+        "geolocation",
+        "location",
+        "navigation"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { GpsFix } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GpsFix } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "gps-slash",
+      "component": "GpsSlash",
+      "codepoint": 60884,
+      "categories": [
+        "maps & travel",
+        "system"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "*new*",
+        "disabled",
+        "geolocation",
+        "location",
+        "navigation"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { GpsSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GpsSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "gradient",
+      "component": "Gradient",
+      "codepoint": 60226,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "fade",
+        "ombre",
+        "opacity"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Gradient } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Gradient } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "graduation-cap",
+      "component": "GraduationCap",
+      "codepoint": 58924,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "education",
+      "tags": [
+        "classroom",
+        "college",
+        "degree",
+        "education",
+        "graduate",
+        "hat",
+        "school",
+        "teacher",
+        "university"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { GraduationCap } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GraduationCap } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "grains",
+      "component": "Grains",
+      "codepoint": 60520,
+      "categories": [
+        "commerce",
+        "nature"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "agriculture",
+        "farm",
+        "farming",
+        "gluten",
+        "wheat"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Grains } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Grains } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "grains-slash",
+      "component": "GrainsSlash",
+      "codepoint": 60522,
+      "categories": [
+        "commerce"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "agriculture",
+        "farm",
+        "farming",
+        "gluten",
+        "gluten-free",
+        "wheat"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { GrainsSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GrainsSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "graph",
+      "component": "Graph",
+      "codepoint": 60248,
+      "categories": [
+        "office",
+        "technology & development"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "nodes",
+        "tree"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Graph } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Graph } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "graphics-card",
+      "component": "GraphicsCard",
+      "codepoint": 58898,
+      "categories": [
+        "technology & development"
+      ],
+      "figmaCategory": "technology & development",
+      "tags": [
+        "*new*",
+        "circuit",
+        "computer",
+        "graphics card",
+        "microchip"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { GraphicsCard } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GraphicsCard } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "greater-than",
+      "component": "GreaterThan",
+      "codepoint": 60868,
+      "categories": [
+        "finances",
+        "technology & development"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "*new*",
+        ">",
+        "arithmetic",
+        "calculator",
+        "comparison",
+        "greater than",
+        "gt",
+        "mathematics"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { GreaterThan } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GreaterThan } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "greater-than-or-equal",
+      "component": "GreaterThanOrEqual",
+      "codepoint": 60834,
+      "categories": [
+        "finances",
+        "technology & development"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "*new*",
+        "arithmetic",
+        "calculator",
+        "comparison",
+        "greater than or equal",
+        "gte",
+        "mathematics",
+        "≥"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { GreaterThanOrEqual } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GreaterThanOrEqual } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "grid-four",
+      "component": "GridFour",
+      "codepoint": 58006,
+      "categories": [
+        "design",
+        "system"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "4",
+        "applications",
+        "apps",
+        "cells",
+        "excel",
+        "spreadsheets",
+        "squares",
+        "tables",
+        "tabular",
+        "tiles"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2,
+      "clientImport": "import { GridFour } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GridFour } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "grid-nine",
+      "component": "GridNine",
+      "codepoint": 60556,
+      "categories": [
+        "design",
+        "system"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "9",
+        "applications",
+        "apps",
+        "cells",
+        "excel",
+        "spreadsheets",
+        "squares",
+        "tables",
+        "tabular",
+        "tiles"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { GridNine } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { GridNine } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "guitar",
+      "component": "Guitar",
+      "codepoint": 60042,
+      "categories": [
+        "media",
+        "objects"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "instrument",
+        "music"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Guitar } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Guitar } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "hair-dryer",
+      "component": "HairDryer",
+      "codepoint": 60006,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "beauty",
+        "blow dryer",
+        "grooming",
+        "salon"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { HairDryer } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { HairDryer } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "hamburger",
+      "component": "Hamburger",
+      "codepoint": 59280,
+      "categories": [
+        "commerce",
+        "maps & travel"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "dining",
+        "fast food",
+        "food",
+        "locations",
+        "party",
+        "places",
+        "restaurants"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Hamburger } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Hamburger } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "hammer",
+      "component": "Hammer",
+      "codepoint": 59406,
+      "categories": [
+        "commerce",
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "carpentry",
+        "construction",
+        "tools"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Hammer } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Hammer } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "hand",
+      "component": "Hand",
+      "codepoint": 58008,
+      "categories": [
+        "people",
+        "system"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "backhand",
+        "cursors",
+        "emoji",
+        "pointers"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Hand } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Hand } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "hand-arrow-down",
+      "component": "HandArrowDown",
+      "codepoint": 59982,
+      "categories": [
+        "commerce",
+        "finances",
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "*new*",
+        "emoji",
+        "receive",
+        "remove",
+        "take",
+        "withdraw"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { HandArrowDown } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { HandArrowDown } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "hand-arrow-up",
+      "component": "HandArrowUp",
+      "codepoint": 61018,
+      "categories": [
+        "commerce",
+        "finances",
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "*new*",
+        "deposit",
+        "donation",
+        "emoji",
+        "give",
+        "insert"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { HandArrowUp } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { HandArrowUp } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "hand-coins",
+      "component": "HandCoins",
+      "codepoint": 60044,
+      "categories": [
+        "commerce",
+        "finances",
+        "people"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "donation",
+        "money",
+        "paying",
+        "payment",
+        "purchase"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { HandCoins } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { HandCoins } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "hand-deposit",
+      "component": "HandDeposit",
+      "codepoint": 61058,
+      "categories": [
+        "commerce",
+        "finances",
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "*new*",
+        "atm",
+        "donation",
+        "emoji",
+        "give",
+        "insert"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { HandDeposit } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { HandDeposit } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "hand-eye",
+      "component": "HandEye",
+      "codepoint": 59980,
+      "categories": [
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "*updated*",
+        "emoji",
+        "evil eye",
+        "hamsa"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 2.1,
+      "clientImport": "import { HandEye } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { HandEye } from \"@phosphor-icons/react/ssr\""
+    },
