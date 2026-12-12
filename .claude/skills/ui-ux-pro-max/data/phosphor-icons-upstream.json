@@ -19998,3 +19998,1363 @@
       "clientImport": "import { Mountains } from \"@phosphor-icons/react\"",
       "ssrImport": "import { Mountains } from \"@phosphor-icons/react/ssr\""
     },
+    {
+      "name": "mouse",
+      "component": "Mouse",
+      "codepoint": 58170,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "*updated*",
+        "clicks",
+        "input"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Mouse } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Mouse } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "mouse-left-click",
+      "component": "MouseLeftClick",
+      "codepoint": 58164,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "*new*",
+        "clicks",
+        "input"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { MouseLeftClick } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MouseLeftClick } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "mouse-middle-click",
+      "component": "MouseMiddleClick",
+      "codepoint": 58168,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "*new*",
+        "clicks",
+        "input"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { MouseMiddleClick } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MouseMiddleClick } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "mouse-right-click",
+      "component": "MouseRightClick",
+      "codepoint": 58166,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "*new*",
+        "clicks",
+        "input"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { MouseRightClick } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MouseRightClick } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "mouse-scroll",
+      "component": "MouseScroll",
+      "codepoint": 58162,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "*new*",
+        "clicks",
+        "input"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { MouseScroll } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MouseScroll } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "mouse-simple",
+      "component": "MouseSimple",
+      "codepoint": 58948,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "clicks",
+        "input"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { MouseSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MouseSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "music-note",
+      "component": "MusicNote",
+      "codepoint": 58172,
+      "categories": [
+        "media"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "albums",
+        "audio",
+        "playlist",
+        "songs"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { MusicNote } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MusicNote } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "music-note-simple",
+      "component": "MusicNoteSimple",
+      "codepoint": 58174,
+      "categories": [
+        "media"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "albums",
+        "audio",
+        "playlist",
+        "songs"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { MusicNoteSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MusicNoteSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "music-notes",
+      "component": "MusicNotes",
+      "codepoint": 58176,
+      "categories": [
+        "media"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "albums",
+        "audio",
+        "playlist",
+        "songs"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { MusicNotes } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MusicNotes } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "music-notes-minus",
+      "component": "MusicNotesMinus",
+      "codepoint": 60940,
+      "categories": [
+        "media"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "*new*",
+        "albums",
+        "audio",
+        "playlist",
+        "remove",
+        "songs",
+        "subtract"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { MusicNotesMinus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MusicNotesMinus } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "music-notes-plus",
+      "component": "MusicNotesPlus",
+      "codepoint": 60284,
+      "categories": [
+        "media"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "add",
+        "albums",
+        "audio",
+        "playlist",
+        "songs"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { MusicNotesPlus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MusicNotesPlus } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "music-notes-simple",
+      "component": "MusicNotesSimple",
+      "codepoint": 58178,
+      "categories": [
+        "media"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "albums",
+        "audio",
+        "playlist",
+        "songs"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { MusicNotesSimple } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { MusicNotesSimple } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "navigation-arrow",
+      "component": "NavigationArrow",
+      "codepoint": 60126,
+      "categories": [
+        "maps & travel"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "compass",
+        "directions",
+        "gps",
+        "location"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { NavigationArrow } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NavigationArrow } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "needle",
+      "component": "Needle",
+      "codepoint": 59438,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "awl",
+        "sewing",
+        "tailor",
+        "thread"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Needle } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Needle } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "network",
+      "component": "Network",
+      "codepoint": 60894,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "*new*",
+        "ethernet",
+        "internet",
+        "lan"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Network } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Network } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "network-slash",
+      "component": "NetworkSlash",
+      "codepoint": 60892,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "*new*",
+        "error",
+        "ethernet",
+        "internet",
+        "lan"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { NetworkSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NetworkSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "network-x",
+      "component": "NetworkX",
+      "codepoint": 60890,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "*new*",
+        "disabled",
+        "ethernet",
+        "internet",
+        "lan"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { NetworkX } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NetworkX } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "newspaper",
+      "component": "Newspaper",
+      "codepoint": 58180,
+      "categories": [
+        "media",
+        "objects"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "journals",
+        "periodicals",
+        "reading",
+        "writing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Newspaper } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Newspaper } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "newspaper-clipping",
+      "component": "NewspaperClipping",
+      "codepoint": 58182,
+      "categories": [
+        "media",
+        "objects"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "*updated*",
+        "journals",
+        "periodicals",
+        "reading",
+        "writing"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { NewspaperClipping } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NewspaperClipping } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "not-equals",
+      "component": "NotEquals",
+      "codepoint": 60838,
+      "categories": [
+        "finances",
+        "technology & development"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "*new*",
+        "arithmetic",
+        "calculator",
+        "equality",
+        "equivalence",
+        "equivalent",
+        "mathematics",
+        "≠"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { NotEquals } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NotEquals } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "not-member-of",
+      "component": "NotMemberOf",
+      "codepoint": 60846,
+      "categories": [
+        "finances",
+        "technology & development"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "*new*",
+        "arithmetic",
+        "calculator",
+        "is not element of",
+        "mathematics",
+        "member",
+        "set",
+        "∉"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { NotMemberOf } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NotMemberOf } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "not-subset-of",
+      "component": "NotSubsetOf",
+      "codepoint": 60848,
+      "categories": [
+        "finances",
+        "technology & development"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "*new*",
+        "arithmetic",
+        "calculator",
+        "mathematics",
+        "member",
+        "not subset of",
+        "set",
+        "⊄"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { NotSubsetOf } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NotSubsetOf } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "not-superset-of",
+      "component": "NotSupersetOf",
+      "codepoint": 60850,
+      "categories": [
+        "finances",
+        "technology & development"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "*new*",
+        "arithmetic",
+        "calculator",
+        "mathematics",
+        "member",
+        "not superset of",
+        "set",
+        "⊉"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { NotSupersetOf } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NotSupersetOf } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "notches",
+      "component": "Notches",
+      "codepoint": 60730,
+      "categories": [
+        "editor",
+        "system"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "drag handle",
+        "knurling",
+        "resize",
+        "textarea"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Notches } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Notches } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "note",
+      "component": "Note",
+      "codepoint": 58184,
+      "categories": [
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "memorandum",
+        "note-taking",
+        "notes",
+        "post-it",
+        "reminders"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Note } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Note } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "note-blank",
+      "component": "NoteBlank",
+      "codepoint": 58186,
+      "categories": [
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "memorandum",
+        "note-taking",
+        "notes",
+        "post-it",
+        "reminders"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { NoteBlank } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NoteBlank } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "note-pencil",
+      "component": "NotePencil",
+      "codepoint": 58188,
+      "categories": [
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "memorandum",
+        "note-taking",
+        "notes",
+        "post-it",
+        "reminders"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { NotePencil } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NotePencil } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "notebook",
+      "component": "Notebook",
+      "codepoint": 58190,
+      "categories": [
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "diary",
+        "journal",
+        "logbook",
+        "logs",
+        "memorandum",
+        "note-taking",
+        "notes"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Notebook } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Notebook } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "notepad",
+      "component": "Notepad",
+      "codepoint": 58942,
+      "categories": [
+        "editor",
+        "office"
+      ],
+      "figmaCategory": "office & editing",
+      "tags": [
+        "*updated*",
+        "diary",
+        "journal",
+        "logbook",
+        "logs",
+        "memorandum",
+        "note-taking",
+        "notes"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 2.1,
+      "clientImport": "import { Notepad } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Notepad } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "notification",
+      "component": "Notification",
+      "codepoint": 59130,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "badge",
+        "pip"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { Notification } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Notification } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "notion-logo",
+      "component": "NotionLogo",
+      "codepoint": 59808,
+      "categories": [
+        "brands"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "documentation",
+        "logos",
+        "productivity",
+        "wiki"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { NotionLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NotionLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "nuclear-plant",
+      "component": "NuclearPlant",
+      "codepoint": 60796,
+      "categories": [
+        "commerce",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "electricity",
+        "energy",
+        "power",
+        "renewable"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { NuclearPlant } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NuclearPlant } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "number-circle-eight",
+      "component": "NumberCircleEight",
+      "codepoint": 58194,
+      "categories": [
+        "finances"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "8",
+        "arithmetic",
+        "calculator",
+        "digits",
+        "mathematics",
+        "numbers",
+        "numerals",
+        "round"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { NumberCircleEight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NumberCircleEight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "number-circle-five",
+      "component": "NumberCircleFive",
+      "codepoint": 58200,
+      "categories": [
+        "finances"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "5",
+        "arithmetic",
+        "calculator",
+        "digits",
+        "mathematics",
+        "numbers",
+        "numerals",
+        "round"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { NumberCircleFive } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NumberCircleFive } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "number-circle-four",
+      "component": "NumberCircleFour",
+      "codepoint": 58206,
+      "categories": [
+        "finances"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "*updated*",
+        "4",
+        "arithmetic",
+        "calculator",
+        "digits",
+        "mathematics",
+        "numbers",
+        "numerals",
+        "round"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { NumberCircleFour } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NumberCircleFour } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "number-circle-nine",
+      "component": "NumberCircleNine",
+      "codepoint": 58212,
+      "categories": [
+        "finances"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "9",
+        "arithmetic",
+        "calculator",
+        "digits",
+        "mathematics",
+        "numbers",
+        "numerals",
+        "round"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { NumberCircleNine } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NumberCircleNine } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "number-circle-one",
+      "component": "NumberCircleOne",
+      "codepoint": 58218,
+      "categories": [
+        "finances"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "1",
+        "arithmetic",
+        "calculator",
+        "digits",
+        "mathematics",
+        "numbers",
+        "numerals",
+        "round"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { NumberCircleOne } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NumberCircleOne } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "number-circle-seven",
+      "component": "NumberCircleSeven",
+      "codepoint": 58224,
+      "categories": [
+        "finances"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "7",
+        "arithmetic",
+        "calculator",
+        "digits",
+        "mathematics",
+        "numbers",
+        "numerals",
+        "round"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { NumberCircleSeven } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NumberCircleSeven } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "number-circle-six",
+      "component": "NumberCircleSix",
+      "codepoint": 58230,
+      "categories": [
+        "finances"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "6",
+        "arithmetic",
+        "calculator",
+        "digits",
+        "mathematics",
+        "numbers",
+        "numerals",
+        "round"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { NumberCircleSix } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NumberCircleSix } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "number-circle-three",
+      "component": "NumberCircleThree",
+      "codepoint": 58236,
+      "categories": [
+        "finances"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "3",
+        "arithmetic",
+        "calculator",
+        "digits",
+        "mathematics",
+        "numbers",
+        "numerals",
+        "round"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { NumberCircleThree } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NumberCircleThree } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "number-circle-two",
+      "component": "NumberCircleTwo",
+      "codepoint": 58242,
+      "categories": [
+        "finances"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "2",
+        "arithmetic",
+        "calculator",
+        "digits",
+        "mathematics",
+        "numbers",
+        "numerals",
+        "round"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { NumberCircleTwo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NumberCircleTwo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "number-circle-zero",
+      "component": "NumberCircleZero",
+      "codepoint": 58248,
+      "categories": [
+        "finances"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "0",
+        "arithmetic",
+        "calculator",
+        "digits",
+        "mathematics",
+        "numbers",
+        "numerals",
+        "round"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { NumberCircleZero } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NumberCircleZero } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "number-eight",
+      "component": "NumberEight",
+      "codepoint": 58192,
+      "categories": [
+        "finances"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "8",
+        "arithmetic",
+        "calculator",
+        "digits",
+        "mathematics",
+        "numbers",
+        "numerals"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { NumberEight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NumberEight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "number-five",
+      "component": "NumberFive",
+      "codepoint": 58198,
+      "categories": [
+        "finances"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "5",
+        "arithmetic",
+        "calculator",
+        "digits",
+        "mathematics",
+        "numbers",
+        "numerals"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { NumberFive } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NumberFive } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "number-four",
+      "component": "NumberFour",
+      "codepoint": 58204,
+      "categories": [
+        "finances"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "*updated*",
+        "4",
+        "arithmetic",
+        "calculator",
+        "digits",
+        "mathematics",
+        "numbers",
+        "numerals"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { NumberFour } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NumberFour } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "number-nine",
+      "component": "NumberNine",
+      "codepoint": 58210,
+      "categories": [
+        "finances"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "9",
+        "arithmetic",
+        "calculator",
+        "digits",
+        "mathematics",
+        "numbers",
+        "numerals"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { NumberNine } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NumberNine } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "number-one",
+      "component": "NumberOne",
+      "codepoint": 58216,
+      "categories": [
+        "finances"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "1",
+        "arithmetic",
+        "calculator",
+        "digits",
+        "mathematics",
+        "numbers",
+        "numerals"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { NumberOne } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NumberOne } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "number-seven",
+      "component": "NumberSeven",
+      "codepoint": 58222,
+      "categories": [
+        "finances"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "7",
+        "arithmetic",
+        "calculator",
+        "digits",
+        "mathematics",
+        "numbers",
+        "numerals"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { NumberSeven } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NumberSeven } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "number-six",
+      "component": "NumberSix",
+      "codepoint": 58228,
+      "categories": [
+        "finances"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "6",
+        "arithmetic",
+        "calculator",
+        "digits",
+        "mathematics",
+        "numbers",
+        "numerals"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { NumberSix } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NumberSix } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "number-square-eight",
+      "component": "NumberSquareEight",
+      "codepoint": 58196,
+      "categories": [
+        "finances"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "8",
+        "arithmetic",
+        "calculator",
+        "digits",
+        "mathematics",
+        "numbers",
+        "numerals"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { NumberSquareEight } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NumberSquareEight } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "number-square-five",
+      "component": "NumberSquareFive",
+      "codepoint": 58202,
+      "categories": [
+        "finances"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "5",
+        "arithmetic",
+        "calculator",
+        "digits",
+        "mathematics",
+        "numbers",
+        "numerals"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { NumberSquareFive } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NumberSquareFive } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "number-square-four",
+      "component": "NumberSquareFour",
+      "codepoint": 58208,
+      "categories": [
+        "finances"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "*updated*",
+        "4",
+        "arithmetic",
+        "calculator",
+        "digits",
+        "mathematics",
+        "numbers",
+        "numerals"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 2.1,
+      "clientImport": "import { NumberSquareFour } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NumberSquareFour } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "number-square-nine",
+      "component": "NumberSquareNine",
+      "codepoint": 58214,
+      "categories": [
+        "finances"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "9",
+        "arithmetic",
+        "calculator",
+        "digits",
+        "mathematics",
+        "numbers",
+        "numerals"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { NumberSquareNine } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NumberSquareNine } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "number-square-one",
+      "component": "NumberSquareOne",
+      "codepoint": 58220,
+      "categories": [
+        "finances"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "1",
+        "arithmetic",
+        "calculator",
+        "digits",
+        "mathematics",
+        "numbers",
+        "numerals"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { NumberSquareOne } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NumberSquareOne } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "number-square-seven",
+      "component": "NumberSquareSeven",
+      "codepoint": 58226,
+      "categories": [
+        "finances"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "7",
+        "arithmetic",
+        "calculator",
+        "digits",
+        "mathematics",
+        "numbers",
+        "numerals"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { NumberSquareSeven } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NumberSquareSeven } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "number-square-six",
+      "component": "NumberSquareSix",
+      "codepoint": 58232,
+      "categories": [
+        "finances"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "6",
+        "arithmetic",
+        "calculator",
+        "digits",
+        "mathematics",
+        "numbers",
+        "numerals"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { NumberSquareSix } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NumberSquareSix } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "number-square-three",
+      "component": "NumberSquareThree",
+      "codepoint": 58238,
+      "categories": [
+        "finances"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "3",
+        "arithmetic",
+        "calculator",
+        "digits",
+        "mathematics",
+        "numbers",
+        "numerals"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { NumberSquareThree } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NumberSquareThree } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "number-square-two",
+      "component": "NumberSquareTwo",
+      "codepoint": 58244,
+      "categories": [
+        "finances"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "2",
+        "arithmetic",
+        "calculator",
+        "digits",
+        "mathematics",
+        "numbers",
+        "numerals"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { NumberSquareTwo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NumberSquareTwo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "number-square-zero",
+      "component": "NumberSquareZero",
+      "codepoint": 58250,
+      "categories": [
+        "finances"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "0",
+        "arithmetic",
+        "calculator",
+        "digits",
+        "mathematics",
+        "numbers",
+        "numerals"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { NumberSquareZero } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NumberSquareZero } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "number-three",
+      "component": "NumberThree",
+      "codepoint": 58234,
+      "categories": [
+        "finances"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "3",
+        "arithmetic",
+        "calculator",
+        "digits",
+        "mathematics",
+        "numbers",
+        "numerals"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { NumberThree } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NumberThree } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "number-two",
+      "component": "NumberTwo",
+      "codepoint": 58240,
+      "categories": [
+        "finances"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "2",
+        "arithmetic",
+        "calculator",
+        "digits",
+        "mathematics",
+        "numbers",
+        "numerals"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { NumberTwo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NumberTwo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "number-zero",
+      "component": "NumberZero",
+      "codepoint": 58246,
+      "categories": [
+        "finances"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "0",
+        "arithmetic",
+        "calculator",
+        "digits",
+        "mathematics",
+        "numbers",
+        "numerals"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { NumberZero } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { NumberZero } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "numpad",
+      "component": "Numpad",
+      "codepoint": 58312,
+      "categories": [
+        "communications",
+        "system"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "*new*",
+        "call-center",
+        "dialer",
+        "dialpad",
+        "landline",
+        "passcode",
+        "password",
+        "telephone"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Numpad } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Numpad } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "nut",
+      "component": "Nut",
+      "codepoint": 58252,
+      "categories": [
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "bolts",
+        "hexagon",
+        "machinery",
+        "screws",
+        "tools"
+      ],
