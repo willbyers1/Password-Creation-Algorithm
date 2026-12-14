@@ -31198,3 +31198,1385 @@
         "people"
       ],
       "figmaCategory": "people",
+      "tags": [
+        "+",
+        "account",
+        "add",
+        "contact",
+        "create",
+        "person",
+        "profile",
+        "users"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { UserPlus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { UserPlus } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "user-rectangle",
+      "component": "UserRectangle",
+      "codepoint": 58578,
+      "categories": [
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "account",
+        "contact",
+        "login",
+        "person",
+        "profile",
+        "users"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { UserRectangle } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { UserRectangle } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "user-sound",
+      "component": "UserSound",
+      "codepoint": 60584,
+      "categories": [
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "*new*",
+        "person",
+        "profile",
+        "speaking",
+        "speech",
+        "users",
+        "voice"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { UserSound } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { UserSound } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "user-square",
+      "component": "UserSquare",
+      "codepoint": 58580,
+      "categories": [
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "account",
+        "contact",
+        "login",
+        "person",
+        "profile",
+        "users"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { UserSquare } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { UserSquare } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "user-switch",
+      "component": "UserSwitch",
+      "codepoint": 59222,
+      "categories": [
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "account",
+        "login",
+        "logout",
+        "person",
+        "preferences",
+        "profile",
+        "settings",
+        "signin",
+        "signout",
+        "users"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { UserSwitch } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { UserSwitch } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "users",
+      "component": "Users",
+      "codepoint": 58582,
+      "categories": [
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "accounts",
+        "contacts",
+        "group",
+        "people",
+        "profiles",
+        "team",
+        "user"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Users } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Users } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "users-four",
+      "component": "UsersFour",
+      "codepoint": 59020,
+      "categories": [
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "accounts",
+        "community",
+        "contacts",
+        "department",
+        "group",
+        "people",
+        "profiles",
+        "team",
+        "user"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { UsersFour } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { UsersFour } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "users-three",
+      "component": "UsersThree",
+      "codepoint": 59022,
+      "categories": [
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "accounts",
+        "community",
+        "contacts",
+        "group",
+        "people",
+        "profiles",
+        "team",
+        "user"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { UsersThree } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { UsersThree } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "van",
+      "component": "Van",
+      "codepoint": 59430,
+      "categories": [
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "maps & travel",
+      "tags": [
+        "automobile",
+        "cars",
+        "microbus",
+        "transit",
+        "transportation",
+        "traveling",
+        "vanagon",
+        "vehicles",
+        "westfalia"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Van } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Van } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "vault",
+      "component": "Vault",
+      "codepoint": 59246,
+      "categories": [
+        "finances",
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "authenticated",
+        "authentication",
+        "bank",
+        "encrypted",
+        "encryption",
+        "locked",
+        "safe",
+        "secured",
+        "security"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Vault } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Vault } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "vector-three",
+      "component": "VectorThree",
+      "codepoint": 61026,
+      "categories": [
+        "arrows",
+        "design",
+        "technology & development"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "*new*",
+        "3d",
+        "cartesian",
+        "coordinates",
+        "dimensions",
+        "mathematics",
+        "plane",
+        "volume",
+        "xyz"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { VectorThree } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { VectorThree } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "vector-two",
+      "component": "VectorTwo",
+      "codepoint": 61028,
+      "categories": [
+        "arrows",
+        "design",
+        "technology & development"
+      ],
+      "figmaCategory": "arrows",
+      "tags": [
+        "*new*",
+        "2d",
+        "cartesian",
+        "coordinates",
+        "dimensions",
+        "mathematics",
+        "plane",
+        "xy"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { VectorTwo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { VectorTwo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "vibrate",
+      "component": "Vibrate",
+      "codepoint": 58584,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "audio",
+        "calls",
+        "ringer",
+        "silenced",
+        "silent",
+        "viration",
+        "volume"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Vibrate } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Vibrate } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "video",
+      "component": "Video",
+      "codepoint": 59200,
+      "categories": [
+        "people"
+      ],
+      "figmaCategory": "education",
+      "tags": [
+        "course",
+        "education",
+        "training",
+        "tutorial"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Video } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Video } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "video-camera",
+      "component": "VideoCamera",
+      "codepoint": 58586,
+      "categories": [
+        "media",
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "films",
+        "movies",
+        "recording",
+        "videography"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { VideoCamera } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { VideoCamera } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "video-camera-slash",
+      "component": "VideoCameraSlash",
+      "codepoint": 58588,
+      "categories": [
+        "media",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "disabled",
+        "films",
+        "movies",
+        "recording",
+        "videography"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { VideoCameraSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { VideoCameraSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "video-conference",
+      "component": "VideoConference",
+      "codepoint": 60878,
+      "categories": [
+        "communications",
+        "media",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "*new*",
+        "discord",
+        "facetime",
+        "meeting",
+        "skype",
+        "video call",
+        "zoom"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { VideoConference } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { VideoConference } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "vignette",
+      "component": "Vignette",
+      "codepoint": 60322,
+      "categories": [
+        "design"
+      ],
+      "figmaCategory": "design",
+      "tags": [
+        "analog",
+        "darkroom",
+        "movie",
+        "photography"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Vignette } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Vignette } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "vinyl-record",
+      "component": "VinylRecord",
+      "codepoint": 60588,
+      "categories": [
+        "media",
+        "office"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "album",
+        "audio",
+        "ep",
+        "lp",
+        "music",
+        "recording"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { VinylRecord } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { VinylRecord } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "virtual-reality",
+      "component": "VirtualReality",
+      "codepoint": 59320,
+      "categories": [
+        "games",
+        "media"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "headset",
+        "metaverse",
+        "virtual reality",
+        "vr"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { VirtualReality } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { VirtualReality } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "virus",
+      "component": "Virus",
+      "codepoint": 59350,
+      "categories": [
+        "health & wellness"
+      ],
+      "figmaCategory": "health & wellness",
+      "tags": [
+        "disease",
+        "germs",
+        "illness"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Virus } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Virus } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "visor",
+      "component": "Visor",
+      "codepoint": 60970,
+      "categories": [
+        "media",
+        "objects",
+        "technology & development"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "*new*",
+        "goggles",
+        "vision"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Visor } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Visor } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "voicemail",
+      "component": "Voicemail",
+      "codepoint": 58590,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "landline",
+        "missed",
+        "phonecalls",
+        "recording",
+        "telephone"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Voicemail } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Voicemail } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "volleyball",
+      "component": "Volleyball",
+      "codepoint": 59174,
+      "categories": [
+        "games",
+        "health & wellness",
+        "objects"
+      ],
+      "figmaCategory": "games",
+      "tags": [
+        "sports"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { Volleyball } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Volleyball } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "wall",
+      "component": "Wall",
+      "codepoint": 59016,
+      "categories": [
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "blocks",
+        "bricks",
+        "firewall",
+        "secured",
+        "security"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.4,
+      "clientImport": "import { Wall } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Wall } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "wallet",
+      "component": "Wallet",
+      "codepoint": 59018,
+      "categories": [
+        "commerce",
+        "finances",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "money",
+        "paying",
+        "payment",
+        "purchase"
+      ],
+      "publishedIn": 1.2,
+      "updatedIn": 1.2,
+      "clientImport": "import { Wallet } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Wallet } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "warehouse",
+      "component": "Warehouse",
+      "codepoint": 60628,
+      "categories": [
+        "commerce",
+        "maps & travel"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "buildings",
+        "industry",
+        "locations",
+        "manufacture",
+        "places",
+        "storage"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { Warehouse } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Warehouse } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "warning",
+      "component": "Warning",
+      "codepoint": 58592,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "alert",
+        "caution",
+        "danger",
+        "dangerous",
+        "errors"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Warning } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Warning } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "warning-circle",
+      "component": "WarningCircle",
+      "codepoint": 58594,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "alert",
+        "caution",
+        "danger",
+        "dangerous",
+        "errors",
+        "round"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { WarningCircle } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { WarningCircle } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "warning-diamond",
+      "component": "WarningDiamond",
+      "codepoint": 59388,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "alert",
+        "caution",
+        "danger",
+        "dangerous",
+        "errors"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { WarningDiamond } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { WarningDiamond } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "warning-octagon",
+      "component": "WarningOctagon",
+      "codepoint": 58596,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "security & warnings",
+      "tags": [
+        "8",
+        "alert",
+        "caution",
+        "danger",
+        "dangerous",
+        "eight",
+        "errors"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { WarningOctagon } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { WarningOctagon } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "washing-machine",
+      "component": "WashingMachine",
+      "codepoint": 60904,
+      "categories": [
+        "commerce",
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "cleaning",
+        "clothing",
+        "laundry"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { WashingMachine } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { WashingMachine } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "watch",
+      "component": "Watch",
+      "codepoint": 58598,
+      "categories": [
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "time",
+      "tags": [
+        "alarm",
+        "clock",
+        "events",
+        "schedule",
+        "timer",
+        "times",
+        "wearable",
+        "wristwatch"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Watch } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Watch } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "wave-sawtooth",
+      "component": "WaveSawtooth",
+      "codepoint": 60060,
+      "categories": [
+        "media"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "audio",
+        "music",
+        "sound",
+        "synth",
+        "synthesizer",
+        "waveform"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { WaveSawtooth } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { WaveSawtooth } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "wave-sine",
+      "component": "WaveSine",
+      "codepoint": 60058,
+      "categories": [
+        "media"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "audio",
+        "music",
+        "sound",
+        "synth",
+        "synthesizer",
+        "waveform"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { WaveSine } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { WaveSine } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "wave-square",
+      "component": "WaveSquare",
+      "codepoint": 60062,
+      "categories": [
+        "media"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "audio",
+        "music",
+        "sound",
+        "synth",
+        "synthesizer",
+        "waveform"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { WaveSquare } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { WaveSquare } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "wave-triangle",
+      "component": "WaveTriangle",
+      "codepoint": 60064,
+      "categories": [
+        "media"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "audio",
+        "music",
+        "sound",
+        "synth",
+        "synthesizer",
+        "waveform"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { WaveTriangle } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { WaveTriangle } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "waveform",
+      "component": "Waveform",
+      "codepoint": 59394,
+      "categories": [
+        "media"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "*updated*",
+        "audio",
+        "music",
+        "sound",
+        "spectrograph",
+        "spectrum"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2.1,
+      "clientImport": "import { Waveform } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Waveform } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "waveform-slash",
+      "component": "WaveformSlash",
+      "codepoint": 59392,
+      "categories": [
+        "media"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "*new*",
+        "audio",
+        "music",
+        "sound",
+        "spectrograph",
+        "spectrum"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { WaveformSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { WaveformSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "waves",
+      "component": "Waves",
+      "codepoint": 59102,
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "ocean",
+        "surf",
+        "tides"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { Waves } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Waves } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "webcam",
+      "component": "Webcam",
+      "codepoint": 59826,
+      "categories": [
+        "communications",
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "camera",
+        "video conference"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { Webcam } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Webcam } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "webcam-slash",
+      "component": "WebcamSlash",
+      "codepoint": 60636,
+      "categories": [
+        "communications",
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "media",
+      "tags": [
+        "camera",
+        "video conference"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { WebcamSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { WebcamSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "webhooks-logo",
+      "component": "WebhooksLogo",
+      "codepoint": 60590,
+      "categories": [
+        "brands",
+        "technology & development"
+      ],
+      "figmaCategory": "technology & development",
+      "tags": [
+        "api"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { WebhooksLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { WebhooksLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "wechat-logo",
+      "component": "WechatLogo",
+      "codepoint": 59602,
+      "categories": [
+        "brands"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "logos",
+        "weixin"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { WechatLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { WechatLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "whatsapp-logo",
+      "component": "WhatsappLogo",
+      "codepoint": 58832,
+      "categories": [
+        "brands",
+        "communications"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "logos",
+        "messages",
+        "messaging"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { WhatsappLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { WhatsappLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "wheelchair",
+      "component": "Wheelchair",
+      "codepoint": 58600,
+      "categories": [
+        "health & wellness",
+        "maps & travel",
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "a11y",
+        "accessibility",
+        "accessible",
+        "differently abled",
+        "disabled",
+        "handicapped",
+        "medical"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { Wheelchair } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Wheelchair } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "wheelchair-motion",
+      "component": "WheelchairMotion",
+      "codepoint": 59546,
+      "categories": [
+        "health & wellness",
+        "maps & travel",
+        "people"
+      ],
+      "figmaCategory": "people",
+      "tags": [
+        "a11y",
+        "accessibility",
+        "accessible",
+        "differently abled",
+        "disabled",
+        "handicapped",
+        "medical"
+      ],
+      "publishedIn": 2,
+      "updatedIn": 2,
+      "clientImport": "import { WheelchairMotion } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { WheelchairMotion } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "wifi-high",
+      "component": "WifiHigh",
+      "codepoint": 58602,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "connection",
+        "connectivity",
+        "internet",
+        "network",
+        "wireless"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { WifiHigh } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { WifiHigh } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "wifi-low",
+      "component": "WifiLow",
+      "codepoint": 58604,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "connection",
+        "connectivity",
+        "internet",
+        "network",
+        "wireless"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { WifiLow } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { WifiLow } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "wifi-medium",
+      "component": "WifiMedium",
+      "codepoint": 58606,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "connection",
+        "connectivity",
+        "internet",
+        "network",
+        "wireless"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { WifiMedium } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { WifiMedium } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "wifi-none",
+      "component": "WifiNone",
+      "codepoint": 58608,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "connection",
+        "connectivity",
+        "internet",
+        "network",
+        "wireless"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { WifiNone } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { WifiNone } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "wifi-slash",
+      "component": "WifiSlash",
+      "codepoint": 58610,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "connection",
+        "connectivity",
+        "disabled",
+        "disconnected",
+        "internet",
+        "network",
+        "wireless"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { WifiSlash } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { WifiSlash } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "wifi-x",
+      "component": "WifiX",
+      "codepoint": 58612,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "system & devices",
+      "tags": [
+        "connection",
+        "connectivity",
+        "disconnected",
+        "errors",
+        "internet",
+        "network",
+        "wireless"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1.4,
+      "clientImport": "import { WifiX } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { WifiX } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "wind",
+      "component": "Wind",
+      "codepoint": 58834,
+      "categories": [
+        "weather"
+      ],
+      "figmaCategory": "weather & nature",
+      "tags": [
+        "air",
+        "blustery",
+        "gusty",
+        "meteorology",
+        "stormy",
+        "windy"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { Wind } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Wind } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "windmill",
+      "component": "Windmill",
+      "codepoint": 59896,
+      "categories": [
+        "commerce"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "buildings",
+        "countryside",
+        "energy",
+        "green",
+        "landscape",
+        "power",
+        "renewable",
+        "sustainability",
+        "turbine"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Windmill } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Windmill } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "windows-logo",
+      "component": "WindowsLogo",
+      "codepoint": 59026,
+      "categories": [
+        "brands",
+        "technology & development"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "computers",
+        "microsoft"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { WindowsLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { WindowsLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "wine",
+      "component": "Wine",
+      "codepoint": 59058,
+      "categories": [
+        "commerce",
+        "maps & travel",
+        "objects"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "bars",
+        "beverages",
+        "dining",
+        "drinks",
+        "food",
+        "locations",
+        "places",
+        "restaurants",
+        "vineyard"
+      ],
+      "publishedIn": 1.3,
+      "updatedIn": 1.3,
+      "clientImport": "import { Wine } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Wine } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "wrench",
+      "component": "Wrench",
+      "codepoint": 58836,
+      "categories": [
+        "commerce",
+        "objects",
+        "system"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "machinery",
+        "mechanical",
+        "preferences",
+        "repairs",
+        "settings",
+        "setup",
+        "tools"
+      ],
+      "publishedIn": 1.1,
+      "updatedIn": 1.1,
+      "clientImport": "import { Wrench } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Wrench } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "x",
+      "component": "X",
+      "codepoint": 58614,
+      "categories": [
+        "finances",
+        "system",
+        "technology & development"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "arithmetic",
+        "calculator",
+        "cancelled",
+        "closed",
+        "dismissed",
+        "mathematics",
+        "mulitplication",
+        "multiply",
+        "product",
+        "times",
+        "×"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { X } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { X } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "x-circle",
+      "component": "XCircle",
+      "codepoint": 58616,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "cancelled",
+        "closed",
+        "dismissed",
+        "round"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { XCircle } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { XCircle } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "x-logo",
+      "component": "XLogo",
+      "codepoint": 58556,
+      "categories": [
+        "brands",
+        "communications"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "*new*",
+        "logos",
+        "social media",
+        "tweets",
+        "twitter"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { XLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { XLogo } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "x-square",
+      "component": "XSquare",
+      "codepoint": 58618,
+      "categories": [
+        "system"
+      ],
+      "figmaCategory": "math & finance",
+      "tags": [
+        "cancelled",
+        "closed",
+        "dismissed"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { XSquare } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { XSquare } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "yarn",
+      "component": "Yarn",
+      "codepoint": 60826,
+      "categories": [
+        "commerce",
+        "games"
+      ],
+      "figmaCategory": "commerce",
+      "tags": [
+        "*new*",
+        "knitting",
+        "sewing"
+      ],
+      "publishedIn": 2.1,
+      "updatedIn": 2.1,
+      "clientImport": "import { Yarn } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { Yarn } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "yin-yang",
+      "component": "YinYang",
+      "codepoint": 59690,
+      "categories": [
+        "communications"
+      ],
+      "figmaCategory": "communication",
+      "tags": [
+        "black",
+        "evil",
+        "good",
+        "symbol",
+        "white"
+      ],
+      "publishedIn": 1.4,
+      "updatedIn": 1.4,
+      "clientImport": "import { YinYang } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { YinYang } from \"@phosphor-icons/react/ssr\""
+    },
+    {
+      "name": "youtube-logo",
+      "component": "YoutubeLogo",
+      "codepoint": 58620,
+      "categories": [
+        "brands",
+        "communications",
+        "media"
+      ],
+      "figmaCategory": "brands",
+      "tags": [
+        "google",
+        "logos",
+        "movies",
+        "social media",
+        "videos"
+      ],
+      "publishedIn": 1,
+      "updatedIn": 1,
+      "clientImport": "import { YoutubeLogo } from \"@phosphor-icons/react\"",
+      "ssrImport": "import { YoutubeLogo } from \"@phosphor-icons/react/ssr\""
+    }
+  ]
+}
