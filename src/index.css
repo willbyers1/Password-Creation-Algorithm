@@ -1,0 +1,232 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ------------------------------------------------------------------------
+   Design tokens: the single source of truth (documented in DESIGN.md).
+   Dark is the default theme; light is selected with <html data-theme="light">.
+   ------------------------------------------------------------------------ */
+:root {
+  /* Two neutrals + one accent. Dark: graphite machine casing, light ink. */
+  --color-ground: #22271f;
+  --color-ink: #e4e7e2; /* 12.21:1 on ground */
+  --color-tape: #f2c230; /* 9.1:1 on ground */
+  /* Tints of ink on ground (not new hues) */
+  --color-ink-2: #aeb1ab; /* ink 72 %: 7.02:1 on ground */
+  --color-rule: #5c615a; /* ink 30 %: hairlines only, never text */
+  /* Ink printed on tape is always dark, in both themes. */
+  --color-tape-ink: #16181b;
+
+  --radius-key: 6px;
+
+  --ease-settle: cubic-bezier(0.2, 0, 0, 1);
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+  --ease-strike: cubic-bezier(0.3, 0, 0, 1.35);
+  --dur-strike: 140ms;
+  --dur-enter: 240ms;
+  --dur-exit: 160ms;
+  --dur-seal: 480ms;
+
+  color-scheme: dark;
+}
+
+/*
+ * Light theme, and every tape surface in either theme. Tape stock is pale yellow paper, so
+ * anything printed or punched on it uses the light-theme ink. Scoping the tokens here keeps
+ * components free of theme conditionals.
+ */
+:root[data-theme='light'],
+.bg-tape,
+.tape-strip,
+.key-secondary:hover:not(:disabled) {
+  --color-ground: #e2e5e0;
+  --color-ink: #16181b; /* 13.99:1 on light ground, 10.62:1 on tape */
+  --color-ink-2: #4f5152; /* 6.28:1 on light ground, 4.76:1 on tape */
+  --color-rule: #a5a7a5;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+
+/* Inherited text color is resolved where it was set (body), so tape surfaces re-declare it. */
+.bg-tape,
+.tape-strip,
+.key-secondary:hover:not(:disabled) {
+  color: var(--color-ink);
+}
+
+@layer base {
+  html {
+    background-color: var(--color-ground);
+    -webkit-text-size-adjust: 100%;
+  }
+
+  /* The control bar sticks to the bottom on wide screens: keep focused rows clear of it (WCAG 2.4.11). */
+  @media (min-width: 1024px) {
+    html {
+      scroll-padding-bottom: 13rem;
+    }
+  }
+
+  body {
+    @apply min-h-screen bg-ground font-sans text-base text-ink antialiased;
+    font-optical-sizing: auto;
+  }
+
+  /* Visible focus everywhere: a 3 px ink ring with a ground-colored gap, readable on ground, tape and ink. */
+  :focus-visible {
+    outline: 3px solid var(--color-ink);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 2px var(--color-ground);
+  }
+
+  ::selection {
+    background: var(--color-tape);
+    color: var(--color-tape-ink);
+  }
+
+  input[type='range'] {
+    accent-color: var(--color-ink);
+  }
+}
+
+@layer components {
+  /* Display face settings: expanded width carries the "machine nameplate" voice. */
+  .type-display {
+    font-family: theme('fontFamily.display');
+    font-stretch: 125%;
+    font-weight: 780;
+    letter-spacing: -0.01em;
+    line-height: 1.1;
+  }
+  .type-display-sm {
+    font-family: theme('fontFamily.display');
+    font-stretch: 112%;
+    font-weight: 650;
+    line-height: 1.2;
+  }
+
+  /* A pressable key: square-ish, ink edge at the bottom that compresses on press. */
+  .key {
+    @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-key border-hair border-ink px-5 text-base;
+    border-bottom-width: 4px;
+    font-family: theme('fontFamily.display');
+    font-stretch: 112%;
+    font-weight: 700;
+    transition: transform 80ms var(--ease-settle), border-bottom-width 80ms var(--ease-settle);
+  }
+  .key:active:not(:disabled) {
+    transform: translateY(2px);
+    border-bottom-width: 2px;
+  }
+  .key:disabled {
+    @apply cursor-not-allowed border-rule text-ink-2;
+    background: transparent;
+  }
+  .key-primary {
+    @apply bg-ink text-ground;
+  }
+  .key-secondary {
+    @apply bg-transparent text-ink;
+  }
+  .key-secondary:hover:not(:disabled) {
+    @apply bg-tape;
+  }
+
+  /* Paper tape: tape stock with ink edges. */
+  .tape-strip {
+    @apply border-y-hair border-ink bg-tape;
+  }
+
+  /* Hatched fill for the length field in the padding diagram. */
+  .hatch {
+    background-image: repeating-linear-gradient(
+      135deg,
+      var(--color-ink-2) 0 1px,
+      transparent 1px 5px
+    );
+  }
+}
+
+@layer utilities {
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* ------------------------------------------------------------------------
+   Motion (DESIGN.md "Motion"): transform and opacity only.
+   ------------------------------------------------------------------------ */
+@keyframes phase-enter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.phase-enter {
+  animation: phase-enter var(--dur-enter) var(--ease-settle) both;
+}
+
+/* A typebar striking the tape as a character locks in. */
+@keyframes strike {
+  from {
+    transform: translate3d(0, -4px, 0);
+    opacity: 0.4;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+.strike {
+  display: inline-block;
+  animation: strike var(--dur-strike) var(--ease-strike) both;
+}
+
+/* Final lock: perforation line drawn under the printed tape, then the stamp. */
+@keyframes cut {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+.cut-line {
+  transform-origin: left center;
+  animation: cut var(--dur-seal) var(--ease-settle) both;
+}
+
+@keyframes stamp {
+  0% {
+    opacity: 0;
+    transform: scale(1.35) rotate(-4deg);
+  }
+  60% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    transform: rotate(-2deg);
+  }
+}
+.stamp {
+  animation: stamp var(--dur-seal) var(--ease-strike) 120ms both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .phase-enter,
+  .strike,
+  .cut-line,
+  .stamp {
+    animation: none;
+  }
+  .key {
+    transition: none;
+  }
+}

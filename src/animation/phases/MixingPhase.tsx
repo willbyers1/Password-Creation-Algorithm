@@ -333,3 +333,58 @@ function MemoryView({ seed, target, local, holding, tick, variant }: MixingPhase
   );
 }
 
+const AES_STEPS = ['SubBytes', 'ShiftRows', 'MixColumns', 'AddRoundKey'];
+
+function AesView({ seed, target, local, holding, tick, byteLength }: MixingPhaseProps) {
+  const kdfEnd = 0.5;
+  const step = frameIndex(local, 160, holding, tick);
+  if (local < kdfEnd && !holding) {
+    return (
+      <>
+        <Counter
+          label="Deriving the key with PBKDF2"
+          value={fmt((local / kdfEnd) * AES_KDF_ITERATIONS)}
+          of={fmt(AES_KDF_ITERATIONS)}
+          sub="Sped up for display. The 256-bit key never leaves Web Crypto."
+        />
+        <HexGrid
+          className="max-w-2xl"
+          label="256-bit key"
+          bytes={illustrativeBytes(seed ^ 0xae5, step, 32)}
+          previous={illustrativeBytes(seed ^ 0xae5, step - 1, 32)}
+          columns={16}
+        />
+      </>
+    );
+  }
+  const t = holding ? 1 : clamp01((local - kdfEnd) / (1 - kdfEnd));
+  const blocks = Math.max(1, Math.ceil(byteLength / 16));
+  const roundPos = (t * blocks * 14) % 14;
+  const block = Math.min(blocks, Math.floor(t * blocks) + 1);
+  const round = Math.min(14, Math.floor(roundPos) + 1);
+  const op = AES_STEPS[Math.floor((roundPos % 1) * 4)];
+  const converge = holding ? 0 : clamp01((t - 0.85) / 0.15);
+  const state = frames(seed, step, 16, target, converge);
+  // The AES state is a 4 x 4 column-major matrix.
+  const asMatrix = (bytes: number[]) => Array.from({ length: 16 }, (_, i) => bytes[(i % 4) * 4 + Math.floor(i / 4)]);
+  return (
+    <>
+      <div className="flex flex-wrap items-end gap-x-12 gap-y-4">
+        <Counter label="AES-256 round" value={String(round)} of="14" sub={round === 14 ? 'Last round, no MixColumns' : op} />
+        <Counter
+          label="Counter block"
+          value={String(block)}
+          of={String(blocks)}
+          sub={t > 0.92 ? 'GHASH computes the 128-bit tag' : 'CTR mode keystream'}
+        />
+      </div>
+      <HexGrid
+        className="w-52 sm:w-60"
+        label="State, 4 by 4 bytes"
+        bytes={asMatrix(state.current)}
+        previous={asMatrix(state.previous)}
+        columns={4}
+      />
+    </>
+  );
+}
