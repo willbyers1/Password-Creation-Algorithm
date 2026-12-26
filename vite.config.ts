@@ -42,6 +42,7 @@ function cspPlugin(): Plugin {
 
 export default defineConfig({
   plugins: [react(), cspPlugin()],
+  base: '/Password-Creation-Algorithm/',
   build: {
     target: 'es2022',
     // Fonts and other assets are always emitted as files so that the CSP never needs `data:`.
