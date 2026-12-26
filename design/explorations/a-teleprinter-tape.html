@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Exploration A: Teleprinter tape</title>
+<style>
+  @font-face { font-family: 'Archivo'; src: url(fonts/archivo-latin-wdth-normal.woff2) format('woff2'); font-weight: 100 900; font-stretch: 62% 125%; }
+  @font-face { font-family: 'Atkinson Next'; src: url(fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2) format('woff2'); font-weight: 200 800; }
+  @font-face { font-family: 'Atkinson Mono'; src: url(fonts/atkinson-hyperlegible-mono-latin-wght-normal.woff2) format('woff2'); font-weight: 200 800; }
+  :root { --ground: #E2E5E0; --ink: #16181B; --ink-2: #4F5152; --rule: #A5A7A5; --tape: #F2C230; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--ground); color: var(--ink); font: 400 16px/1.5 'Atkinson Next', sans-serif; }
+  header { display: flex; align-items: baseline; gap: 24px; padding: 20px 32px; border-bottom: 1px solid var(--ink); }
+  .mark { font: 800 28px/1 'Archivo'; font-stretch: 125%; letter-spacing: -0.01em; }
+  header p { color: var(--ink-2); max-width: 46ch; }
+  main { display: grid; grid-template-columns: 340px 1fr; min-height: calc(100vh - 70px); }
+  aside { border-right: 1px solid var(--ink); padding: 24px 24px 32px; display: flex; flex-direction: column; gap: 24px; }
+  label, h2 { font: 600 15px/1.3 'Atkinson Next'; }
+  .field { display: flex; border: 1.5px solid var(--ink); border-radius: 6px; background: #fff0; margin-top: 8px; }
+  .field input { flex: 1; border: 0; background: transparent; font: 400 18px 'Atkinson Mono'; padding: 10px 12px; }
+  .field button { border: 0; border-left: 1px solid var(--ink); background: none; font: 600 14px 'Atkinson Next'; padding: 0 14px; }
+  .index { list-style: none; padding: 0; border-top: 1px solid var(--ink); }
+  .group { font: 600 13px 'Atkinson Next'; color: var(--ink-2); padding: 12px 0 4px; }
+  .row { display: grid; grid-template-columns: 1fr auto; align-items: center; padding: 9px 8px; border-bottom: 1px solid var(--rule); }
+  .row b { font: 650 16px 'Archivo'; font-stretch: 110%; }
+  .row.sel { background: var(--tape); outline: 1.5px solid var(--ink); outline-offset: -1.5px; }
+  .sec { font-size: 13px; color: var(--ink-2); display: flex; gap: 6px; align-items: center; }
+  .go { display: flex; gap: 8px; }
+  .key { font: 700 16px 'Archivo'; font-stretch: 112%; padding: 12px 22px; border: 1.5px solid var(--ink); border-bottom-width: 4px; border-radius: 6px; background: var(--ink); color: var(--ground); }
+  .key.alt { background: transparent; color: var(--ink); }
+  section.stage { padding: 24px 40px; display: flex; flex-direction: column; gap: 28px; }
+  .rail { display: grid; grid-template-columns: 15fr 20fr 50fr 15fr; border-top: 1.5px solid var(--ink); }
+  .rail div { padding: 10px 12px 0 0; color: var(--ink-2); font-size: 14px; }
+  .rail div b { display: block; font: 700 15px 'Archivo'; font-stretch: 112%; color: var(--ink); }
+  .rail .on { border-top: 5px solid var(--ink); margin-top: -3px; }
+  .ruler { height: 14px; position: relative; background: repeating-linear-gradient(90deg, var(--ink) 0 1px, transparent 1px 10%); opacity: .5; }
+  .head { position: absolute; left: 9%; top: -6px; width: 2px; height: 26px; background: var(--ink); }
+  .note { color: var(--ink-2); max-width: 60ch; }
+  .tape { display: flex; flex-wrap: wrap; gap: 18px 0; }
+  .char { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+  .char > span { font: 600 26px 'Archivo'; font-stretch: 100%; }
+  .frames { display: flex; background: var(--tape); border-top: 1.5px solid var(--ink); border-bottom: 1.5px solid var(--ink); }
+  .frame { width: 22px; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 8px 0; }
+  .hole { width: 10px; height: 10px; border-radius: 50%; }
+  .hole.on { background: var(--ink); }
+  .hole.off { box-shadow: inset 0 0 0 1px rgba(22,24,27,.18); }
+  .sprocket { width: 5px; height: 5px; border-radius: 50%; background: var(--ink); opacity: .55; margin: 1px 0; }
+  .hex { font: 400 13px 'Atkinson Mono'; color: var(--ink-2); }
+  .printout { border-top: 1px solid var(--ink); padding-top: 20px; }
+  .printout p { font: 400 20px 'Atkinson Mono'; background: var(--tape); border: 1.5px solid var(--ink); padding: 12px 16px; letter-spacing: .04em; color: var(--ink-2); }
+</style>
+</head>
+<body>
+<header><span class="mark">CipherReveal</span><p>Punch a password into tape and watch the machine turn it into a hash or ciphertext.</p></header>
+<main>
+  <aside>
+    <div><label>Password</label><div class="field"><input value="••••••••••••" aria-label="password" /><button>Show</button></div></div>
+    <div>
+      <h2>Algorithm</h2>
+      <ul class="index">
+        <li class="group">Hash functions</li>
+        <li class="row"><b>MD5</b><span class="sec">✕ Broken</span></li>
+        <li class="row"><b>SHA-1</b><span class="sec">✕ Broken</span></li>
+        <li class="row sel"><b>SHA-256</b><span class="sec">» Fast</span></li>
+        <li class="row"><b>SHA-512</b><span class="sec">» Fast</span></li>
+        <li class="group">Password hashing</li>
+        <li class="row"><b>PBKDF2</b><span class="sec">● Recommended</span></li>
+        <li class="row"><b>bcrypt</b><span class="sec">● Recommended</span></li>
+        <li class="row"><b>Argon2id</b><span class="sec">● Recommended</span></li>
+      </ul>
+    </div>
+    <div class="go"><button class="key">Skip</button><button class="key alt">Pause</button></div>
+  </aside>
+  <section class="stage">
+    <div class="rail">
+      <div class="on"><b>1 Read</b>Each character becomes bytes</div>
+      <div><b>2 Prepare</b>Pad into 512-bit blocks</div>
+      <div><b>3 Mix</b>64 rounds scramble the state</div>
+      <div><b>4 Print</b>The digest comes out</div>
+    </div>
+    <div class="ruler"><span class="head"></span></div>
+    <p class="note">UTF-8 punches every character as 8 holes. A hole is a 1, no hole is a 0. “é” needs two bytes.</p>
+    <div class="tape" id="tape"></div>
+    <div class="printout"><p>Output prints here once the machine finishes.</p></div>
+  </section>
+</main>
+<script>
+  const text = 'Tr0ub4dor&3 é';
+  const tape = document.getElementById('tape');
+  for (const ch of text) {
+    const bytes = [...new TextEncoder().encode(ch)];
+    const c = document.createElement('div'); c.className = 'char';
+    c.innerHTML = `<span>${ch === ' ' ? '␠' : ch}</span>`;
+    const fr = document.createElement('div'); fr.className = 'frames';
+    for (const b of bytes) {
+      const f = document.createElement('div'); f.className = 'frame';
+      for (let bit = 7; bit >= 0; bit--) {
+        if (bit === 2) f.insertAdjacentHTML('beforeend', '<i class="sprocket"></i>');
+        f.insertAdjacentHTML('beforeend', `<i class="hole ${(b >> bit) & 1 ? 'on' : 'off'}"></i>`);
+      }
+      fr.appendChild(f);
+    }
+    c.appendChild(fr);
+    c.insertAdjacentHTML('beforeend', `<span class="hex">${bytes.map(b => b.toString(16).toUpperCase().padStart(2, '0')).join(' ')}</span>`);
+    tape.appendChild(c);
+  }
+</script>
+</body>
+</html>

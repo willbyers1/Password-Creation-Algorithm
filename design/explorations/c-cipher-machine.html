@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Exploration C: Cipher machine</title>
+<style>
+  @font-face { font-family: 'Zilla'; src: url(fonts/zilla-slab-latin-400-normal.woff2) format('woff2'); font-weight: 400; }
+  @font-face { font-family: 'Zilla'; src: url(fonts/zilla-slab-latin-700-normal.woff2) format('woff2'); font-weight: 700; }
+  @font-face { font-family: 'Courier Prime'; src: url(fonts/courier-prime-latin-400-normal.woff2) format('woff2'); }
+  :root { --ground: #ECE6D6; --ink: #22201C; --ink-2: #5B5750; --brass: #9A6B1F; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--ground); color: var(--ink); font: 400 17px/1.55 'Zilla', serif; padding: 32px; }
+  h1 { font: 700 44px 'Zilla'; }
+  .machine { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 24px; }
+  .rotors { display: flex; gap: 22px; }
+  .rotor { width: 96px; height: 96px; border-radius: 50%; border: 3px solid var(--brass); display: grid; place-items: center; font: 26px 'Courier Prime'; position: relative; }
+  .rotor::after { content: ''; position: absolute; inset: 8px; border-radius: 50%; border: 1px dashed var(--brass); }
+  .lamp { display: grid; grid-template-columns: repeat(8, 40px); gap: 8px; margin-top: 28px; }
+  .lamp span { width: 40px; height: 40px; border-radius: 50%; border: 1.5px solid var(--ink); display: grid; place-items: center; font: 16px 'Courier Prime'; }
+  .lamp span.on { background: var(--brass); color: var(--ground); }
+  .paper { background: #F7F3E8; border: 1px solid var(--ink-2); padding: 20px; font: 18px 'Courier Prime'; min-height: 260px; }
+  .keys { display: flex; gap: 10px; margin-top: 24px; }
+  .keys button { width: 64px; height: 64px; border-radius: 50%; border: 3px solid var(--ink); background: var(--ink); color: var(--ground); font: 700 15px 'Zilla'; }
+  p.hint { color: var(--ink-2); margin-top: 8px; }
+</style>
+</head>
+<body>
+<h1>CipherReveal</h1>
+<p class="hint">A cipher machine for passwords. Rotors step once per round.</p>
+<div class="machine">
+  <div>
+    <div class="rotors"><div class="rotor">2</div><div class="rotor">8</div><div class="rotor">/</div><div class="rotor">6</div><div class="rotor">4</div></div>
+    <div class="lamp"><span class="on">7</span><span class="on">7</span><span>d</span><span>3</span><span>7</span><span>5</span><span class="on">2</span><span>8</span></div>
+    <div class="keys"><button>Skip</button><button>Pause</button></div>
+  </div>
+  <div class="paper">Password: ••••••••••••<br />Algorithm: SHA-256<br /><br />Round 28 of 64…<br />a = 77d37528<br />e = edffbff8</div>
+</div>
+</body>
+</html>

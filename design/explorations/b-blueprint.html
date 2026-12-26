@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Exploration B: Blueprint</title>
+<style>
+  @font-face { font-family: 'Plex Cond'; src: url(fonts/ibm-plex-sans-condensed-latin-400-normal.woff2) format('woff2'); font-weight: 400; }
+  @font-face { font-family: 'Plex Cond'; src: url(fonts/ibm-plex-sans-condensed-latin-600-normal.woff2) format('woff2'); font-weight: 600; }
+  @font-face { font-family: 'Plex Mono'; src: url(fonts/ibm-plex-mono-latin-400-normal.woff2) format('woff2'); }
+  :root { --ground: #163A63; --line: #F1F4F7; --line-2: #9EADBF; --accent: #FFB547; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--ground); color: var(--line); font: 400 16px/1.5 'Plex Cond', sans-serif;
+    background-image: linear-gradient(rgba(241,244,247,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(241,244,247,.07) 1px, transparent 1px);
+    background-size: 24px 24px; }
+  .sheet { margin: 24px; border: 1.5px solid var(--line); min-height: calc(100vh - 48px); display: grid; grid-template-rows: auto 1fr auto; }
+  header { display: flex; justify-content: space-between; padding: 14px 20px; border-bottom: 1px solid var(--line); }
+  h1 { font: 600 26px 'Plex Cond'; letter-spacing: .02em; }
+  .body { display: grid; grid-template-columns: 1fr 300px; }
+  .drawing { padding: 28px; position: relative; }
+  .controls { border-left: 1px solid var(--line); padding: 20px; display: flex; flex-direction: column; gap: 16px; }
+  .controls input { width: 100%; background: transparent; border: 1px solid var(--line); color: var(--line); font: 16px 'Plex Mono'; padding: 10px; }
+  .controls li { list-style: none; padding: 6px 0; border-bottom: 1px dashed var(--line-2); }
+  .controls li.sel { color: var(--accent); }
+  .regs { font: 15px 'Plex Mono'; display: grid; gap: 6px; width: max-content; margin: 40px 0 0 80px; }
+  .reg { display: flex; gap: 12px; align-items: center; }
+  .reg span { border: 1px solid var(--line-2); padding: 3px 10px; letter-spacing: .2em; }
+  .reg.fresh span { border-color: var(--accent); color: var(--accent); }
+  .ann { position: absolute; font-size: 14px; color: var(--line-2); }
+  .ann::before { content: ''; position: absolute; border-top: 1px solid var(--line-2); width: 70px; top: 50%; right: 100%; margin-right: 8px; }
+  .count { font: 600 56px 'Plex Cond'; color: var(--line); }
+  footer.title { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; border-top: 1px solid var(--line); font-size: 13px; }
+  footer.title div { padding: 8px 12px; border-right: 1px solid var(--line); color: var(--line-2); }
+  footer.title b { display: block; color: var(--line); font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <header><h1>CipherReveal</h1><span>Sheet 3 of 4: Mixing</span></header>
+  <div class="body">
+    <div class="drawing">
+      <div class="count">Round 28 / 64</div>
+      <div class="regs">
+        <div class="reg fresh">a <span>77d37528</span></div>
+        <div class="reg">b <span>b62ec4bc</span></div>
+        <div class="reg">c <span>cde8037d</span></div>
+        <div class="reg">d <span>1c2c2838</span></div>
+        <div class="reg fresh">e <span>edffbff8</span></div>
+        <div class="reg">f <span>c74c6516</span></div>
+        <div class="reg">g <span>14383d8e</span></div>
+        <div class="reg">h <span>282 3ef91</span></div>
+      </div>
+      <p class="ann" style="left:470px; top:132px">a: new value, T1 + T2</p>
+      <p class="ann" style="left:470px; top:242px">e: new value, d + T1</p>
+      <p class="ann" style="left:470px; top:320px">f to h: shifted down one slot</p>
+    </div>
+    <div class="controls">
+      <label>Password<input value="••••••••••••" /></label>
+      <ul><li>MD5</li><li>SHA-1</li><li class="sel">SHA-256</li><li>SHA-512</li><li>PBKDF2</li><li>bcrypt</li><li>scrypt</li><li>Argon2id</li><li>AES-256-GCM</li></ul>
+    </div>
+  </div>
+  <footer class="title"><div><b>Drawing</b>SHA-256 compression function</div><div><b>Input</b>12 chars, 13 bytes</div><div><b>Block</b>1 of 1</div><div><b>Scale</b>6.5 s</div></footer>
+</div>
+</body>
+</html>
